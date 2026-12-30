@@ -1,4 +1,4 @@
-# λ Calendar · 主题订阅日历
+# Lambda23 Calendar · 主题订阅日历
 
 把你关心的事，提前约进日历。
 
