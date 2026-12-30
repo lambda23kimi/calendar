@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Information Inject 外部轨道：四主题事件数据 -> dist/ 下 4 条 .ics + 落地页。
+"""Lambda23 Calendar：四主题事件数据 -> dist/ 下 4 条 .ics + 落地页。
 数据来源：data/events.json（宏观重磅/全球央行）、data/china-data-events.json、data/us-data-events.json。
 发布时把 dist/ 推到 GitHub Pages，订阅链接形如 https://<user>.github.io/calendar/<channel>.ics
 """
@@ -99,6 +99,7 @@ DATA_JSON = _json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
 import base64
 _av = "data:image/png;base64," + base64.b64encode((ROOT/"assets"/"avatar.png").read_bytes()).decode()
 page = PAGE_TEMPLATE.replace("__DATA__", DATA_JSON).replace("__BASE__", BASE).replace("__AVATAR__", _av)
+assert "__DATA__" not in page and "<body" in page and "renderChannels" in page, "展示页模板损坏，停止构建"
 (DIST / "index.html").write_text(page, encoding="utf-8")
 import shutil; shutil.copy(ROOT/"assets"/"avatar.png", DIST/"avatar.png")
 print("dist done")

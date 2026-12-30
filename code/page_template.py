@@ -89,6 +89,37 @@ main{padding:18px 12px 44px}
 .ym{padding:13px}
 .detail{padding:18px}
 }
+</style></head><body>
+<div class="layout">
+<aside>
+<div class="brandrow"><img src="__AVATAR__" alt="Lambda23"><span>Lambda23 Calendar</span></div>
+<div id="channels"></div>
+<p class="note"><a href="https://github.com/lambda23kimi/calendar">GitHub</a></p>
+</aside>
+<main>
+<div class="bar">
+<h2 id="title"></h2>
+<div class="nav"><button id="prev" aria-label="上一个">‹</button> <button id="todayBtn">今天</button> <button id="next" aria-label="下一个">›</button></div>
+<div class="views" role="tablist" aria-label="视图"><button data-v="week">周</button><button data-v="month" class="on">月</button><button data-v="year">年</button></div>
+</div>
+<div id="cal"></div>
+<div class="detail" id="detail"></div>
+</main></div>
+<script>
+const DATA=__DATA__, BASE="__BASE__";
+const COLORS=[["#2f6bff","#eaf1ff"],["#7c5cff","#f0ebff"],["#e5484d","#ffecec"],["#0e9f6e","#e6f7ef"],["#d97706","#fdf3e3"],["#0891b2","#e6f6fa"]];
+let sel=new Set([0]), view="month", cur=new Date(2027,0,1);
+const $=s=>document.querySelector(s), pad=n=>String(n).padStart(2,"0");
+const fmt=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+function evOn(day){const s=fmt(day);let out=[];DATA.forEach((c,i)=>{if(sel.has(i))c.events.forEach(e=>{if(e.date<=s&&s<=(e.end||e.date))out.push({...e,ci:i})})});const seen=new Set();return out.filter(e=>{const k=e.title+"|"+e.date;if(seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>a.date<b.date?-1:1)}
+function timeStr(e){if(!e.dt)return"全天";return new Date(e.dt).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false})+"（北京时间）"}
+function renderChannels(){
+ $("#channels").innerHTML=DATA.map((c,i)=>`<div class="ch ${sel.has(i)?'':'off'}" style="--c:${COLORS[i%6][0]}">
+ <label class="pick"><input type="checkbox" data-i="${i}" ${sel.has(i)?'checked':''}><b>${c.name}</b></label>
+ <span class="acts"><a href="webcal://${BASE.replace("https://","")}/${c.slug}.ics" title="订阅到日历 App">订阅</a><button data-copy="${c.slug}">复制链接</button></span></div>`).join("");
+ document.querySelectorAll(".ch input").forEach(b=>b.onchange=()=>{b.checked?sel.add(+b.dataset.i):sel.delete(+b.dataset.i);renderChannels();render()});
+ document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(BASE+"/"+b.dataset.copy+".ics");b.textContent="已复制";setTimeout(()=>b.textContent="复制链接",1400)});
+}
 document.querySelectorAll(".views button").forEach(b=>b.onclick=()=>{view=b.dataset.v;document.querySelectorAll(".views button").forEach(x=>x.classList.toggle("on",x===b));render()});
 $("#prev").onclick=()=>move(-1);$("#next").onclick=()=>move(1);
 $("#todayBtn").onclick=()=>{cur=new Date();if(cur.getFullYear()<2027)cur=new Date(2027,0,1);render()};
