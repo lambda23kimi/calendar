@@ -27,9 +27,14 @@ def fold(line):
     out.append(cur)
     return "\r\n".join(out)
 
-def make_ics(events, cal_name):
+COLORS = ["#1d4ed8","#9333ea","#dc2626","#059669","#ea580c","#0891b2","#db2777","#65a30d","#7c3aed","#b45309","#0f766e","#be123c","#4d7c0f","#1e40af"]
+def make_ics(events, cal_name, slug="", color="#1d4ed8"):
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//lambda23//calendar//CN",
-             f"X-WR-CALNAME:{esc(cal_name)}", "X-WR-TIMEZONE:Asia/Shanghai",
+             "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+             f"NAME:{esc(cal_name)}", f"X-WR-CALNAME:{esc(cal_name)}",
+             f"DESCRIPTION:{esc(cal_name)} 免费订阅日历",
+             f"X-WR-CALDESC:{esc(cal_name)} 免费订阅日历 · lambda23kimi.github.io/calendar",
+             f"COLOR:{color}", f"SOURCE:{BASE}/{slug}.ics",
              "REFRESH-INTERVAL;VALUE=DURATION:P1D", "X-PUBLISHED-TTL:P1D"]
     for e in events:
         stamp = "20261231T000000Z"  # 内容不变则不变，避免订阅端每日全量同步
@@ -82,18 +87,29 @@ def load_channel(c):
     return sorted(raw, key=lambda x: (x["date"], x.get("dt") or ""))
 
 _registry = json.loads((ROOT / "channels.json").read_text(encoding="utf-8"))["channels"]
-channels = [(c["slug"], c["name"], c["desc"], load_channel(c)) for c in _registry]
+channels = [(c["slug"], c["name"], c["desc"], load_channel(c), c.get("cat","")) for c in _registry]
 
 payload = []
-for slug, name, desc, evs in channels:
-    (DIST / f"{slug}.ics").write_text(make_ics(evs, f"Lambda23 Calendar · {name}"),
+for idx, (slug, name, desc, evs, cat) in enumerate(channels):
+    (DIST / f"{slug}.ics").write_text(make_ics(evs, f"Lambda23 Calendar · {name}", slug, COLORS[idx % len(COLORS)]),
                                       encoding="utf-8", newline="")
     conf = sum(1 for e in evs if e["status"] == "confirmed")
     print(slug, len(evs), "confirmed", conf)
-    payload.append({"slug": slug, "name": name, "desc": desc, "events": [
+    payload.append({"slug": slug, "name": name, "desc": desc, "cat": cat, "events": [
         {"title": e["title"], "date": e["date"], "end": e.get("end"),
          "dt": e.get("dt"), "status": e["status"], "note": e["note"],
          "src": e.get("src"), "brief": e.get("brief")} for e in evs]})
+_by_slug = {c[0]: c for c in channels}
+def _merge(slugs):
+    seen, out = set(), []
+    for sl in slugs:
+        for e in _by_slug[sl][3]:
+            if e["id"] in seen: continue
+            seen.add(e["id"]); out.append(e)
+    return sorted(out, key=lambda x: (x["date"], x.get("dt") or ""))
+(DIST / "nba-all.ics").write_text(make_ics(_merge(["nba-lakers","nba-warriors","nba-bulls","nba-celtics","nba-knicks","nba-league"]), "Lambda23 Calendar · NBA 全集", "nba-all", "#ea580c"), encoding="utf-8", newline="")
+(DIST / "all.ics").write_text(make_ics(_merge([c[0] for c in channels]), "Lambda23 Calendar · 全部主题", "all", "#14181f"), encoding="utf-8", newline="")
+print("collections done")
 DATA_JSON = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
 _av = "data:image/png;base64," + base64.b64encode((ROOT/"assets"/"avatar.png").read_bytes()).decode()
 page = PAGE_TEMPLATE.replace("__DATA__", DATA_JSON).replace("__BASE__", BASE).replace("__AVATAR__", _av)

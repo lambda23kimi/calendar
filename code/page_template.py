@@ -66,6 +66,12 @@ aside{transition:margin-left .25s ease,opacity .2s ease}
 .ym .cnt{color:var(--mut);font-size:12px;margin-top:13px}
 .detail{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px 30px;margin-top:24px;display:none}
 .detail.show{display:block;animation:up .25s ease}
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,16px);background:#14181f;color:#fff;padding:12px 22px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:0 12px 32px rgba(20,24,31,.25);max-width:90vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.cathead{font-size:12px;font-weight:700;color:var(--mut);letter-spacing:.12em;margin:16px 6px 6px}
+.submenu{position:fixed;z-index:100;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 40px rgba(20,24,31,.16);padding:6px;min-width:210px}
+.submenu a,.submenu button{display:block;width:100%;text-align:left;padding:10px 14px;border:0;background:none;font-size:14px;color:var(--ink);border-radius:9px;cursor:pointer;text-decoration:none;box-sizing:border-box}
+.submenu a:hover,.submenu button:hover{background:#f1f4f9}
 @keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
 .detail h3{margin:0 0 8px;font-size:20px;font-weight:700}
 .detail .meta{color:var(--mut);font-size:13px;margin-bottom:12px}
@@ -119,11 +125,29 @@ function evOn(day){const s=fmt(day);let out=[];DATA.forEach((c,i)=>{if(sel.has(i
 function timeStr(e){if(!e.dt)return"全天";return new Date(e.dt).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false})+"（北京时间）"}
 let toastTimer;function toast(msg){const t=$("#toast");t.textContent=msg;t.className="show";clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.className="",2600)}
 function renderChannels(){
- $("#channels").innerHTML=DATA.map((c,i)=>`<div class="ch ${sel.has(i)?'':'off'}" style="--c:${COLORS[i%COLORS.length][0]}">
+ let lastCat="",html="";
+ DATA.forEach((c,i)=>{if(c.cat&&c.cat!==lastCat){lastCat=c.cat;html+=`<div class="cathead">${c.cat}</div>`}
+ html+=`<div class="ch ${sel.has(i)?'':'off'}" style="--c:${COLORS[i%COLORS.length][0]}">
  <label class="pick"><input type="checkbox" data-i="${i}" ${sel.has(i)?'checked':''}><b>${c.name}</b></label>
- <span class="acts"><button data-sub="${c.slug}">订阅</button></span></div>`).join("");
+ <span class="acts"><button data-sub="${c.slug}">订阅</button></span></div>`});
+ $("#channels").innerHTML=html;
  document.querySelectorAll(".ch input").forEach(b=>b.onchange=()=>{b.checked?sel.add(+b.dataset.i):sel.delete(+b.dataset.i);renderChannels();render()});
- document.querySelectorAll("[data-sub]").forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(BASE+"/"+b.dataset.sub+".ics");toast("订阅链接已复制，去粘贴到你的日历里面去")});
+ document.querySelectorAll("[data-sub]").forEach(b=>b.onclick=ev=>{ev.stopPropagation();
+  document.querySelectorAll(".submenu").forEach(m=>m.remove());
+  const slug=b.dataset.sub,url=BASE+"/"+slug+".ics",webcal=url.replace("https://","webcal://");
+  const name=b.closest(".ch").querySelector("b").textContent;
+  const m=document.createElement("div");m.className="submenu";
+  m.innerHTML=`<a href="${webcal}">Apple 日历订阅</a>
+   <a target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcal)}">Google 日历订阅</a>
+   <a target="_blank" rel="noopener" href="https://outlook.live.com/calendar/0/addfromweb/?url=${encodeURIComponent(url)}&name=${encodeURIComponent("Lambda23 Calendar · "+name)}">Outlook 订阅</a>
+   <button type="button">复制订阅链接</button>`;
+  document.body.appendChild(m);
+  const r=b.getBoundingClientRect();
+  m.style.left=Math.min(r.left,innerWidth-230)+"px";m.style.top=(r.bottom+6)+"px";
+  m.querySelector("button").onclick=async()=>{m.remove();
+   try{await navigator.clipboard.writeText(url);toast("订阅链接已复制，去粘贴到你的日历里面去")}
+   catch(e){prompt("复制这个订阅链接，粘贴到你的日历里：",url)}};
+  setTimeout(()=>document.addEventListener("click",()=>m.remove(),{once:true}),0)});
 }
 document.querySelectorAll(".views button").forEach(b=>b.onclick=()=>{view=b.dataset.v;document.querySelectorAll(".views button").forEach(x=>x.classList.toggle("on",x===b));render()});
 $("#prev").onclick=()=>move(-1);$("#next").onclick=()=>move(1);
