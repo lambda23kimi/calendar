@@ -96,7 +96,9 @@ for slug, name, desc, evs in channels:
          "dt": e.get("dt"), "status": e["status"], "note": e["note"],
          "src": e.get("src"), "brief": e.get("brief")} for e in evs]})
 DATA_JSON = _json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
-page = PAGE_TEMPLATE.replace("__DATA__", DATA_JSON).replace("__BASE__", BASE)
+import base64
+_av = "data:image/png;base64," + base64.b64encode((ROOT/"assets"/"avatar.png").read_bytes()).decode()
+page = PAGE_TEMPLATE.replace("__DATA__", DATA_JSON).replace("__BASE__", BASE).replace("__AVATAR__", _av)
 (DIST / "index.html").write_text(page, encoding="utf-8")
 import shutil; shutil.copy(ROOT/"assets"/"avatar.png", DIST/"avatar.png")
 print("dist done")
