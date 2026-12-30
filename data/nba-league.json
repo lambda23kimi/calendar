@@ -1,0 +1,162 @@
+[
+ {
+  "id": "nba-paris-2027",
+  "title": "NBA 巴黎赛：鹈鹕 vs 马刺",
+  "date": "2027-01-14",
+  "dt": "2027-01-14T14:00:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "巴黎 Accor Arena 常规赛，欧洲两连战第一场。",
+  "src": "https://datescal.com/nba-schedule/"
+ },
+ {
+  "id": "nba-manchester-2027",
+  "title": "NBA 曼彻斯特赛：鹈鹕 vs 马刺",
+  "date": "2027-01-17",
+  "dt": "2027-01-17T10:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "曼彻斯特 Co-op Live 常规赛，欧洲两连战第二场。",
+  "src": "https://datescal.com/nba-schedule/"
+ },
+ {
+  "id": "nba-mlk-2027",
+  "title": "NBA 马丁·路德·金日焦点战",
+  "date": "2027-01-18",
+  "dt": null,
+  "end": null,
+  "status": "confirmed",
+  "note": "MLK Day 四场全美直播焦点战。",
+  "src": "https://datescal.com/nba-schedule/"
+ },
+ {
+  "id": "nba-rivals-week-2027",
+  "title": "NBA 宿敌周",
+  "date": "2027-01-26",
+  "dt": null,
+  "end": "2027-01-30",
+  "status": "confirmed",
+  "note": "AWS NBA Rivals Week，五晚 12 场宿敌对决。",
+  "src": "https://datescal.com/nba-schedule/"
+ },
+ {
+  "id": "nba-trade-deadline-2027",
+  "title": "NBA 交易截止日",
+  "date": "2027-02-11",
+  "dt": "2027-02-11T15:00:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "美东下午 3 点截止，季后赛冲刺前最后补强窗口。",
+  "src": "https://www.nbcsportsbayarea.com/nba/nba-key-dates-2026-27-opening-night-trade-deadline-finals/1955649/"
+ },
+ {
+  "id": "nba-allstar-2027",
+  "title": "NBA 全明星周末（凤凰城）",
+  "date": "2027-02-19",
+  "dt": null,
+  "end": "2027-02-21",
+  "status": "confirmed",
+  "note": "第 76 届全明星，凤凰城；周五新秀赛、周六单项赛、周日正赛。",
+  "src": "https://www.nbcsportsbayarea.com/nba/nba-key-dates-2026-27-opening-night-trade-deadline-finals/1955649/"
+ },
+ {
+  "id": "nba-regular-end-2027",
+  "title": "NBA 常规赛收官日",
+  "date": "2027-04-11",
+  "dt": null,
+  "end": null,
+  "status": "confirmed",
+  "note": "30 队全部出战，季后赛与附加赛席位落定。",
+  "src": "https://www.nbcsportsbayarea.com/nba/nba-key-dates-2026-27-opening-night-trade-deadline-finals/1955649/"
+ },
+ {
+  "id": "nba-playin-2027",
+  "title": "NBA 附加赛",
+  "date": "2027-04-13",
+  "dt": null,
+  "end": "2027-04-16",
+  "status": "confirmed",
+  "note": "东西部 7–10 名争夺最后两个季后赛席位。",
+  "src": "https://www.nbcsportsbayarea.com/nba/nba-key-dates-2026-27-opening-night-trade-deadline-finals/1955649/"
+ },
+ {
+  "id": "nba-playoffs-2027",
+  "title": "NBA 季后赛开打",
+  "date": "2027-04-17",
+  "dt": null,
+  "end": null,
+  "status": "confirmed",
+  "note": "首轮开打，四轮七场四胜制。",
+  "src": "https://www.nbcsportsbayarea.com/nba/nba-key-dates-2026-27-opening-night-trade-deadline-finals/1955649/"
+ },
+ {
+  "id": "nba-lottery-2027",
+  "title": "NBA 选秀抽签（预计）",
+  "date": "2027-05-17",
+  "dt": null,
+  "end": "2027-05-19",
+  "status": "expected",
+  "note": "预计 5 月中旬芝加哥举行，官方未公布具体日期，按往年窗口预计。",
+  "src": "https://www.nba.com/news/key-dates"
+ },
+ {
+  "id": "nba-finals-2027",
+  "title": "NBA 总决赛（预计 6 月上旬开打）",
+  "date": "2027-06-02",
+  "dt": null,
+  "end": "2027-06-20",
+  "status": "expected",
+  "note": "官方只确认 2027 年 6 月；按季后赛长度预计 G1 在 6 月 2–3 日，抢七最晚约 6 月 20 日。",
+  "src": "https://playoffsboard.com/guides/when-do-nba-playoffs-start-2027"
+ },
+ {
+  "id": "nba-draft-2027",
+  "title": "NBA 选秀大会（预计）",
+  "date": "2027-06-23",
+  "dt": null,
+  "end": "2027-06-24",
+  "status": "expected",
+  "note": "官方未公布日期，预计 6 月下旬两晚、纽约布鲁克林 Barclays Center，按往年窗口预计。",
+  "src": "https://www.nba.com/news/key-dates"
+ },
+ {
+  "id": "nba-freeagency-2027",
+  "title": "NBA 自由市场开启（预计）",
+  "date": "2027-07-01",
+  "dt": "2027-07-01T18:00:00-04:00",
+  "end": null,
+  "status": "expected",
+  "note": "按联盟惯例预计 7 月 1 日美东傍晚 6 点开启谈判。",
+  "src": "https://www.fanjerseyguide.com/pages/nba-schedule"
+ },
+ {
+  "id": "nba-summerleague-2027",
+  "title": "NBA 拉斯维加斯夏季联赛（预计）",
+  "date": "2027-07-08",
+  "dt": null,
+  "end": "2027-07-18",
+  "status": "expected",
+  "note": "预计 7 月中旬约 11 天，UNLV 托马斯-马克中心，官方未公布日期。",
+  "src": "https://www.inyourpocket.com/united-states/las-vegas/events/nba-summer-league"
+ },
+ {
+  "id": "nba-opening-2027",
+  "title": "NBA 2027-28 赛季揭幕夜（预计）",
+  "date": "2027-10-19",
+  "dt": null,
+  "end": null,
+  "status": "expected",
+  "note": "赛程预计 2027 年 8 月中旬公布；按往年惯例揭幕夜在 10 月第三个周二。",
+  "src": "https://basketball2028.com/nba-2027-2028/"
+ },
+ {
+  "id": "nba-christmas-2027",
+  "title": "NBA 圣诞大战",
+  "date": "2027-12-25",
+  "dt": null,
+  "end": null,
+  "status": "expected",
+  "note": "每年固定圣诞节五场全美直播，对阵待 2027-28 赛程公布。",
+  "src": "https://basketball2028.com/nba-2027-2028/"
+ }
+]

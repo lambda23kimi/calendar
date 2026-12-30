@@ -1,0 +1,482 @@
+[
+ {
+  "id": "nba-nyk-20270102-nuggets",
+  "title": "尼克斯 @ 掘金",
+  "date": "2027-01-02",
+  "dt": "2027-01-02T17:00:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，Ball Arena。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270105-blazers",
+  "title": "尼克斯 @ 开拓者",
+  "date": "2027-01-04",
+  "dt": "2027-01-04T22:00:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，Moda Center。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270107-warriors",
+  "title": "尼克斯 @ 勇士",
+  "date": "2027-01-06",
+  "dt": "2027-01-06T22:00:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，Chase Center。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270109-kings",
+  "title": "尼克斯 @ 国王",
+  "date": "2027-01-08",
+  "dt": "2027-01-08T22:00:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，Golden 1 Center。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270112-nuggets",
+  "title": "尼克斯 vs 掘金",
+  "date": "2027-01-11",
+  "dt": "2027-01-11T19:00:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270114-celtics",
+  "title": "尼克斯 @ 凯尔特人",
+  "date": "2027-01-13",
+  "dt": "2027-01-13T19:00:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，TD Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270115-heat",
+  "title": "尼克斯 vs 热火",
+  "date": "2027-01-14",
+  "dt": "2027-01-14T19:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270117-mavericks",
+  "title": "尼克斯 vs 独行侠",
+  "date": "2027-01-16",
+  "dt": "2027-01-16T19:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270118-timberwolves",
+  "title": "尼克斯 vs 森林狼",
+  "date": "2027-01-18",
+  "dt": "2027-01-18T17:00:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270121-raptors",
+  "title": "尼克斯 vs 猛龙",
+  "date": "2027-01-20",
+  "dt": "2027-01-20T19:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270123-hawks",
+  "title": "尼克斯 @ 老鹰",
+  "date": "2027-01-22",
+  "dt": "2027-01-22T19:00:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，State Farm Arena。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270125-clippers",
+  "title": "尼克斯 vs 快船",
+  "date": "2027-01-24",
+  "dt": "2027-01-24T19:00:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270127-suns",
+  "title": "尼克斯 vs 太阳",
+  "date": "2027-01-26",
+  "dt": "2027-01-26T19:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270129-hawks",
+  "title": "尼克斯 vs 老鹰",
+  "date": "2027-01-28",
+  "dt": "2027-01-28T19:00:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270131-lakers",
+  "title": "尼克斯 vs 湖人",
+  "date": "2027-01-30",
+  "dt": "2027-01-30T20:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270202-nets",
+  "title": "尼克斯 @ 篮网",
+  "date": "2027-02-01",
+  "dt": "2027-02-01T19:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，Barclays Center。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270204-pistons",
+  "title": "尼克斯 @ 活塞",
+  "date": "2027-02-03",
+  "dt": "2027-02-03T19:00:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，Little Caesars Arena。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270205-raptors",
+  "title": "尼克斯 vs 猛龙",
+  "date": "2027-02-04",
+  "dt": "2027-02-04T19:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270208-thunder",
+  "title": "尼克斯 @ 雷霆",
+  "date": "2027-02-07",
+  "dt": "2027-02-07T21:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，Paycom Center。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270210-hornets",
+  "title": "尼克斯 vs 黄蜂",
+  "date": "2027-02-09",
+  "dt": "2027-02-09T19:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270212-76ers",
+  "title": "尼克斯 @ 76人",
+  "date": "2027-02-11",
+  "dt": "2027-02-11T19:00:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，Xfinity Mobile Arena。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270214-warriors",
+  "title": "尼克斯 vs 勇士",
+  "date": "2027-02-13",
+  "dt": "2027-02-13T20:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270216-grizzlies",
+  "title": "尼克斯 @ 灰熊",
+  "date": "2027-02-15",
+  "dt": "2027-02-15T20:00:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，FedExForum。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270218-pistons",
+  "title": "尼克斯 @ 活塞",
+  "date": "2027-02-17",
+  "dt": "2027-02-17T19:00:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，Little Caesars Arena。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270226-thunder",
+  "title": "尼克斯 vs 雷霆",
+  "date": "2027-02-25",
+  "dt": "2027-02-25T19:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270228-76ers",
+  "title": "尼克斯 vs 76人",
+  "date": "2027-02-27",
+  "dt": "2027-02-27T20:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270301-bucks",
+  "title": "尼克斯 vs 雄鹿",
+  "date": "2027-02-28",
+  "dt": "2027-02-28T19:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270303-grizzlies",
+  "title": "尼克斯 vs 灰熊",
+  "date": "2027-03-02",
+  "dt": "2027-03-02T19:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270305-mavericks",
+  "title": "尼克斯 @ 独行侠",
+  "date": "2027-03-04",
+  "dt": "2027-03-04T21:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，American Airlines Center。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270308-spurs",
+  "title": "尼克斯 @ 马刺",
+  "date": "2027-03-07",
+  "dt": "2027-03-07T19:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，Frost Bank Center。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270311-clippers",
+  "title": "尼克斯 @ 快船",
+  "date": "2027-03-10",
+  "dt": "2027-03-10T22:30:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，Intuit Dome。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270312-lakers",
+  "title": "尼克斯 @ 湖人",
+  "date": "2027-03-11",
+  "dt": "2027-03-11T22:00:00-05:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，crypto.com Arena。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270314-celtics",
+  "title": "尼克斯 vs 凯尔特人",
+  "date": "2027-03-14",
+  "dt": "2027-03-14T12:00:00-04:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270316-wizards",
+  "title": "尼克斯 @ 奇才",
+  "date": "2027-03-16",
+  "dt": "2027-03-16T19:00:00-04:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，Capital One Arena。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270317-kings",
+  "title": "尼克斯 vs 国王",
+  "date": "2027-03-17",
+  "dt": "2027-03-17T19:30:00-04:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270320-wizards",
+  "title": "尼克斯 vs 奇才",
+  "date": "2027-03-20",
+  "dt": "2027-03-20T13:00:00-04:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270323-pelicans",
+  "title": "尼克斯 vs 鹈鹕",
+  "date": "2027-03-23",
+  "dt": "2027-03-23T19:30:00-04:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270324-rockets",
+  "title": "尼克斯 vs 火箭",
+  "date": "2027-03-24",
+  "dt": "2027-03-24T19:30:00-04:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270326-hornets",
+  "title": "尼克斯 @ 黄蜂",
+  "date": "2027-03-26",
+  "dt": "2027-03-26T19:00:00-04:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，Spectrum Center。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270328-magic",
+  "title": "尼克斯 @ 魔术",
+  "date": "2027-03-28",
+  "dt": "2027-03-28T12:30:00-04:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，Kia Center。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270331-magic",
+  "title": "尼克斯 @ 魔术",
+  "date": "2027-03-30",
+  "dt": "2027-03-30T20:00:00-04:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，Kia Center。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270401-hornets",
+  "title": "尼克斯 vs 黄蜂",
+  "date": "2027-04-01",
+  "dt": "2027-04-01T19:30:00-04:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270402-nets",
+  "title": "尼克斯 @ 篮网",
+  "date": "2027-04-02",
+  "dt": "2027-04-02T19:30:00-04:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，Barclays Center。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270404-celtics",
+  "title": "尼克斯 vs 凯尔特人",
+  "date": "2027-04-04",
+  "dt": "2027-04-04T19:30:00-04:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270407-hawks",
+  "title": "尼克斯 @ 老鹰",
+  "date": "2027-04-06",
+  "dt": "2027-04-06T20:00:00-04:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，State Farm Arena。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270409-bucks",
+  "title": "尼克斯 @ 雄鹿",
+  "date": "2027-04-08",
+  "dt": "2027-04-08T20:00:00-04:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，客场，Fiserv Forum。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270409-pistons",
+  "title": "尼克斯 vs 活塞",
+  "date": "2027-04-09",
+  "dt": "2027-04-09T19:00:00-04:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ },
+ {
+  "id": "nba-nyk-20270411-pacers",
+  "title": "尼克斯 vs 步行者",
+  "date": "2027-04-11",
+  "dt": "2027-04-11T18:00:00-04:00",
+  "end": null,
+  "status": "confirmed",
+  "note": "NBA常规赛，主场，Madison Square Garden。",
+  "src": "https://www.nba.com/knicks/schedule"
+ }
+]

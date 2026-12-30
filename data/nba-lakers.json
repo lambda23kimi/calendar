@@ -1,0 +1,482 @@
+[
+  {
+    "id": "nba-lal-20270102-at-chi",
+    "title": "湖人 @ 公牛",
+    "date": "2027-01-02",
+    "dt": "2027-01-02T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · United Center（Chicago）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270103-at-tor",
+    "title": "湖人 @ 猛龙",
+    "date": "2027-01-03",
+    "dt": "2027-01-03T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Scotiabank Arena（Toronto）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270105-at-wsh",
+    "title": "湖人 @ 奇才",
+    "date": "2027-01-05",
+    "dt": "2027-01-05T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Capital One Arena（Washington）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270107-vs-bos",
+    "title": "湖人 vs 凯尔特人",
+    "date": "2027-01-07",
+    "dt": "2027-01-07T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270108-vs-det",
+    "title": "湖人 vs 活塞",
+    "date": "2027-01-08",
+    "dt": "2027-01-08T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270111-at-lac",
+    "title": "湖人 @ 快船",
+    "date": "2027-01-11",
+    "dt": "2027-01-11T22:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Intuit Dome（Inglewood）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270113-at-por",
+    "title": "湖人 @ 开拓者",
+    "date": "2027-01-13",
+    "dt": "2027-01-13T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Moda Center（Portland）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270114-vs-orl",
+    "title": "湖人 vs 魔术",
+    "date": "2027-01-14",
+    "dt": "2027-01-14T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270117-vs-mil",
+    "title": "湖人 vs 雄鹿",
+    "date": "2027-01-17",
+    "dt": "2027-01-17T21:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270119-at-sac",
+    "title": "湖人 @ 国王",
+    "date": "2027-01-19",
+    "dt": "2027-01-19T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Golden 1 Center（Sacramento）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270121-at-gs",
+    "title": "湖人 @ 勇士",
+    "date": "2027-01-21",
+    "dt": "2027-01-21T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Chase Center（San Francisco）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270122-vs-sac",
+    "title": "湖人 vs 国王",
+    "date": "2027-01-22",
+    "dt": "2027-01-22T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270124-vs-wsh",
+    "title": "湖人 vs 奇才",
+    "date": "2027-01-24",
+    "dt": "2027-01-24T16:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270126-vs-okc",
+    "title": "湖人 vs 雷霆",
+    "date": "2027-01-26",
+    "dt": "2027-01-26T23:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270128-at-ind",
+    "title": "湖人 @ 步行者",
+    "date": "2027-01-28",
+    "dt": "2027-01-28T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Gainbridge Fieldhouse（Indianapolis）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270130-at-ny",
+    "title": "湖人 @ 尼克斯",
+    "date": "2027-01-30",
+    "dt": "2027-01-30T20:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Madison Square Garden（New York）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270131-at-cha",
+    "title": "湖人 @ 黄蜂",
+    "date": "2027-01-31",
+    "dt": "2027-01-31T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Spectrum Center（Charlotte）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270202-at-bos",
+    "title": "湖人 @ 凯尔特人",
+    "date": "2027-02-02",
+    "dt": "2027-02-02T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · TD Garden（Boston）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270204-at-bkn",
+    "title": "湖人 @ 篮网",
+    "date": "2027-02-04",
+    "dt": "2027-02-04T19:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Barclays Center（Brooklyn）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270206-at-sa",
+    "title": "湖人 @ 马刺",
+    "date": "2027-02-06",
+    "dt": "2027-02-06T20:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Frost Bank Center（San Antonio）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270208-at-phx",
+    "title": "湖人 @ 太阳",
+    "date": "2027-02-08",
+    "dt": "2027-02-08T21:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Mortgage Matchup Center（Phoenix）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270210-vs-lac",
+    "title": "湖人 vs 快船",
+    "date": "2027-02-10",
+    "dt": "2027-02-10T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270212-vs-den",
+    "title": "湖人 vs 掘金",
+    "date": "2027-02-12",
+    "dt": "2027-02-12T22:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270216-vs-chi",
+    "title": "湖人 vs 公牛",
+    "date": "2027-02-16",
+    "dt": "2027-02-16T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270218-vs-hou",
+    "title": "湖人 vs 火箭",
+    "date": "2027-02-18",
+    "dt": "2027-02-18T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270226-at-den",
+    "title": "湖人 @ 掘金",
+    "date": "2027-02-26",
+    "dt": "2027-02-26T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Ball Arena（Denver）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270228-at-dal",
+    "title": "湖人 @ 独行侠",
+    "date": "2027-02-28",
+    "dt": "2027-02-28T15:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · American Airlines Center（Dallas）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270302-at-orl",
+    "title": "湖人 @ 魔术",
+    "date": "2027-03-02",
+    "dt": "2027-03-02T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Kia Center（Orlando）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270304-at-phi",
+    "title": "湖人 @ 76人",
+    "date": "2027-03-04",
+    "dt": "2027-03-04T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Xfinity Mobile Arena（Philadelphia）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270306-vs-okc",
+    "title": "湖人 vs 雷霆",
+    "date": "2027-03-06",
+    "dt": "2027-03-06T20:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270307-vs-bkn",
+    "title": "湖人 vs 篮网",
+    "date": "2027-03-07",
+    "dt": "2027-03-07T22:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270311-vs-ny",
+    "title": "湖人 vs 尼克斯",
+    "date": "2027-03-11",
+    "dt": "2027-03-11T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270312-vs-cle",
+    "title": "湖人 vs 骑士",
+    "date": "2027-03-12",
+    "dt": "2027-03-12T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270314-vs-gs",
+    "title": "湖人 vs 勇士",
+    "date": "2027-03-14",
+    "dt": "2027-03-14T22:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270316-at-por",
+    "title": "湖人 @ 开拓者",
+    "date": "2027-03-16",
+    "dt": "2027-03-16T22:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Moda Center（Portland）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270317-vs-phx",
+    "title": "湖人 vs 太阳",
+    "date": "2027-03-17",
+    "dt": "2027-03-17T22:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270319-vs-atl",
+    "title": "湖人 vs 老鹰",
+    "date": "2027-03-19",
+    "dt": "2027-03-19T22:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270321-vs-dal",
+    "title": "湖人 vs 独行侠",
+    "date": "2027-03-21",
+    "dt": "2027-03-21T22:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270323-at-mia",
+    "title": "湖人 @ 热火",
+    "date": "2027-03-23",
+    "dt": "2027-03-23T20:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Kaseya Center（Miami）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270325-at-cle",
+    "title": "湖人 @ 骑士",
+    "date": "2027-03-25",
+    "dt": "2027-03-25T19:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Rocket Arena（Cleveland）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270328-at-hou",
+    "title": "湖人 @ 火箭",
+    "date": "2027-03-28",
+    "dt": "2027-03-28T15:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Toyota Center (Houston)（Houston）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270330-at-mem",
+    "title": "湖人 @ 灰熊",
+    "date": "2027-03-30",
+    "dt": "2027-03-30T20:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · FedExForum（Memphis）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270401-at-okc",
+    "title": "湖人 @ 雷霆",
+    "date": "2027-04-01",
+    "dt": "2027-04-01T21:30:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "客场 · Paycom Center（Oklahoma City）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270404-vs-sa",
+    "title": "湖人 vs 马刺",
+    "date": "2027-04-04",
+    "dt": "2027-04-04T22:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270406-vs-dal",
+    "title": "湖人 vs 独行侠",
+    "date": "2027-04-06",
+    "dt": "2027-04-06T22:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270407-vs-min",
+    "title": "湖人 vs 森林狼",
+    "date": "2027-04-07",
+    "dt": "2027-04-07T22:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270409-vs-min",
+    "title": "湖人 vs 森林狼",
+    "date": "2027-04-09",
+    "dt": "2027-04-09T22:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  },
+  {
+    "id": "nba-lal-20270411-vs-phx",
+    "title": "湖人 vs 太阳",
+    "date": "2027-04-11",
+    "dt": "2027-04-11T20:30:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "主场 · crypto.com Arena（Los Angeles）",
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+  }
+]

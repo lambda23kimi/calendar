@@ -1,0 +1,492 @@
+[
+  {
+    "id": "nba-bulls-2027-01-02-lakers",
+    "title": "公牛 vs 湖人",
+    "date": "2027-01-02",
+    "dt": "2027-01-02T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战湖人。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-01-04-pacers",
+    "title": "公牛 @ 步行者",
+    "date": "2027-01-04",
+    "dt": "2027-01-04T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战步行者。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-01-05-bucks",
+    "title": "公牛 vs 雄鹿",
+    "date": "2027-01-05",
+    "dt": "2027-01-05T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战雄鹿。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-01-07-kings",
+    "title": "公牛 @ 国王",
+    "date": "2027-01-07",
+    "dt": "2027-01-07T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战国王。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-01-09-warriors",
+    "title": "公牛 @ 勇士",
+    "date": "2027-01-09",
+    "dt": "2027-01-09T20:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战勇士。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-01-10-suns",
+    "title": "公牛 @ 太阳",
+    "date": "2027-01-10",
+    "dt": "2027-01-10T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战太阳。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-01-12-jazz",
+    "title": "公牛 @ 爵士",
+    "date": "2027-01-12",
+    "dt": "2027-01-12T21:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战爵士。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-01-14-timberwolves",
+    "title": "公牛 vs 森林狼",
+    "date": "2027-01-14",
+    "dt": "2027-01-14T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战森林狼。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-01-17-raptors",
+    "title": "公牛 vs 猛龙",
+    "date": "2027-01-17",
+    "dt": "2027-01-17T15:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战猛龙。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-01-19-raptors",
+    "title": "公牛 @ 猛龙",
+    "date": "2027-01-19",
+    "dt": "2027-01-19T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战猛龙。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-01-20-nets",
+    "title": "公牛 @ 篮网",
+    "date": "2027-01-20",
+    "dt": "2027-01-20T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战篮网。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-01-23-76ers",
+    "title": "公牛 vs 76人",
+    "date": "2027-01-23",
+    "dt": "2027-01-23T17:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战76人。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-01-25-mavericks",
+    "title": "公牛 vs 独行侠",
+    "date": "2027-01-25",
+    "dt": "2027-01-25T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战独行侠。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-01-26-pacers",
+    "title": "公牛 @ 步行者",
+    "date": "2027-01-26",
+    "dt": "2027-01-26T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战步行者。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-01-28-magic",
+    "title": "公牛 @ 魔术",
+    "date": "2027-01-28",
+    "dt": "2027-01-28T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战魔术。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-01-31-thunder",
+    "title": "公牛 @ 雷霆",
+    "date": "2027-01-31",
+    "dt": "2027-01-31T18:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战雷霆。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-02-02-pistons",
+    "title": "公牛 @ 活塞",
+    "date": "2027-02-02",
+    "dt": "2027-02-02T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战活塞。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-02-04-thunder",
+    "title": "公牛 vs 雷霆",
+    "date": "2027-02-04",
+    "dt": "2027-02-04T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战雷霆。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-02-06-pelicans",
+    "title": "公牛 vs 鹈鹕",
+    "date": "2027-02-06",
+    "dt": "2027-02-06T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战鹈鹕。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-02-08-wizards",
+    "title": "公牛 @ 奇才",
+    "date": "2027-02-08",
+    "dt": "2027-02-08T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战奇才。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-02-09-warriors",
+    "title": "公牛 vs 勇士",
+    "date": "2027-02-09",
+    "dt": "2027-02-09T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战勇士。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-02-11-nuggets",
+    "title": "公牛 @ 掘金",
+    "date": "2027-02-11",
+    "dt": "2027-02-11T21:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战掘金。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-02-14-trail-blazers",
+    "title": "公牛 @ 开拓者",
+    "date": "2027-02-14",
+    "dt": "2027-02-14T15:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战开拓者。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-02-16-lakers",
+    "title": "公牛 @ 湖人",
+    "date": "2027-02-16",
+    "dt": "2027-02-16T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战湖人。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-02-17-clippers",
+    "title": "公牛 @ 快船",
+    "date": "2027-02-17",
+    "dt": "2027-02-17T22:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战快船。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-02-25-hawks",
+    "title": "公牛 vs 老鹰",
+    "date": "2027-02-25",
+    "dt": "2027-02-25T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战老鹰。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-02-27-nets",
+    "title": "公牛 vs 篮网",
+    "date": "2027-02-27",
+    "dt": "2027-02-27T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战篮网。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-03-01-pistons",
+    "title": "公牛 @ 活塞",
+    "date": "2027-03-01",
+    "dt": "2027-03-01T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战活塞。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-03-03-hawks",
+    "title": "公牛 @ 老鹰",
+    "date": "2027-03-03",
+    "dt": "2027-03-03T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战老鹰。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-03-06-hornets",
+    "title": "公牛 vs 黄蜂",
+    "date": "2027-03-06",
+    "dt": "2027-03-06T17:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战黄蜂。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-03-07-trail-blazers",
+    "title": "公牛 vs 开拓者",
+    "date": "2027-03-07",
+    "dt": "2027-03-07T17:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战开拓者。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-03-09-celtics",
+    "title": "公牛 vs 凯尔特人",
+    "date": "2027-03-09",
+    "dt": "2027-03-09T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战凯尔特人。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-03-11-suns",
+    "title": "公牛 vs 太阳",
+    "date": "2027-03-11",
+    "dt": "2027-03-11T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战太阳。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-03-13-grizzlies",
+    "title": "公牛 vs 灰熊",
+    "date": "2027-03-13",
+    "dt": "2027-03-13T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战灰熊。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-03-15-magic",
+    "title": "公牛 vs 魔术",
+    "date": "2027-03-15",
+    "dt": "2027-03-15T20:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战魔术。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-03-17-76ers",
+    "title": "公牛 @ 76人",
+    "date": "2027-03-17",
+    "dt": "2027-03-17T19:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战76人。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-03-20-cavaliers",
+    "title": "公牛 @ 骑士",
+    "date": "2027-03-20",
+    "dt": "2027-03-20T19:30:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战骑士。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-03-22-kings",
+    "title": "公牛 vs 国王",
+    "date": "2027-03-22",
+    "dt": "2027-03-22T20:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战国王。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-03-24-magic",
+    "title": "公牛 vs 魔术",
+    "date": "2027-03-24",
+    "dt": "2027-03-24T20:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战魔术。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-03-25-grizzlies",
+    "title": "公牛 @ 灰熊",
+    "date": "2027-03-25",
+    "dt": "2027-03-25T20:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战灰熊。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-03-27-clippers",
+    "title": "公牛 vs 快船",
+    "date": "2027-03-27",
+    "dt": "2027-03-27T20:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战快船。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-03-29-pacers",
+    "title": "公牛 vs 步行者",
+    "date": "2027-03-29",
+    "dt": "2027-03-29T20:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战步行者。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-03-31-wizards",
+    "title": "公牛 @ 奇才",
+    "date": "2027-03-31",
+    "dt": "2027-03-31T19:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战奇才。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-04-02-pistons",
+    "title": "公牛 vs 活塞",
+    "date": "2027-04-02",
+    "dt": "2027-04-02T20:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战活塞。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-04-04-rockets",
+    "title": "公牛 @ 火箭",
+    "date": "2027-04-04",
+    "dt": "2027-04-04T16:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战火箭。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-04-06-bucks",
+    "title": "公牛 @ 雄鹿",
+    "date": "2027-04-06",
+    "dt": "2027-04-06T20:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战雄鹿。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-04-07-hornets",
+    "title": "公牛 vs 黄蜂",
+    "date": "2027-04-07",
+    "dt": "2027-04-07T20:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战黄蜂。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-04-09-bucks",
+    "title": "公牛 vs 雄鹿",
+    "date": "2027-04-09",
+    "dt": "2027-04-09T20:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛主场迎战雄鹿。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  },
+  {
+    "id": "nba-bulls-2027-04-11-pelicans",
+    "title": "公牛 @ 鹈鹕",
+    "date": "2027-04-11",
+    "dt": "2027-04-11T18:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA常规赛，公牛客场挑战鹈鹕。",
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+  }
+]

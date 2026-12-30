@@ -1,0 +1,482 @@
+[
+  {
+    "id": "nba-gsw-20270102-vs-bkn",
+    "title": "勇士 vs 篮网",
+    "date": "2027-01-02",
+    "dt": "2027-01-02T20:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵篮网。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270106-vs-nyk",
+    "title": "勇士 vs 尼克斯",
+    "date": "2027-01-06",
+    "dt": "2027-01-06T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵尼克斯。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270107-vs-det",
+    "title": "勇士 vs 活塞",
+    "date": "2027-01-07",
+    "dt": "2027-01-07T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵活塞。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270109-vs-chi",
+    "title": "勇士 vs 公牛",
+    "date": "2027-01-09",
+    "dt": "2027-01-09T20:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵公牛。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270112-vs-sac",
+    "title": "勇士 vs 国王",
+    "date": "2027-01-12",
+    "dt": "2027-01-12T23:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵国王。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270113-vs-cha",
+    "title": "勇士 vs 黄蜂",
+    "date": "2027-01-13",
+    "dt": "2027-01-13T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵黄蜂。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270115-at-atl",
+    "title": "勇士 @ 老鹰",
+    "date": "2027-01-15",
+    "dt": "2027-01-15T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵老鹰。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270117-at-mia",
+    "title": "勇士 @ 热火",
+    "date": "2027-01-17",
+    "dt": "2027-01-17T18:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵热火。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270119-at-orl",
+    "title": "勇士 @ 魔术",
+    "date": "2027-01-19",
+    "dt": "2027-01-19T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵魔术。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270121-vs-lal",
+    "title": "勇士 vs 湖人",
+    "date": "2027-01-21",
+    "dt": "2027-01-21T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵湖人。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270122-vs-mil",
+    "title": "勇士 vs 雄鹿",
+    "date": "2027-01-22",
+    "dt": "2027-01-22T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵雄鹿。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270124-vs-okc",
+    "title": "勇士 vs 雷霆",
+    "date": "2027-01-24",
+    "dt": "2027-01-24T20:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵雷霆。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270127-at-por",
+    "title": "勇士 @ 开拓者",
+    "date": "2027-01-27",
+    "dt": "2027-01-27T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵开拓者。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270128-at-uta",
+    "title": "勇士 @ 爵士",
+    "date": "2027-01-28",
+    "dt": "2027-01-28T21:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵爵士。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270130-vs-sas",
+    "title": "勇士 vs 马刺",
+    "date": "2027-01-30",
+    "dt": "2027-01-30T17:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵马刺。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270201-vs-sas",
+    "title": "勇士 vs 马刺",
+    "date": "2027-02-01",
+    "dt": "2027-02-01T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵马刺。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270203-at-lac",
+    "title": "勇士 @ 快船",
+    "date": "2027-02-03",
+    "dt": "2027-02-03T22:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵快船。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270205-at-cha",
+    "title": "勇士 @ 黄蜂",
+    "date": "2027-02-05",
+    "dt": "2027-02-05T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵黄蜂。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270207-at-det",
+    "title": "勇士 @ 活塞",
+    "date": "2027-02-07",
+    "dt": "2027-02-07T15:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵活塞。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270209-at-chi",
+    "title": "勇士 @ 公牛",
+    "date": "2027-02-09",
+    "dt": "2027-02-09T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵公牛。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270210-at-bos",
+    "title": "勇士 @ 凯尔特人",
+    "date": "2027-02-10",
+    "dt": "2027-02-10T19:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵凯尔特人。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270213-at-nyk",
+    "title": "勇士 @ 尼克斯",
+    "date": "2027-02-13",
+    "dt": "2027-02-13T20:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵尼克斯。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270215-vs-ind",
+    "title": "勇士 vs 步行者",
+    "date": "2027-02-15",
+    "dt": "2027-02-15T19:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵步行者。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270217-vs-nop",
+    "title": "勇士 vs 鹈鹕",
+    "date": "2027-02-17",
+    "dt": "2027-02-17T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵鹈鹕。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270225-vs-dal",
+    "title": "勇士 vs 独行侠",
+    "date": "2027-02-25",
+    "dt": "2027-02-25T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵独行侠。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270301-at-hou",
+    "title": "勇士 @ 火箭",
+    "date": "2027-03-01",
+    "dt": "2027-03-01T20:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵火箭。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270302-at-dal",
+    "title": "勇士 @ 独行侠",
+    "date": "2027-03-02",
+    "dt": "2027-03-02T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵独行侠。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270304-vs-was",
+    "title": "勇士 vs 奇才",
+    "date": "2027-03-04",
+    "dt": "2027-03-04T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵奇才。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270307-vs-hou",
+    "title": "勇士 vs 火箭",
+    "date": "2027-03-07",
+    "dt": "2027-03-07T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵火箭。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270309-vs-por",
+    "title": "勇士 vs 开拓者",
+    "date": "2027-03-09",
+    "dt": "2027-03-09T23:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵开拓者。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270310-at-sac",
+    "title": "勇士 @ 国王",
+    "date": "2027-03-10",
+    "dt": "2027-03-10T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵国王。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270312-at-den",
+    "title": "勇士 @ 掘金",
+    "date": "2027-03-12",
+    "dt": "2027-03-12T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵掘金。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270314-at-lal",
+    "title": "勇士 @ 湖人",
+    "date": "2027-03-14",
+    "dt": "2027-03-14T22:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵湖人。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270316-vs-cle",
+    "title": "勇士 vs 骑士",
+    "date": "2027-03-16",
+    "dt": "2027-03-16T22:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵骑士。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270317-vs-mem",
+    "title": "勇士 vs 灰熊",
+    "date": "2027-03-17",
+    "dt": "2027-03-17T22:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵灰熊。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270319-vs-por",
+    "title": "勇士 vs 开拓者",
+    "date": "2027-03-19",
+    "dt": "2027-03-19T22:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵开拓者。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270322-vs-atl",
+    "title": "勇士 vs 老鹰",
+    "date": "2027-03-22",
+    "dt": "2027-03-22T22:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵老鹰。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270324-vs-phi",
+    "title": "勇士 vs 76人",
+    "date": "2027-03-24",
+    "dt": "2027-03-24T22:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵76人。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270325-vs-tor",
+    "title": "勇士 vs 猛龙",
+    "date": "2027-03-25",
+    "dt": "2027-03-25T22:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵猛龙。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270327-at-was",
+    "title": "勇士 @ 奇才",
+    "date": "2027-03-27",
+    "dt": "2027-03-27T19:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵奇才。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270329-at-bkn",
+    "title": "勇士 @ 篮网",
+    "date": "2027-03-29",
+    "dt": "2027-03-29T19:30:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵篮网。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270331-at-phi",
+    "title": "勇士 @ 76人",
+    "date": "2027-03-31",
+    "dt": "2027-03-31T19:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵76人。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270402-at-min",
+    "title": "勇士 @ 森林狼",
+    "date": "2027-04-02",
+    "dt": "2027-04-02T19:30:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵森林狼。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270404-at-sac",
+    "title": "勇士 @ 国王",
+    "date": "2027-04-04",
+    "dt": "2027-04-04T18:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵国王。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270406-vs-phx",
+    "title": "勇士 vs 太阳",
+    "date": "2027-04-06",
+    "dt": "2027-04-06T23:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵太阳。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270408-at-okc",
+    "title": "勇士 @ 雷霆",
+    "date": "2027-04-08",
+    "dt": "2027-04-08T21:30:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵雷霆。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270409-at-okc",
+    "title": "勇士 @ 雷霆",
+    "date": "2027-04-09",
+    "dt": "2027-04-09T20:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士客场对阵雷霆。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  },
+  {
+    "id": "nba-gsw-20270411-vs-uta",
+    "title": "勇士 vs 爵士",
+    "date": "2027-04-11",
+    "dt": "2027-04-11T20:30:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 常规赛，勇士主场对阵爵士。",
+    "src": "https://fantasydata.com/nba/golden-state-warriors-schedule"
+  }
+]

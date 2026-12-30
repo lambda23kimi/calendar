@@ -1,0 +1,192 @@
+[
+  {
+    "id": "ucl-2627-ko-playoff-draw",
+    "title": "欧冠淘汰赛附加赛抽签",
+    "date": "2027-01-29",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "联赛阶段第 9–24 名球队抽签决定附加赛对阵。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-ko-playoff-1leg-1",
+    "title": "欧冠淘汰赛附加赛首回合",
+    "date": "2027-02-16",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "联赛阶段第 9–24 名球队两回合争夺 16 强席位，对阵抽签后确定。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-ko-playoff-1leg-2",
+    "title": "欧冠淘汰赛附加赛首回合",
+    "date": "2027-02-17",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "联赛阶段第 9–24 名球队两回合争夺 16 强席位，对阵抽签后确定。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-ko-playoff-2leg-1",
+    "title": "欧冠淘汰赛附加赛次回合",
+    "date": "2027-02-23",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "附加赛次回合，胜者晋级 16 强。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-ko-playoff-2leg-2",
+    "title": "欧冠淘汰赛附加赛次回合",
+    "date": "2027-02-24",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "附加赛次回合，胜者晋级 16 强。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-r16-draw",
+    "title": "欧冠 16 强抽签",
+    "date": "2027-02-26",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "16 强、8 强、半决赛对阵路径一并抽签确定。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-r16-1leg-1",
+    "title": "欧冠 16 强首回合",
+    "date": "2027-03-09",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "16 强两回合淘汰赛首回合，对阵抽签后确定。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-r16-1leg-2",
+    "title": "欧冠 16 强首回合",
+    "date": "2027-03-10",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "16 强两回合淘汰赛首回合，对阵抽签后确定。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-r16-2leg-1",
+    "title": "欧冠 16 强次回合",
+    "date": "2027-03-16",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "16 强次回合，胜者晋级 8 强。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-r16-2leg-2",
+    "title": "欧冠 16 强次回合",
+    "date": "2027-03-17",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "16 强次回合，胜者晋级 8 强。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-qf-1leg-1",
+    "title": "欧冠 8 强首回合",
+    "date": "2027-04-06",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "8 强两回合淘汰赛首回合。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-qf-1leg-2",
+    "title": "欧冠 8 强首回合",
+    "date": "2027-04-07",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "8 强两回合淘汰赛首回合。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-qf-2leg-1",
+    "title": "欧冠 8 强次回合",
+    "date": "2027-04-13",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "8 强次回合，胜者晋级半决赛。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-qf-2leg-2",
+    "title": "欧冠 8 强次回合",
+    "date": "2027-04-14",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "8 强次回合，胜者晋级半决赛。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-sf-1leg-1",
+    "title": "欧冠半决赛首回合",
+    "date": "2027-04-27",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "半决赛两回合淘汰赛首回合。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-sf-1leg-2",
+    "title": "欧冠半决赛首回合",
+    "date": "2027-04-28",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "半决赛两回合淘汰赛首回合。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-sf-2leg-1",
+    "title": "欧冠半决赛次回合",
+    "date": "2027-05-04",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "半决赛次回合，胜者晋级马德里决赛。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-sf-2leg-2",
+    "title": "欧冠半决赛次回合",
+    "date": "2027-05-05",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "半决赛次回合，胜者晋级马德里决赛。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  },
+  {
+    "id": "ucl-2627-final",
+    "title": "欧冠决赛",
+    "date": "2027-06-05",
+    "dt": null,
+    "end": null,
+    "status": "confirmed",
+    "note": "决赛在马德里大都会球场举行，开球时间待 UEFA 公布。",
+    "src": "https://www.uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-draws-format-final/"
+  }
+]

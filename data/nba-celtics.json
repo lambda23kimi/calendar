@@ -1,0 +1,492 @@
+[
+  {
+    "id": "nba-celtics-2027-01-01-uta",
+    "title": "凯尔特人 @ 爵士",
+    "date": "2027-01-01",
+    "dt": "2027-01-01T21:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战爵士。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-01-02-por",
+    "title": "凯尔特人 @ 开拓者",
+    "date": "2027-01-02",
+    "dt": "2027-01-02T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战开拓者。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-01-04-phx",
+    "title": "凯尔特人 @ 太阳",
+    "date": "2027-01-04",
+    "dt": "2027-01-04T21:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战太阳。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-01-07-lal",
+    "title": "凯尔特人 @ 湖人",
+    "date": "2027-01-07",
+    "dt": "2027-01-07T22:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战湖人。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-01-09-lac",
+    "title": "凯尔特人 @ 快船",
+    "date": "2027-01-09",
+    "dt": "2027-01-09T22:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战快船。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-01-11-hou",
+    "title": "凯尔特人 vs 火箭",
+    "date": "2027-01-11",
+    "dt": "2027-01-11T19:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战火箭。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-01-13-nyk",
+    "title": "凯尔特人 vs 尼克斯",
+    "date": "2027-01-13",
+    "dt": "2027-01-13T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战尼克斯。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-01-16-bkn",
+    "title": "凯尔特人 vs 篮网",
+    "date": "2027-01-16",
+    "dt": "2027-01-16T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战篮网。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-01-18-was",
+    "title": "凯尔特人 @ 奇才",
+    "date": "2027-01-18",
+    "dt": "2027-01-18T15:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战奇才。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-01-20-ind",
+    "title": "凯尔特人 vs 步行者",
+    "date": "2027-01-20",
+    "dt": "2027-01-20T19:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战步行者。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-01-21-phi",
+    "title": "凯尔特人 vs 76人",
+    "date": "2027-01-21",
+    "dt": "2027-01-21T19:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战76人。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-01-23-cha",
+    "title": "凯尔特人 vs 黄蜂",
+    "date": "2027-01-23",
+    "dt": "2027-01-23T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战黄蜂。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-01-25-tor",
+    "title": "凯尔特人 vs 猛龙",
+    "date": "2027-01-25",
+    "dt": "2027-01-25T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战猛龙。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-01-27-lac",
+    "title": "凯尔特人 vs 快船",
+    "date": "2027-01-27",
+    "dt": "2027-01-27T19:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战快船。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-01-29-phx",
+    "title": "凯尔特人 vs 太阳",
+    "date": "2027-01-29",
+    "dt": "2027-01-29T19:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战太阳。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-01-31-tor",
+    "title": "凯尔特人 @ 猛龙",
+    "date": "2027-01-31",
+    "dt": "2027-01-31T18:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战猛龙。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-02-02-lal",
+    "title": "凯尔特人 vs 湖人",
+    "date": "2027-02-02",
+    "dt": "2027-02-02T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战湖人。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-02-04-cha",
+    "title": "凯尔特人 @ 黄蜂",
+    "date": "2027-02-04",
+    "dt": "2027-02-04T19:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战黄蜂。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-02-05-atl",
+    "title": "凯尔特人 @ 老鹰",
+    "date": "2027-02-05",
+    "dt": "2027-02-05T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战老鹰。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-02-07-phi",
+    "title": "凯尔特人 @ 76人",
+    "date": "2027-02-07",
+    "dt": "2027-02-07T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战76人。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-02-09-den",
+    "title": "凯尔特人 vs 掘金",
+    "date": "2027-02-09",
+    "dt": "2027-02-09T19:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战掘金。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-02-10-gsw",
+    "title": "凯尔特人 vs 勇士",
+    "date": "2027-02-10",
+    "dt": "2027-02-10T19:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战勇士。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-02-12-min",
+    "title": "凯尔特人 vs 森林狼",
+    "date": "2027-02-12",
+    "dt": "2027-02-12T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战森林狼。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-02-14-tor",
+    "title": "凯尔特人 vs 猛龙",
+    "date": "2027-02-14",
+    "dt": "2027-02-14T13:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战猛龙。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-02-17-okc",
+    "title": "凯尔特人 @ 雷霆",
+    "date": "2027-02-17",
+    "dt": "2027-02-17T21:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战雷霆。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-02-18-mem",
+    "title": "凯尔特人 @ 灰熊",
+    "date": "2027-02-18",
+    "dt": "2027-02-18T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战灰熊。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-02-26-cle",
+    "title": "凯尔特人 vs 骑士",
+    "date": "2027-02-26",
+    "dt": "2027-02-26T19:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战骑士。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-02-28-min",
+    "title": "凯尔特人 @ 森林狼",
+    "date": "2027-02-28",
+    "dt": "2027-02-28T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战森林狼。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-03-02-ind",
+    "title": "凯尔特人 @ 步行者",
+    "date": "2027-03-02",
+    "dt": "2027-03-02T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战步行者。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-03-05-det",
+    "title": "凯尔特人 @ 活塞",
+    "date": "2027-03-05",
+    "dt": "2027-03-05T19:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战活塞。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-03-07-phi",
+    "title": "凯尔特人 vs 76人",
+    "date": "2027-03-07",
+    "dt": "2027-03-07T13:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战76人。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-03-09-chi",
+    "title": "凯尔特人 @ 公牛",
+    "date": "2027-03-09",
+    "dt": "2027-03-09T20:00:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战公牛。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-03-11-mem",
+    "title": "凯尔特人 vs 灰熊",
+    "date": "2027-03-11",
+    "dt": "2027-03-11T19:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战灰熊。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-03-12-okc",
+    "title": "凯尔特人 vs 雷霆",
+    "date": "2027-03-12",
+    "dt": "2027-03-12T19:30:00-05:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战雷霆。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-03-14-nyk",
+    "title": "凯尔特人 @ 尼克斯",
+    "date": "2027-03-14",
+    "dt": "2027-03-14T12:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战尼克斯。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-03-16-sac",
+    "title": "凯尔特人 vs 国王",
+    "date": "2027-03-16",
+    "dt": "2027-03-16T19:30:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战国王。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-03-18-orl",
+    "title": "凯尔特人 vs 魔术",
+    "date": "2027-03-18",
+    "dt": "2027-03-18T19:30:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战魔术。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-03-21-nop",
+    "title": "凯尔特人 vs 鹈鹕",
+    "date": "2027-03-21",
+    "dt": "2027-03-21T15:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战鹈鹕。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-03-23-bkn",
+    "title": "凯尔特人 @ 篮网",
+    "date": "2027-03-23",
+    "dt": "2027-03-23T19:30:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战篮网。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-03-24-sas",
+    "title": "凯尔特人 vs 马刺",
+    "date": "2027-03-24",
+    "dt": "2027-03-24T19:30:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战马刺。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-03-27-mia",
+    "title": "凯尔特人 @ 热火",
+    "date": "2027-03-27",
+    "dt": "2027-03-27T20:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战热火。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-03-28-nop",
+    "title": "凯尔特人 @ 鹈鹕",
+    "date": "2027-03-28",
+    "dt": "2027-03-28T19:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战鹈鹕。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-03-30-ind",
+    "title": "凯尔特人 @ 步行者",
+    "date": "2027-03-30",
+    "dt": "2027-03-30T20:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战步行者。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-04-01-cle",
+    "title": "凯尔特人 @ 骑士",
+    "date": "2027-04-01",
+    "dt": "2027-04-01T19:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战骑士。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-04-02-mia",
+    "title": "凯尔特人 vs 热火",
+    "date": "2027-04-02",
+    "dt": "2027-04-02T19:30:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战热火。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-04-04-nyk",
+    "title": "凯尔特人 @ 尼克斯",
+    "date": "2027-04-04",
+    "dt": "2027-04-04T19:30:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战尼克斯。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-04-07-orl",
+    "title": "凯尔特人 @ 魔术",
+    "date": "2027-04-07",
+    "dt": "2027-04-07T19:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战魔术。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-04-09-atl",
+    "title": "凯尔特人 @ 老鹰",
+    "date": "2027-04-09",
+    "dt": "2027-04-09T19:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人客场挑战老鹰。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  },
+  {
+    "id": "nba-celtics-2027-04-11-mil",
+    "title": "凯尔特人 vs 雄鹿",
+    "date": "2027-04-11",
+    "dt": "2027-04-11T18:00:00-04:00",
+    "end": null,
+    "status": "confirmed",
+    "note": "NBA 2026-27 常规赛，凯尔特人主场迎战雄鹿。",
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+  }
+]

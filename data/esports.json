@@ -1,0 +1,112 @@
+[
+ {
+  "id": "esports-vct-kickoff-2027",
+  "title": "VALORANT VCT Kickoff 2027",
+  "date": "2027-01-11",
+  "dt": null,
+  "end": "2027-02-07",
+  "status": "confirmed",
+  "note": "四赛区揭幕战：圣保罗/柏林/曼谷/杭州（太平洋赛区1月11日先行，其余赛区1月14日起）",
+  "src": "https://www.strafe.com/news/read/riot-games-confirms-masters-champions-2027-locations/"
+ },
+ {
+  "id": "esports-vct-masters-seoul",
+  "title": "VALORANT Masters 首尔",
+  "date": "2027-02-20",
+  "dt": null,
+  "end": "2027-03-07",
+  "status": "confirmed",
+  "note": "韩国首尔（高阳），VCT 首站大师赛",
+  "src": "https://www.strafe.com/news/read/riot-games-confirms-masters-champions-2027-locations/"
+ },
+ {
+  "id": "esports-lol-first-stand-2027",
+  "title": "英雄联盟 First Stand: All In",
+  "date": "2027-03-01",
+  "dt": null,
+  "end": null,
+  "status": "expected",
+  "note": "预计 2027 年初赛季揭幕，中国举办，日期未官宣",
+  "src": "https://lolesports.com/en-US/news/lol-esports-2027-and-beyond"
+ },
+ {
+  "id": "esports-cs2-major-buenos-aires",
+  "title": "CS2 Major 布宜诺斯艾利斯",
+  "date": "2027-05-31",
+  "dt": null,
+  "end": "2027-06-20",
+  "status": "confirmed",
+  "note": "阿根廷布宜诺斯艾利斯，FiReSPORTS 主办，淘汰赛 Movistar Arena",
+  "src": "https://www.gamermarkt.com/blog/cs2-major-schedule/"
+ },
+ {
+  "id": "esports-vct-masters-valencia",
+  "title": "VALORANT Masters 瓦伦西亚",
+  "date": "2027-06-05",
+  "dt": null,
+  "end": "2027-06-20",
+  "status": "confirmed",
+  "note": "西班牙瓦伦西亚，第二站大师赛",
+  "src": "https://www.strafe.com/news/read/riot-games-confirms-masters-champions-2027-locations/"
+ },
+ {
+  "id": "esports-lol-msi-2027",
+  "title": "英雄联盟 MSI 2027",
+  "date": "2027-07-01",
+  "dt": null,
+  "end": null,
+  "status": "expected",
+  "note": "预计 2027 年年中，西班牙瓦伦西亚 Feria de Valencia，日期未官宣",
+  "src": "https://lolesports.com/en-US/news/lol-esports-2027-and-beyond"
+ },
+ {
+  "id": "esports-ewc-2027",
+  "title": "电竞世界杯 Esports World Cup 2027",
+  "date": "2027-07-01",
+  "dt": null,
+  "end": "2027-08-31",
+  "status": "expected",
+  "note": "预计 2027 年 7-8 月，沙特利雅得，多项目（含 Dota 2）",
+  "src": "https://www.esportagenda.com/blog/esports-calendar-2027"
+ },
+ {
+  "id": "esports-dota-ti-2027",
+  "title": "Dota 2 国际邀请赛 TI 2027",
+  "date": "2027-08-01",
+  "dt": null,
+  "end": null,
+  "status": "expected",
+  "note": "预计 2027 年 8 月窗口，Valve 未官宣城市与日期",
+  "src": "https://www.esportagenda.com/blog/esports-calendar-2027"
+ },
+ {
+  "id": "esports-vct-champions-2027",
+  "title": "VALORANT Champions 2027",
+  "date": "2027-09-16",
+  "dt": null,
+  "end": "2027-10-10",
+  "status": "confirmed",
+  "note": "美国奥斯汀，VCT 年度总决赛",
+  "src": "https://www.strafe.com/news/read/riot-games-confirms-masters-champions-2027-locations/"
+ },
+ {
+  "id": "esports-lol-worlds-2027",
+  "title": "英雄联盟 S17 全球总决赛",
+  "date": "2027-10-15",
+  "dt": null,
+  "end": "2027-11-14",
+  "status": "expected",
+  "note": "预计 10 月中-11 月中（KeSPA 暂定 10/15-11/14），瑞士轮名古屋、淘汰赛水原、决赛首尔",
+  "src": "https://lolesports.com/en-US/news/lol-esports-2027-and-beyond"
+ },
+ {
+  "id": "esports-cs2-major-shanghai",
+  "title": "CS2 Major 上海",
+  "date": "2027-11-22",
+  "dt": null,
+  "end": "2027-12-12",
+  "status": "confirmed",
+  "note": "中国上海，完美世界主办",
+  "src": "https://www.gamermarkt.com/blog/cs2-major-schedule/"
+ }
+]
