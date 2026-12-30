@@ -13,17 +13,17 @@ aside{width:264px;flex:none;padding:44px 30px;border-right:1px solid var(--line)
 h1{font-size:29px;line-height:1.28;font-weight:700;letter-spacing:-.01em;margin:14px 0 10px}
 .sub{color:var(--mut);font-size:13.5px;line-height:1.75;margin:0 0 34px}
 .lbl{font-size:11px;font-weight:700;letter-spacing:.18em;color:var(--mut);margin:0 0 8px}
-.ch{display:flex;align-items:center;gap:10px;flex-wrap:wrap;width:100%;text-align:left;padding:11px 12px;margin:2px -12px;border-radius:10px;transition:background .15s}
+.ch{display:flex;align-items:center;gap:10px;flex-wrap:wrap;text-align:left;padding:11px 12px;margin:2px -12px;border-radius:10px;transition:background .15s}
 .ch:hover{background:#eef1f6}.ch:hover{background:#eef1f6}
 
 
 .ch b{font-size:15px;font-weight:600;white-space:nowrap}
 .ch .n{margin-left:auto;color:var(--mut);font-size:12px;font-variant-numeric:tabular-nums}
-.ch .pick{display:flex;align-items:center;gap:11px;cursor:pointer;flex:1;padding:6px 0}.ch input{appearance:none;width:20px;height:20px;margin:0;flex:none;border:1.5px solid #c9d2de;border-radius:6px;background:#fff;cursor:pointer;position:relative;transition:background-color .12s,border-color .12s}
+.ch .pick{display:flex;align-items:center;gap:11px;cursor:pointer;flex:1;min-width:0;padding:6px 0}.ch input{appearance:none;width:20px;height:20px;margin:0;flex:none;border:1.5px solid #c9d2de;border-radius:6px;background:#fff;cursor:pointer;position:relative;transition:background-color .12s,border-color .12s}
 .ch input:checked{background:var(--c);border-color:var(--c)}
 .ch input:checked::after{content:"";position:absolute;left:6px;top:2.5px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
 .ch input:focus-visible{outline:2px solid var(--c);outline-offset:2px}
-.ch .acts{margin-left:31px;width:100%;display:flex;gap:6px;padding-bottom:2px}
+.ch .acts{margin-left:31px;width:calc(100% - 31px);display:flex;gap:6px;padding-bottom:2px}
 .ch .acts a,.ch .acts button{font-size:12.5px;color:#4b5563;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:#fff}
 .ch .acts a:hover,.ch .acts button:hover{background:#e6eaf0;color:var(--ink)}
 .ch.off b{color:#9aa3b2}
@@ -104,21 +104,22 @@ main{padding:18px 12px 44px}
 </div>
 <div id="cal"></div>
 <div class="detail" id="detail"></div>
-</main></div>
+</main></div><div id="toast" role="status"></div>
 <script>
 const DATA=__DATA__, BASE="__BASE__";
-const COLORS=[["#2f6bff","#eaf1ff"],["#7c5cff","#f0ebff"],["#e5484d","#ffecec"],["#0e9f6e","#e6f7ef"],["#d97706","#fdf3e3"],["#0891b2","#e6f6fa"]];
+const COLORS=[["#1d4ed8","#e3ecfd"],["#9333ea","#f3e8fd"],["#dc2626","#fde8e8"],["#059669","#e0f5ec"],["#ea580c","#fdeee3"],["#0891b2","#e0f4f9"]];
 let sel=new Set([0]), view="month", cur=new Date(2027,0,1);
 const $=s=>document.querySelector(s), pad=n=>String(n).padStart(2,"0");
 const fmt=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
 function evOn(day){const s=fmt(day);let out=[];DATA.forEach((c,i)=>{if(sel.has(i))c.events.forEach(e=>{if(e.date<=s&&s<=(e.end||e.date))out.push({...e,ci:i})})});const seen=new Set();return out.filter(e=>{const k=e.title+"|"+e.date;if(seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>a.date<b.date?-1:1)}
 function timeStr(e){if(!e.dt)return"全天";return new Date(e.dt).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false})+"（北京时间）"}
+let toastTimer;function toast(msg){const t=$("#toast");t.textContent=msg;t.className="show";clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.className="",2600)}
 function renderChannels(){
  $("#channels").innerHTML=DATA.map((c,i)=>`<div class="ch ${sel.has(i)?'':'off'}" style="--c:${COLORS[i%6][0]}">
  <label class="pick"><input type="checkbox" data-i="${i}" ${sel.has(i)?'checked':''}><b>${c.name}</b></label>
- <span class="acts"><a href="webcal://${BASE.replace("https://","")}/${c.slug}.ics" title="订阅到日历 App">订阅</a><button data-copy="${c.slug}">复制链接</button></span></div>`).join("");
+ <span class="acts"><button data-sub="${c.slug}">订阅</button></span></div>`).join("");
  document.querySelectorAll(".ch input").forEach(b=>b.onchange=()=>{b.checked?sel.add(+b.dataset.i):sel.delete(+b.dataset.i);renderChannels();render()});
- document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(BASE+"/"+b.dataset.copy+".ics");b.textContent="已复制";setTimeout(()=>b.textContent="复制链接",1400)});
+ document.querySelectorAll("[data-sub]").forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(BASE+"/"+b.dataset.sub+".ics");toast("订阅链接已复制，去粘贴到你的日历里面去")});
 }
 document.querySelectorAll(".views button").forEach(b=>b.onclick=()=>{view=b.dataset.v;document.querySelectorAll(".views button").forEach(x=>x.classList.toggle("on",x===b));render()});
 $("#prev").onclick=()=>move(-1);$("#next").onclick=()=>move(1);
