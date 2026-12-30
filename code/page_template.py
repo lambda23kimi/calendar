@@ -2,9 +2,12 @@ PAGE_TEMPLATE = r"""<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lambda23 Calendar · 主题订阅日历</title>
-<meta name="description" content="Lambda23 Calendar：宏观重磅、全球央行、中国数据、美国数据订阅日历。">
+<meta name="description" content="Lambda23 Calendar：财经、体育、娱乐 14 个主题免费订阅日历，NBA、F1、欧冠、央行决议、经济数据。">
 <style>
-:root{--bg:#f7f8fa;--panel:#fff;--ink:#14181f;--mut:#7c8594;--line:#e6e9ee;--acc:#2f6bff;--accsoft:#eaf1ff}
+:root{--bg:#f8fafc;--panel:#fff;--ink:#0f172a;--mut:#475569;--mut2:#64748b;--faint:#94a3b8;--line:#e2e8f0;--acc:#2563eb;--accsoft:#eff6ff;--hover:#eef2f7}
+@media(prefers-color-scheme:dark){:root{--bg:#0f172a;--panel:#1e293b;--ink:#f8fafc;--mut:#cbd5e1;--mut2:#94a3b8;--faint:#64748b;--line:#334155;--acc:#60a5fa;--accsoft:#1e3a5f;--hover:#273549}}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"SF Pro Text","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--acc);text-decoration:none}button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
 .layout{display:flex;min-height:100vh;max-width:1440px;margin:0 auto}
@@ -14,47 +17,47 @@ h1{font-size:29px;line-height:1.28;font-weight:700;letter-spacing:-.01em;margin:
 .sub{color:var(--mut);font-size:13.5px;line-height:1.75;margin:0 0 34px}
 .lbl{font-size:11px;font-weight:700;letter-spacing:.18em;color:var(--mut);margin:0 0 8px}
 .ch{display:flex;align-items:center;gap:8px;text-align:left;padding:7px 8px;margin:1px -8px;border-radius:10px;transition:background .15s}
-.ch:hover{background:#eef1f6}.ch:hover{background:#eef1f6}
+.ch:hover{background:var(--hover)}
 
 
 .ch b{font-size:15px;font-weight:600;white-space:nowrap}
 .ch .n{margin-left:auto;color:var(--mut);font-size:12px;font-variant-numeric:tabular-nums}
-.ch .pick{display:flex;align-items:center;gap:9px;cursor:pointer;flex:1;min-width:0;padding:2px 0}.ch input{appearance:none;width:20px;height:20px;margin:0;flex:none;border:1.5px solid #c9d2de;border-radius:6px;background:#fff;cursor:pointer;position:relative;transition:background-color .12s,border-color .12s}
+.ch .pick{display:flex;align-items:center;gap:9px;cursor:pointer;flex:1;min-width:0;padding:2px 0}.ch input{appearance:none;width:20px;height:20px;margin:0;flex:none;border:1.5px solid var(--faint);border-radius:6px;background:var(--panel);cursor:pointer;position:relative;transition:background-color .12s,border-color .12s}
 .ch input:checked{background:var(--c);border-color:var(--c)}
 .ch input:checked{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.5l2.5 2.5 4.5-5.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-size:12px;background-position:center;background-repeat:no-repeat}
 .ch input:focus-visible{outline:2px solid var(--c);outline-offset:2px}
 .ch .acts{margin-left:auto;display:flex}
-.ch .acts a,.ch .acts button{font-size:12px;color:#4b5563;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff}
-.ch .acts a:hover,.ch .acts button:hover{background:#e6eaf0;color:var(--ink)}
-.ch.off b{color:#9aa3b2}
+.ch .acts a,.ch .acts button{font-size:12.5px;color:var(--mut);padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel)}
+.ch .acts a:hover,.ch .acts button:hover{background:var(--hover);color:var(--ink)}
+.ch.off b{color:var(--faint)}
 .desc{color:var(--mut);font-size:13px;line-height:1.75;margin:20px 0 0;min-height:44px}
 .subrow{display:flex;gap:8px;margin-top:18px}
 .btn{flex:1;text-align:center;background:var(--ink);color:#fff;padding:12px;border-radius:999px;font-weight:600;font-size:14px;transition:background .15s}
 .btn:hover{background:#1d4fd1}
-.ghost{border:1px solid var(--line);background:var(--panel);padding:12px 16px;border-radius:999px;font-size:14px;color:#4b5563}
-.note{color:#9aa3b2;font-size:12px;line-height:1.85;margin-top:30px}
+.ghost{border:1px solid var(--line);background:var(--panel);padding:12px 16px;border-radius:999px;font-size:14px;color:var(--mut)}
+.note{color:var(--mut2);font-size:12px;line-height:1.85;margin-top:30px}
 main{flex:1;padding:24px 28px 40px;min-width:0}
-#sideBtn{width:36px;height:36px;border-radius:9px;border:1px solid var(--line);background:#fff;color:#4b5563;font-size:16px}
-#sideBtn:hover{background:#eef1f6}
+#sideBtn{width:38px;height:38px;border-radius:9px;border:1px solid var(--line);background:var(--panel);color:var(--mut);font-size:16px}
+#sideBtn:hover{background:var(--hover)}
 aside{transition:margin-left .25s ease,opacity .2s ease}
 .layout.side-off aside{margin-left:-232px;opacity:0;pointer-events:none}
 .bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
 .bar h2{font-size:22px;font-weight:700;letter-spacing:-.01em;margin:0}
-.nav{display:flex;gap:2px}.nav button{width:34px;height:34px;border-radius:50%;color:#4b5563;font-size:16px}
-.nav button:hover{background:#eef1f6}.nav #todayBtn{width:auto;padding:0 14px;border-radius:999px;font-size:13.5px;border:1px solid var(--line);background:var(--panel)}
-.views{margin-left:auto;display:flex;gap:2px;border:1px solid var(--line);border-radius:9px;padding:3px;background:#fff}
-.views button{padding:6px 18px;border-radius:6px;color:var(--mut);font-weight:600;font-size:14px;transition:background-color .15s,color .15s}
+.nav{display:flex;gap:2px}.nav button{width:38px;height:38px;border-radius:50%;color:var(--mut);font-size:16px}
+.nav button:hover{background:var(--hover)}.nav #todayBtn{width:auto;padding:0 14px;border-radius:999px;font-size:13.5px;border:1px solid var(--line);background:var(--panel)}
+.views{margin-left:auto;display:flex;gap:2px;border:1px solid var(--line);border-radius:9px;padding:3px;background:var(--panel)}
+.views button{padding:8px 18px;border-radius:6px;color:var(--mut);font-weight:600;font-size:14px;transition:background-color .15s,color .15s}
 .views button.on{background:var(--ink);color:#fff}
 .grid{display:grid;grid-template-columns:repeat(7,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--panel)}
 .dow{color:var(--mut);font-size:12px;font-weight:600;text-align:left;padding:10px 12px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
 .cell{min-height:92px;padding:6px 7px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
-.cell.dim{background:#fbfaf7}.cell.dim .d{color:#c3cad4}
-.cell .d{display:inline-flex;align-items:center;justify-content:center;width:25px;height:25px;font-size:13px;font-weight:600;color:#4b5563;border-radius:50%;margin-bottom:4px;font-variant-numeric:tabular-nums}
+.cell.dim{background:var(--bg)}.cell.dim .d{color:var(--faint)}
+.cell .d{display:inline-flex;align-items:center;justify-content:center;width:25px;height:25px;font-size:13px;font-weight:600;color:var(--mut);border-radius:50%;margin-bottom:4px;font-variant-numeric:tabular-nums}
 .cell.today .d{background:var(--acc);color:#fff}
-.ev{display:block;width:100%;text-align:left;background:transparent;color:#2a313b;border-left:3px solid var(--fg);border-radius:0 5px 5px 0;padding:3px 7px;margin:3px 0;font-size:12px;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background .12s}
+.ev{display:block;width:100%;text-align:left;background:transparent;color:var(--ink);border-left:3px solid var(--fg);border-radius:0 5px 5px 0;padding:4px 8px;margin:2px 0;font-size:12px;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background .12s}
 .ev:hover{background:var(--bg2)}
-.ev.exp{border-left-style:dashed;color:#6b7482}
-.more{color:#9aa3b2;font-size:11px;padding:2px 8px}
+.ev.exp{border-left-style:dashed;color:var(--mut2)}
+.more{color:var(--mut2);font-size:11px;padding:2px 8px}
 .week .cell{min-height:260px}.week .ev{white-space:normal}
 .year{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:22px}
 .ym{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;cursor:pointer;transition:border-color .15s,background-color .15s}
@@ -68,7 +71,7 @@ aside{transition:margin-left .25s ease,opacity .2s ease}
 .detail.show{display:block;animation:up .25s ease}
 #toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,16px);background:#14181f;color:#fff;padding:12px 22px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:0 12px 32px rgba(20,24,31,.25);max-width:90vw;text-align:center}
 #toast.show{opacity:1;transform:translate(-50%,0)}
-.cathead{font-size:12px;font-weight:700;color:var(--mut);letter-spacing:.12em;margin:16px 6px 6px}
+.cathead{font-size:12px;font-weight:700;color:var(--mut2);letter-spacing:.12em;margin:20px 6px 6px}
 .submenu{position:fixed;z-index:100;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 40px rgba(20,24,31,.16);padding:6px;min-width:210px}
 .submenu a,.submenu button{display:block;width:100%;text-align:left;padding:10px 14px;border:0;background:none;font-size:14px;color:var(--ink);border-radius:9px;cursor:pointer;text-decoration:none;box-sizing:border-box}
 .submenu a:hover,.submenu button:hover{background:#f1f4f9}
@@ -122,7 +125,7 @@ let sel=new Set([0]), view="month", cur=new Date(2027,0,1);
 const $=s=>document.querySelector(s), pad=n=>String(n).padStart(2,"0");
 const fmt=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
 function evOn(day){const s=fmt(day);let out=[];DATA.forEach((c,i)=>{if(sel.has(i))c.events.forEach(e=>{if(e.date<=s&&s<=(e.end||e.date))out.push({...e,ci:i})})});const seen=new Set();return out.filter(e=>{const k=e.title+"|"+e.date;if(seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>a.date<b.date?-1:1)}
-function timeStr(e){if(!e.dt)return"全天";return new Date(e.dt).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false})+"（北京时间）"}
+function timeStr(e){if(!e.dt)return"全天";return new Date(e.dt).toLocaleString("zh-CN",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false})+"（你的本地时间）"}
 let toastTimer;function toast(msg){const t=$("#toast");t.textContent=msg;t.className="show";clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.className="",2600)}
 function renderChannels(){
  let lastCat="",html="";
