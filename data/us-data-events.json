@@ -1,0 +1,974 @@
+[
+  {
+    "id": "us-ism-mfg-2027-01-05",
+    "title": "美国ISM制造业PMI（2026年12月）",
+    "date": "2027-01-05",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "ISM制造业PMI，因新年假期调整至1月5日发布，50为荣枯线。",
+    "src": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+  },
+  {
+    "id": "us-nfp-2027-01-08",
+    "title": "美国非农就业报告（2026年12月）",
+    "date": "2027-01-08",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS就业形势报告：非农新增就业、失业率与薪资增速，就业市场最重要月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-umich-pre-2027-01-08",
+    "title": "密歇根大学消费者信心初值（2027年1月）",
+    "date": "2027-01-08",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数初值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-cpi-2027-01-13",
+    "title": "美国CPI（2026年12月）",
+    "date": "2027-01-13",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS消费者价格指数，衡量通胀的核心月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-ppi-2027-01-14",
+    "title": "美国PPI（2026年12月）",
+    "date": "2027-01-14",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS生产者价格指数，反映企业端价格压力，常领先CPI。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-retail-2027-01-15",
+    "title": "美国零售销售（2026年12月）",
+    "date": "2027-01-15",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "Census零售与食品服务销售初值，观察美国消费强弱。",
+    "src": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+    "id": "us-umich-fin-2027-01-22",
+    "title": "密歇根大学消费者信心终值（2027年1月）",
+    "date": "2027-01-22",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数终值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-gdp-2027-01-28",
+    "title": "美国GDP初值（2026年四季度及全年）",
+    "date": "2027-01-28",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA国内生产总值估计，与同日个人收入支出报告同时发布。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-pce-2027-01-28",
+    "title": "美国PCE物价指数（2026年12月）",
+    "date": "2027-01-28",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA个人收入与支出报告含PCE物价指数，美联储最看重的通胀指标。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-ism-mfg-2027-02-01",
+    "title": "美国ISM制造业PMI（2027年1月）",
+    "date": "2027-02-01",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "ISM制造业PMI，每月首个工作日发布，50为荣枯线。",
+    "src": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+  },
+  {
+    "id": "us-nfp-2027-02-05",
+    "title": "美国非农就业报告（2027年1月）",
+    "date": "2027-02-05",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS就业形势报告：非农新增就业、失业率与薪资增速，就业市场最重要月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-cpi-2027-02-11",
+    "title": "美国CPI（2027年1月）",
+    "date": "2027-02-11",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS消费者价格指数，衡量通胀的核心月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-ppi-2027-02-12",
+    "title": "美国PPI（2027年1月）",
+    "date": "2027-02-12",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS生产者价格指数，反映企业端价格压力，常领先CPI。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-umich-pre-2027-02-12",
+    "title": "密歇根大学消费者信心初值（2027年2月）",
+    "date": "2027-02-12",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数初值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-retail-2027-02-17",
+    "title": "美国零售销售（2027年1月）",
+    "date": "2027-02-17",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "Census零售与食品服务销售初值，观察美国消费强弱。",
+    "src": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+    "id": "us-gdp-2027-02-25",
+    "title": "美国GDP修正值（第二次估计）（2026年四季度及全年）",
+    "date": "2027-02-25",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA国内生产总值估计，与同日个人收入支出报告同时发布。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-pce-2027-02-25",
+    "title": "美国PCE物价指数（2027年1月）",
+    "date": "2027-02-25",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA个人收入与支出报告含PCE物价指数，美联储最看重的通胀指标。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-umich-fin-2027-02-26",
+    "title": "密歇根大学消费者信心终值（2027年2月）",
+    "date": "2027-02-26",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数终值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-ism-mfg-2027-03-01",
+    "title": "美国ISM制造业PMI（2027年2月）",
+    "date": "2027-03-01",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "ISM制造业PMI，每月首个工作日发布，50为荣枯线。",
+    "src": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+  },
+  {
+    "id": "us-nfp-2027-03-05",
+    "title": "美国非农就业报告（2027年2月）",
+    "date": "2027-03-05",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS就业形势报告：非农新增就业、失业率与薪资增速，就业市场最重要月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-cpi-2027-03-10",
+    "title": "美国CPI（2027年2月）",
+    "date": "2027-03-10",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS消费者价格指数，衡量通胀的核心月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-ppi-2027-03-12",
+    "title": "美国PPI（2027年2月）",
+    "date": "2027-03-12",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS生产者价格指数，反映企业端价格压力，常领先CPI。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-umich-pre-2027-03-12",
+    "title": "密歇根大学消费者信心初值（2027年3月）",
+    "date": "2027-03-12",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数初值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-retail-2027-03-16",
+    "title": "美国零售销售（2027年2月）",
+    "date": "2027-03-16",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "Census零售与食品服务销售初值，观察美国消费强弱。",
+    "src": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+    "id": "us-umich-fin-2027-03-25",
+    "title": "密歇根大学消费者信心终值（2027年3月）",
+    "date": "2027-03-25",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数终值（周四发布），含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-gdp-2027-03-31",
+    "title": "美国GDP终值（第三次估计）（2026年四季度及全年）",
+    "date": "2027-03-31",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA国内生产总值估计，与同日个人收入支出报告同时发布。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-pce-2027-03-31",
+    "title": "美国PCE物价指数（2027年2月）",
+    "date": "2027-03-31",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA个人收入与支出报告含PCE物价指数，美联储最看重的通胀指标。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-ism-mfg-2027-04-01",
+    "title": "美国ISM制造业PMI（2027年3月）",
+    "date": "2027-04-01",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "ISM制造业PMI，每月首个工作日发布，50为荣枯线。",
+    "src": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+  },
+  {
+    "id": "us-nfp-2027-04-02",
+    "title": "美国非农就业报告（2027年3月）",
+    "date": "2027-04-02",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS就业形势报告：非农新增就业、失业率与薪资增速，就业市场最重要月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-umich-pre-2027-04-09",
+    "title": "密歇根大学消费者信心初值（2027年4月）",
+    "date": "2027-04-09",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数初值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-cpi-2027-04-13",
+    "title": "美国CPI（2027年3月）",
+    "date": "2027-04-13",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS消费者价格指数，衡量通胀的核心月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-ppi-2027-04-14",
+    "title": "美国PPI（2027年3月）",
+    "date": "2027-04-14",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS生产者价格指数，反映企业端价格压力，常领先CPI。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-retail-2027-04-16",
+    "title": "美国零售销售（2027年3月）",
+    "date": "2027-04-16",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "Census零售与食品服务销售初值，观察美国消费强弱。",
+    "src": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+    "id": "us-umich-fin-2027-04-23",
+    "title": "密歇根大学消费者信心终值（2027年4月）",
+    "date": "2027-04-23",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数终值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-gdp-2027-04-29",
+    "title": "美国GDP初值（2027年一季度）",
+    "date": "2027-04-29",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA国内生产总值估计，与同日个人收入支出报告同时发布。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-pce-2027-04-29",
+    "title": "美国PCE物价指数（2027年3月）",
+    "date": "2027-04-29",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA个人收入与支出报告含PCE物价指数，美联储最看重的通胀指标。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-ism-mfg-2027-05-03",
+    "title": "美国ISM制造业PMI（2027年4月）",
+    "date": "2027-05-03",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "ISM制造业PMI，每月首个工作日发布，50为荣枯线。",
+    "src": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+  },
+  {
+    "id": "us-nfp-2027-05-07",
+    "title": "美国非农就业报告（2027年4月）",
+    "date": "2027-05-07",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS就业形势报告：非农新增就业、失业率与薪资增速，就业市场最重要月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-umich-pre-2027-05-07",
+    "title": "密歇根大学消费者信心初值（2027年5月）",
+    "date": "2027-05-07",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数初值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-cpi-2027-05-12",
+    "title": "美国CPI（2027年4月）",
+    "date": "2027-05-12",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS消费者价格指数，衡量通胀的核心月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-ppi-2027-05-13",
+    "title": "美国PPI（2027年4月）",
+    "date": "2027-05-13",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS生产者价格指数，反映企业端价格压力，常领先CPI。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-retail-2027-05-14",
+    "title": "美国零售销售（2027年4月）",
+    "date": "2027-05-14",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "Census零售与食品服务销售初值，观察美国消费强弱。",
+    "src": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+    "id": "us-umich-fin-2027-05-21",
+    "title": "密歇根大学消费者信心终值（2027年5月）",
+    "date": "2027-05-21",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数终值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-gdp-2027-05-27",
+    "title": "美国GDP修正值（第二次估计）（2027年一季度）",
+    "date": "2027-05-27",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA国内生产总值估计，与同日个人收入支出报告同时发布。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-pce-2027-05-27",
+    "title": "美国PCE物价指数（2027年4月）",
+    "date": "2027-05-27",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA个人收入与支出报告含PCE物价指数，美联储最看重的通胀指标。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-ism-mfg-2027-06-01",
+    "title": "美国ISM制造业PMI（2027年5月）",
+    "date": "2027-06-01",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "ISM制造业PMI，每月首个工作日发布，50为荣枯线。",
+    "src": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+  },
+  {
+    "id": "us-nfp-2027-06-04",
+    "title": "美国非农就业报告（2027年5月）",
+    "date": "2027-06-04",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS就业形势报告：非农新增就业、失业率与薪资增速，就业市场最重要月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-cpi-2027-06-10",
+    "title": "美国CPI（2027年5月）",
+    "date": "2027-06-10",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS消费者价格指数，衡量通胀的核心月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-ppi-2027-06-11",
+    "title": "美国PPI（2027年5月）",
+    "date": "2027-06-11",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS生产者价格指数，反映企业端价格压力，常领先CPI。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-umich-pre-2027-06-11",
+    "title": "密歇根大学消费者信心初值（2027年6月）",
+    "date": "2027-06-11",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数初值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-retail-2027-06-16",
+    "title": "美国零售销售（2027年5月）",
+    "date": "2027-06-16",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "Census零售与食品服务销售初值，观察美国消费强弱。",
+    "src": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+    "id": "us-gdp-2027-06-25",
+    "title": "美国GDP终值（第三次估计）（2027年一季度）",
+    "date": "2027-06-25",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA国内生产总值估计，与同日个人收入支出报告同时发布。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-pce-2027-06-25",
+    "title": "美国PCE物价指数（2027年5月）",
+    "date": "2027-06-25",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA个人收入与支出报告含PCE物价指数，美联储最看重的通胀指标。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-umich-fin-2027-06-25",
+    "title": "密歇根大学消费者信心终值（2027年6月）",
+    "date": "2027-06-25",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数终值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-ism-mfg-2027-07-01",
+    "title": "美国ISM制造业PMI（2027年6月）",
+    "date": "2027-07-01",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "ISM制造业PMI，每月首个工作日发布，50为荣枯线。",
+    "src": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+  },
+  {
+    "id": "us-nfp-2027-07-02",
+    "title": "美国非农就业报告（2027年6月）",
+    "date": "2027-07-02",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS就业形势报告：非农新增就业、失业率与薪资增速，就业市场最重要月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-cpi-2027-07-14",
+    "title": "美国CPI（2027年6月）",
+    "date": "2027-07-14",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS消费者价格指数，衡量通胀的核心月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-ppi-2027-07-15",
+    "title": "美国PPI（2027年6月）",
+    "date": "2027-07-15",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS生产者价格指数，反映企业端价格压力，常领先CPI。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-retail-2027-07-16",
+    "title": "美国零售销售（2027年6月）",
+    "date": "2027-07-16",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "Census零售与食品服务销售初值，观察美国消费强弱。",
+    "src": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+    "id": "us-umich-pre-2027-07-16",
+    "title": "密歇根大学消费者信心初值（2027年7月）",
+    "date": "2027-07-16",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数初值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-gdp-2027-07-29",
+    "title": "美国GDP初值（2027年二季度）",
+    "date": "2027-07-29",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA国内生产总值估计，与同日个人收入支出报告同时发布。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-pce-2027-07-29",
+    "title": "美国PCE物价指数（2027年6月）",
+    "date": "2027-07-29",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA个人收入与支出报告含PCE物价指数，美联储最看重的通胀指标。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-umich-fin-2027-07-30",
+    "title": "密歇根大学消费者信心终值（2027年7月）",
+    "date": "2027-07-30",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数终值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-ism-mfg-2027-08-02",
+    "title": "美国ISM制造业PMI（2027年7月）",
+    "date": "2027-08-02",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "ISM制造业PMI，每月首个工作日发布，50为荣枯线。",
+    "src": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+  },
+  {
+    "id": "us-nfp-2027-08-06",
+    "title": "美国非农就业报告（2027年7月）",
+    "date": "2027-08-06",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS就业形势报告：非农新增就业、失业率与薪资增速，就业市场最重要月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-ppi-2027-08-10",
+    "title": "美国PPI（2027年7月）",
+    "date": "2027-08-10",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS生产者价格指数，反映企业端价格压力，常领先CPI。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-cpi-2027-08-11",
+    "title": "美国CPI（2027年7月）",
+    "date": "2027-08-11",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS消费者价格指数，衡量通胀的核心月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-umich-pre-2027-08-13",
+    "title": "密歇根大学消费者信心初值（2027年8月）",
+    "date": "2027-08-13",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数初值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-retail-2027-08-16",
+    "title": "美国零售销售（2027年7月）",
+    "date": "2027-08-16",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "Census零售与食品服务销售初值，观察美国消费强弱。",
+    "src": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+    "id": "us-gdp-2027-08-25",
+    "title": "美国GDP修正值（第二次估计）（2027年二季度）",
+    "date": "2027-08-25",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA国内生产总值估计，与同日个人收入支出报告同时发布。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-pce-2027-08-25",
+    "title": "美国PCE物价指数（2027年7月）",
+    "date": "2027-08-25",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA个人收入与支出报告含PCE物价指数，美联储最看重的通胀指标。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-umich-fin-2027-08-27",
+    "title": "密歇根大学消费者信心终值（2027年8月）",
+    "date": "2027-08-27",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数终值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-ism-mfg-2027-09-01",
+    "title": "美国ISM制造业PMI（2027年8月）",
+    "date": "2027-09-01",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "ISM制造业PMI，每月首个工作日发布，50为荣枯线。",
+    "src": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+  },
+  {
+    "id": "us-nfp-2027-09-03",
+    "title": "美国非农就业报告（2027年8月）",
+    "date": "2027-09-03",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS就业形势报告：非农新增就业、失业率与薪资增速，就业市场最重要月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-ppi-2027-09-10",
+    "title": "美国PPI（2027年8月）",
+    "date": "2027-09-10",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS生产者价格指数，反映企业端价格压力，常领先CPI。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-umich-pre-2027-09-10",
+    "title": "密歇根大学消费者信心初值（2027年9月）",
+    "date": "2027-09-10",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数初值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-cpi-2027-09-14",
+    "title": "美国CPI（2027年8月）",
+    "date": "2027-09-14",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS消费者价格指数，衡量通胀的核心月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-retail-2027-09-16",
+    "title": "美国零售销售（2027年8月）",
+    "date": "2027-09-16",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "Census零售与食品服务销售初值，观察美国消费强弱。",
+    "src": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+    "id": "us-umich-fin-2027-09-24",
+    "title": "密歇根大学消费者信心终值（2027年9月）",
+    "date": "2027-09-24",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数终值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-gdp-2027-09-30",
+    "title": "美国GDP终值（第三次估计）（2027年二季度）",
+    "date": "2027-09-30",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA国内生产总值估计，与同日个人收入支出报告同时发布。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-pce-2027-09-30",
+    "title": "美国PCE物价指数（2027年8月）",
+    "date": "2027-09-30",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA个人收入与支出报告含PCE物价指数，美联储最看重的通胀指标。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-ism-mfg-2027-10-01",
+    "title": "美国ISM制造业PMI（2027年9月）",
+    "date": "2027-10-01",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "ISM制造业PMI，每月首个工作日发布，50为荣枯线。",
+    "src": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+  },
+  {
+    "id": "us-nfp-2027-10-08",
+    "title": "美国非农就业报告（2027年9月）",
+    "date": "2027-10-08",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS就业形势报告：非农新增就业、失业率与薪资增速，就业市场最重要月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-umich-pre-2027-10-08",
+    "title": "密歇根大学消费者信心初值（2027年10月）",
+    "date": "2027-10-08",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数初值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-cpi-2027-10-14",
+    "title": "美国CPI（2027年9月）",
+    "date": "2027-10-14",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS消费者价格指数，衡量通胀的核心月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-ppi-2027-10-15",
+    "title": "美国PPI（2027年9月）",
+    "date": "2027-10-15",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS生产者价格指数，反映企业端价格压力，常领先CPI。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-retail-2027-10-15",
+    "title": "美国零售销售（2027年9月）",
+    "date": "2027-10-15",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "Census零售与食品服务销售初值，观察美国消费强弱。",
+    "src": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+    "id": "us-umich-fin-2027-10-22",
+    "title": "密歇根大学消费者信心终值（2027年10月）",
+    "date": "2027-10-22",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数终值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-gdp-2027-10-28",
+    "title": "美国GDP初值（2027年三季度）",
+    "date": "2027-10-28",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA国内生产总值估计，与同日个人收入支出报告同时发布。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-pce-2027-10-28",
+    "title": "美国PCE物价指数（2027年9月）",
+    "date": "2027-10-28",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA个人收入与支出报告含PCE物价指数，美联储最看重的通胀指标。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-ism-mfg-2027-11-01",
+    "title": "美国ISM制造业PMI（2027年10月）",
+    "date": "2027-11-01",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "ISM制造业PMI，每月首个工作日发布，50为荣枯线。",
+    "src": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+  },
+  {
+    "id": "us-nfp-2027-11-05",
+    "title": "美国非农就业报告（2027年10月）",
+    "date": "2027-11-05",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS就业形势报告：非农新增就业、失业率与薪资增速，就业市场最重要月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-umich-pre-2027-11-05",
+    "title": "密歇根大学消费者信心初值（2027年11月）",
+    "date": "2027-11-05",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数初值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-cpi-2027-11-10",
+    "title": "美国CPI（2027年10月）",
+    "date": "2027-11-10",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS消费者价格指数，衡量通胀的核心月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-ppi-2027-11-12",
+    "title": "美国PPI（2027年10月）",
+    "date": "2027-11-12",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS生产者价格指数，反映企业端价格压力，常领先CPI。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-retail-2027-11-16",
+    "title": "美国零售销售（2027年10月）",
+    "date": "2027-11-16",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "Census零售与食品服务销售初值，观察美国消费强弱。",
+    "src": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+    "id": "us-umich-fin-2027-11-19",
+    "title": "密歇根大学消费者信心终值（2027年11月）",
+    "date": "2027-11-19",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数终值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-gdp-2027-11-24",
+    "title": "美国GDP修正值（第二次估计）（2027年三季度）",
+    "date": "2027-11-24",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA国内生产总值估计，与同日个人收入支出报告同时发布。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-pce-2027-11-24",
+    "title": "美国PCE物价指数（2027年10月）",
+    "date": "2027-11-24",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA个人收入与支出报告含PCE物价指数，美联储最看重的通胀指标。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-ism-mfg-2027-12-01",
+    "title": "美国ISM制造业PMI（2027年11月）",
+    "date": "2027-12-01",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "ISM制造业PMI，每月首个工作日发布，50为荣枯线。",
+    "src": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+  },
+  {
+    "id": "us-nfp-2027-12-03",
+    "title": "美国非农就业报告（2027年11月）",
+    "date": "2027-12-03",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS就业形势报告：非农新增就业、失业率与薪资增速，就业市场最重要月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-umich-pre-2027-12-03",
+    "title": "密歇根大学消费者信心初值（2027年12月）",
+    "date": "2027-12-03",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数初值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-cpi-2027-12-10",
+    "title": "美国CPI（2027年11月）",
+    "date": "2027-12-10",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS消费者价格指数，衡量通胀的核心月度数据。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-ppi-2027-12-15",
+    "title": "美国PPI（2027年11月）",
+    "date": "2027-12-15",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BLS生产者价格指数，反映企业端价格压力，常领先CPI。",
+    "src": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+    "id": "us-retail-2027-12-15",
+    "title": "美国零售销售（2027年11月）",
+    "date": "2027-12-15",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "Census零售与食品服务销售初值，观察美国消费强弱。",
+    "src": "https://www.census.gov/economic-indicators/calendar-listview.html"
+  },
+  {
+    "id": "us-umich-fin-2027-12-17",
+    "title": "密歇根大学消费者信心终值（2027年12月）",
+    "date": "2027-12-17",
+    "time_et": "10:00",
+    "status": "confirmed",
+    "note": "密歇根大学消费者信心指数终值，含通胀预期。",
+    "src": "https://data.umsurvey.org/fetchdoc.php?docid=81621"
+  },
+  {
+    "id": "us-gdp-2027-12-22",
+    "title": "美国GDP终值（第三次估计）（2027年三季度）",
+    "date": "2027-12-22",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA国内生产总值估计，与同日个人收入支出报告同时发布。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+    "id": "us-pce-2027-12-22",
+    "title": "美国PCE物价指数（2027年11月）",
+    "date": "2027-12-22",
+    "time_et": "08:30",
+    "status": "confirmed",
+    "note": "BEA个人收入与支出报告含PCE物价指数，美联储最看重的通胀指标。",
+    "src": "https://www.bea.gov/news/schedule/next-year"
+  }
+]
