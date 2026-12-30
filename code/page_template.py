@@ -111,7 +111,7 @@ main{padding:18px 12px 44px}
 </main></div><div id="toast" role="status"></div>
 <script>
 const DATA=__DATA__, BASE="__BASE__";
-const COLORS=[["#1d4ed8","#e3ecfd"],["#9333ea","#f3e8fd"],["#dc2626","#fde8e8"],["#059669","#e0f5ec"],["#ea580c","#fdeee3"],["#0891b2","#e0f4f9"]];
+const COLORS=[["#1d4ed8","#e3ecfd"],["#9333ea","#f3e8fd"],["#dc2626","#fde8e8"],["#059669","#e0f5ec"],["#ea580c","#fdeee3"],["#0891b2","#e0f4f9"],["#db2777","#fce7f3"],["#65a30d","#ecfccb"],["#7c3aed","#ede9fe"],["#b45309","#fef3c7"],["#0f766e","#ccfbf1"],["#be123c","#ffe4e6"],["#4d7c0f","#f7fee7"],["#1e40af","#dbeafe"]];
 let sel=new Set([0]), view="month", cur=new Date(2027,0,1);
 const $=s=>document.querySelector(s), pad=n=>String(n).padStart(2,"0");
 const fmt=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
@@ -119,7 +119,7 @@ function evOn(day){const s=fmt(day);let out=[];DATA.forEach((c,i)=>{if(sel.has(i
 function timeStr(e){if(!e.dt)return"全天";return new Date(e.dt).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false})+"（北京时间）"}
 let toastTimer;function toast(msg){const t=$("#toast");t.textContent=msg;t.className="show";clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.className="",2600)}
 function renderChannels(){
- $("#channels").innerHTML=DATA.map((c,i)=>`<div class="ch ${sel.has(i)?'':'off'}" style="--c:${COLORS[i%6][0]}">
+ $("#channels").innerHTML=DATA.map((c,i)=>`<div class="ch ${sel.has(i)?'':'off'}" style="--c:${COLORS[i%COLORS.length][0]}">
  <label class="pick"><input type="checkbox" data-i="${i}" ${sel.has(i)?'checked':''}><b>${c.name}</b></label>
  <span class="acts"><button data-sub="${c.slug}">订阅</button></span></div>`).join("");
  document.querySelectorAll(".ch input").forEach(b=>b.onchange=()=>{b.checked?sel.add(+b.dataset.i):sel.delete(+b.dataset.i);renderChannels();render()});
@@ -134,7 +134,7 @@ function move(n){if(view==="month")cur=new Date(cur.getFullYear(),cur.getMonth()
 function cellHTML(day,dim,limit){
  const evs=evOn(day),today=fmt(day)===fmt(new Date());
  let h=`<div class="cell ${dim?'dim':''} ${today?'today':''}"><div class="d">${day.getDate()}</div>`;
- evs.slice(0,limit).forEach(e=>{const c=COLORS[e.ci%6];h+=`<button class="ev ${e.status==='expected'?'exp':''}" style="--fg:${c[0]};--bg2:${c[1]}" data-t="${encodeURIComponent(e.title)}" data-d="${e.date}" data-ci="${e.ci}">${e.status==='expected'?'预计 · ':''}${e.title}</button>`});
+ evs.slice(0,limit).forEach(e=>{const c=COLORS[e.ci%COLORS.length];h+=`<button class="ev ${e.status==='expected'?'exp':''}" style="--fg:${c[0]};--bg2:${c[1]}" data-t="${encodeURIComponent(e.title)}" data-d="${e.date}" data-ci="${e.ci}">${e.status==='expected'?'预计 · ':''}${e.title}</button>`});
  if(evs.length>limit)h+=`<div class="more">还有 ${evs.length-limit} 条</div>`;
  return h+"</div>"}
 function bindEv(){document.querySelectorAll(".ev").forEach(b=>b.onclick=()=>{
@@ -165,7 +165,7 @@ function render(){
    const cnt=DATA.reduce((n,c,i)=>sel.has(i)?n+c.events.filter(e=>e.date.startsWith(y+"-"+pad(mm+1))).length:n,0);
    h+=`<div class="ym" data-m="${mm}"><h3>${mm+1} 月</h3><div class="mg">`+"<span></span>".repeat(off);
    for(let d=1;d<=days;d++){const day=new Date(y,mm,d),evs=evOn(day);
-   const dots=[...new Set(evs.map(e=>e.ci))].slice(0,4).map(ci=>`<i style="background:${COLORS[ci%6][0]}"></i>`).join("");
+   const dots=[...new Set(evs.map(e=>e.ci))].slice(0,4).map(ci=>`<i style="background:${COLORS[ci%COLORS.length][0]}"></i>`).join("");
    h+=`<span class="md ${evs.length?'has':''}">${d}<span class="dots">${dots}</span></span>`}
    h+=`</div><div class="cnt">${cnt} 条事件</div></div>`}
   cal.innerHTML=h+"</div>";
