@@ -26,8 +26,6 @@ jobs:
           python-version: "3.12"
       - name: Build calendars
         run: |
-          python3 code/build.py
-          mv code/major.ics code/central-banks.ics code/events.json data/
           python3 code/build_channels.py
           ls -la dist/
       - uses: actions/configure-pages@v5
