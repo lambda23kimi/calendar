@@ -2,7 +2,7 @@ PAGE_TEMPLATE = r"""<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lambda23 Calendar · 主题订阅日历</title>
-<meta name="description" content="把你关心的事，提前约进日历。宏观重磅、全球央行、中国数据、美国数据主题订阅，官方日程核对。">
+<meta name="description" content="Lambda23 Calendar：宏观重磅、全球央行、中国数据、美国数据订阅日历。">
 <style>
 :root{--bg:#f7f8fa;--panel:#fff;--ink:#14181f;--mut:#7c8594;--line:#e6e9ee;--acc:#2f6bff;--accsoft:#eaf1ff}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"SF Pro Text","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
@@ -13,18 +13,18 @@ aside{width:264px;flex:none;padding:44px 30px;border-right:1px solid var(--line)
 h1{font-size:29px;line-height:1.28;font-weight:700;letter-spacing:-.01em;margin:14px 0 10px}
 .sub{color:var(--mut);font-size:13.5px;line-height:1.75;margin:0 0 34px}
 .lbl{font-size:11px;font-weight:700;letter-spacing:.18em;color:var(--mut);margin:0 0 8px}
-.ch{display:flex;align-items:baseline;gap:10px;width:100%;text-align:left;padding:11px 12px;margin:2px -12px;border-radius:10px;transition:background .15s}
+.ch{display:flex;align-items:center;gap:10px;flex-wrap:wrap;width:100%;text-align:left;padding:11px 12px;margin:2px -12px;border-radius:10px;transition:background .15s}
 .ch:hover{background:#eef1f6}.ch:hover{background:#eef1f6}
 
 
-.ch b{font-size:15px;font-weight:600}
+.ch b{font-size:15px;font-weight:600;white-space:nowrap}
 .ch .n{margin-left:auto;color:var(--mut);font-size:12px;font-variant-numeric:tabular-nums}
 .ch .pick{display:flex;align-items:center;gap:11px;cursor:pointer;flex:1;padding:6px 0}.ch input{appearance:none;width:20px;height:20px;margin:0;flex:none;border:1.5px solid #c9d2de;border-radius:6px;background:#fff;cursor:pointer;position:relative;transition:background-color .12s,border-color .12s}
 .ch input:checked{background:var(--c);border-color:var(--c)}
 .ch input:checked::after{content:"";position:absolute;left:6px;top:2.5px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
 .ch input:focus-visible{outline:2px solid var(--c);outline-offset:2px}
-.ch .acts{margin-left:auto;display:flex;gap:4px}
-.ch .acts a,.ch .acts button{font-size:12.5px;color:#4b5563;padding:4px 8px;border-radius:6px}
+.ch .acts{margin-left:31px;width:100%;display:flex;gap:6px;padding-bottom:2px}
+.ch .acts a,.ch .acts button{font-size:12.5px;color:#4b5563;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:#fff}
 .ch .acts a:hover,.ch .acts button:hover{background:#e6eaf0;color:var(--ink)}
 .ch.off b{color:#9aa3b2}
 .desc{color:var(--mut);font-size:13px;line-height:1.75;margin:20px 0 0;min-height:44px}
@@ -68,45 +68,26 @@ main{flex:1;padding:44px 44px 70px;min-width:0}
 .detail p{line-height:1.85;color:#333c48;white-space:pre-wrap;margin:8px 0;font-size:14.5px}
 .tag{display:inline-block;background:var(--accsoft);color:#1d4fd1;border-radius:999px;padding:2px 11px;font-size:12px;font-weight:600;margin-left:8px}
 .tag.exp{background:transparent;border:1px dashed #b9cdf5;color:#4a74c9}
-@media(max-width:860px){.layout{flex-direction:column}aside{width:auto;height:auto;position:static;border-right:0;border-bottom:1px solid var(--line);padding:30px 22px}main{padding:26px 16px 50px}.cell{min-height:82px;padding:6px}.ev{font-size:10.5px;padding:2.5px 5px}.bar h2{font-size:24px}}
-:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:6px}
-.ch{min-height:44px}.nav button{min-width:36px;min-height:36px}
-#cal{transition:opacity .18s ease}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style></head><body>
-<div class="layout">
-<aside>
-<div class="brandrow"><img src="__AVATAR__" alt="Lambda23"><span>Lambda23 Calendar</span></div>
-
-
-<div id="channels"></div>
-
-<p class="note"><a href="https://github.com/lambda23kimi/calendar">GitHub</a></p>
-</aside>
-<main>
-<div class="bar">
-<h2 id="title"></h2>
-<div class="nav"><button id="prev" aria-label="上一个">‹</button> <button id="todayBtn">今天</button> <button id="next" aria-label="下一个">›</button></div>
-<div class="views" role="tablist" aria-label="视图"><button data-v="week">周</button><button data-v="month" class="on">月</button><button data-v="year">年</button></div>
-</div>
-<div id="cal"></div>
-<div class="detail" id="detail"></div>
-</main></div>
-<script>
-const DATA=__DATA__, BASE="__BASE__";
-const COLORS=[["#2f6bff","#eaf1ff"],["#7c5cff","#f0ebff"],["#e5484d","#ffecec"],["#0e9f6e","#e6f7ef"],["#d97706","#fdf3e3"],["#0891b2","#e6f6fa"]];
-let sel=new Set([0]), view="month", cur=new Date(2027,0,1);
-const $=s=>document.querySelector(s), pad=n=>String(n).padStart(2,"0");
-const fmt=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
-const parse=s=>{const[a,b,c]=s.split("-").map(Number);return new Date(a,b-1,c)};
-function evOn(day){const s=fmt(day);let out=[];DATA.forEach((c,i)=>{if(sel.has(i))c.events.forEach(e=>{if(e.date<=s&&s<=(e.end||e.date))out.push({...e,ci:i})})});return out.sort((a,b)=>a.date<b.date?-1:1)}
-function timeStr(e){if(!e.dt)return"全天";const d=new Date(e.dt);return pad(d.getHours())+":"+pad(d.getMinutes())+"（北京时间）"}
-function renderChannels(){
- $("#channels").innerHTML=DATA.map((c,i)=>`<div class="ch ${sel.has(i)?'':'off'}" style="--c:${COLORS[i%6][0]}">
- <label class="pick"><input type="checkbox" data-i="${i}" ${sel.has(i)?'checked':''}><b>${c.name}</b></label>
- <span class="acts"><a href="webcal://${BASE.replace("https://","")}/${c.slug}.ics" title="订阅到日历 App">订阅</a><button data-copy="${c.slug}">复制链接</button></span></div>`).join("");
- document.querySelectorAll(".ch input").forEach(b=>b.onchange=()=>{b.checked?sel.add(+b.dataset.i):sel.delete(+b.dataset.i);renderChannels();render()});
- document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(BASE+"/"+b.dataset.copy+".ics");b.textContent="已复制";setTimeout(()=>b.textContent="复制链接",1400)});
+@media(max-width:860px){
+.layout{flex-direction:column}
+aside{width:auto;height:auto;position:static;border-right:0;border-bottom:1px solid var(--line);padding:18px 16px 12px}
+.brandrow img{width:32px;height:32px}
+#channels{display:grid;grid-template-columns:1fr 1fr;gap:2px 14px;margin-top:12px}
+.ch{margin:0;padding:8px 6px;flex-wrap:wrap}
+.ch .acts{margin-left:31px;width:100%}
+.ch .acts a,.ch .acts button{padding:5px 10px;border:1px solid var(--line)}
+.note{margin-top:10px}
+main{padding:18px 12px 44px}
+.bar{gap:10px;margin-bottom:14px}.bar h2{font-size:22px;width:100%}
+.views{margin-left:0}
+.cell{min-height:76px;padding:5px 4px}
+.cell .d{width:21px;height:21px;font-size:12px}
+.ev{font-size:10px;padding:2px 4px;border-left-width:2px}
+.dow{padding:7px 5px}
+.week .cell{min-height:200px}
+.year{grid-template-columns:1fr 1fr;gap:12px}
+.ym{padding:13px}
+.detail{padding:18px}
 }
 document.querySelectorAll(".views button").forEach(b=>b.onclick=()=>{view=b.dataset.v;document.querySelectorAll(".views button").forEach(x=>x.classList.toggle("on",x===b));render()});
 $("#prev").onclick=()=>move(-1);$("#next").onclick=()=>move(1);
