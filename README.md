@@ -8,12 +8,19 @@
 
 ## 订阅链接（2027）
 
+### 财经
+
 | 主题 | 内容 | 订阅链接 |
 |---|---|---|
-| 宏观重磅 | 美联储议息、中国政策窗口、达沃斯、IMF 等全年重磅 | `https://lambda23kimi.github.io/calendar/major.ics` |
-| 全球央行 | 美联储、欧央行、英国央行、日本央行全年议息决议 | `https://lambda23kimi.github.io/calendar/central-banks.ics` |
-| 中国数据 | CPI、PMI、GDP、LPR、进出口、M2/社融 | `https://lambda23kimi.github.io/calendar/china-data.ics` |
-| 美国数据 | 非农、CPI、PCE、GDP、零售销售、ISM PMI | `https://lambda23kimi.github.io/calendar/us-data.ics` |
+| 宏观重磅 | 美联储议息、中国政策窗口、达沃斯与 IMF 等全年重磅，只挑大事。 | `https://lambda23kimi.github.io/calendar/major.ics` |
+| 全球央行 | 美联储、欧央行、英国央行、日本央行全年议息决议，含点阵图与报告场次。 | `https://lambda23kimi.github.io/calendar/central-banks.ics` |
+| 中国数据 | CPI、PMI、GDP、LPR、进出口、M2/社融，按统计局与央行官方日程。 | `https://lambda23kimi.github.io/calendar/china-data.ics` |
+| 美国数据 | 非农、CPI、PCE、GDP、零售、ISM PMI，按 BLS 与 BEA 官方日程。 | `https://lambda23kimi.github.io/calendar/us-data.ics` |
+
+### 体育
+
+| 主题 | 内容 | 订阅链接 |
+|---|---|---|
 | NBA 湖人 | 洛杉矶湖人队 2026-27 赛季剩余赛程，主客场与开球时间。 | `https://lambda23kimi.github.io/calendar/nba-lakers.ics` |
 | NBA 勇士 | 金州勇士队 2026-27 赛季剩余赛程，主客场与开球时间。 | `https://lambda23kimi.github.io/calendar/nba-warriors.ics` |
 | NBA 公牛 | 芝加哥公牛队 2026-27 赛季剩余赛程，主客场与开球时间。 | `https://lambda23kimi.github.io/calendar/nba-bulls.ics` |
@@ -22,14 +29,26 @@
 | NBA 大事 | 全明星、交易截止日、附加赛、季后赛、总决赛与选秀等联盟大事件。 | `https://lambda23kimi.github.io/calendar/nba-league.ics` |
 | F1 赛程 | 2027 赛季 24 站大奖赛正赛日期与发车时间，按 FIA 官方赛历。 | `https://lambda23kimi.github.io/calendar/f1.ics` |
 | 欧冠焦点 | 2026/27 欧冠淘汰赛各轮与决赛日期，按 UEFA 官方日程。 | `https://lambda23kimi.github.io/calendar/ucl.ics` |
+
+### 娱乐
+
+| 主题 | 内容 | 订阅链接 |
+|---|---|---|
 | 游戏发售 | 2027 全球头部大作发售日，已定档与预计窗口分开标注。 | `https://lambda23kimi.github.io/calendar/games.ics` |
 | 电竞大赛 | LoL、CS2、Valorant、Dota 全球头部赛事日期。 | `https://lambda23kimi.github.io/calendar/esports.ics` |
+
+### 合集
+
+| 主题 | 内容 | 订阅链接 |
+|---|---|---|
+| NBA 全集 | 五支球队 + 联盟大事，去重合并 | `https://lambda23kimi.github.io/calendar/nba-all.ics` |
+| 全部主题 | 14 个主题全部合并 | `https://lambda23kimi.github.io/calendar/all.ics` |
 
 更多主题陆续添加。想要什么主题，欢迎开 Issue 或在 Discussions 里提。
 
 ## 怎么订阅
 
-**iPhone / iPad**：设置 → 日历 → 账户 → 添加账户 → 其他 → 添加已订阅的日历 → 粘贴链接。或在 Safari 打开展示页，点对应主题的「订阅」。
+**iPhone / iPad**：在 Safari 打开展示页，点主题的「订阅」→「Apple 日历订阅」，一键唤起。或手动：日历 App → 日历列表 → 添加日历 → 添加订阅日历 → 粘贴链接，账户选 iCloud（跨设备同步）。订阅后看不到事件，先检查日历列表里有没有勾选该日历。
 
 **Mac**：日历 App → 文件 → 新建日历订阅 → 粘贴链接 → 订阅；自动刷新建议选「每小时」。
 

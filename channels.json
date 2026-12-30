@@ -7,7 +7,8 @@
       "file": "data/events.json",
       "filter": {
         "major": true
-      }
+      },
+      "cat": "财经"
     },
     {
       "slug": "central-banks",
@@ -16,7 +17,8 @@
       "file": "data/events.json",
       "filter": {
         "cat": "central-bank"
-      }
+      },
+      "cat": "财经"
     },
     {
       "slug": "china-data",
@@ -24,7 +26,8 @@
       "desc": "CPI、PMI、GDP、LPR、进出口、M2/社融，按统计局与央行官方日程。",
       "file": "data/china-data-events.json",
       "tz": "Asia/Shanghai",
-      "time_key": "time_cst"
+      "time_key": "time_cst",
+      "cat": "财经"
     },
     {
       "slug": "us-data",
@@ -32,67 +35,78 @@
       "desc": "非农、CPI、PCE、GDP、零售、ISM PMI，按 BLS 与 BEA 官方日程。",
       "file": "data/us-data-events.json",
       "tz": "America/New_York",
-      "time_key": "time_et"
+      "time_key": "time_et",
+      "cat": "财经"
     },
     {
       "slug": "nba-lakers",
       "name": "NBA 湖人",
       "desc": "洛杉矶湖人队 2026-27 赛季剩余赛程，主客场与开球时间。",
-      "file": "data/nba-lakers.json"
+      "file": "data/nba-lakers.json",
+      "cat": "体育"
     },
     {
       "slug": "nba-warriors",
       "name": "NBA 勇士",
       "desc": "金州勇士队 2026-27 赛季剩余赛程，主客场与开球时间。",
-      "file": "data/nba-warriors.json"
+      "file": "data/nba-warriors.json",
+      "cat": "体育"
     },
     {
       "slug": "nba-bulls",
       "name": "NBA 公牛",
       "desc": "芝加哥公牛队 2026-27 赛季剩余赛程，主客场与开球时间。",
-      "file": "data/nba-bulls.json"
+      "file": "data/nba-bulls.json",
+      "cat": "体育"
     },
     {
       "slug": "nba-celtics",
       "name": "NBA 凯尔特人",
       "desc": "波士顿凯尔特人队 2026-27 赛季剩余赛程，主客场与开球时间。",
-      "file": "data/nba-celtics.json"
+      "file": "data/nba-celtics.json",
+      "cat": "体育"
     },
     {
       "slug": "nba-knicks",
       "name": "NBA 尼克斯",
       "desc": "纽约尼克斯队 2026-27 赛季剩余赛程，主客场与开球时间。",
-      "file": "data/nba-knicks.json"
+      "file": "data/nba-knicks.json",
+      "cat": "体育"
     },
     {
       "slug": "nba-league",
       "name": "NBA 大事",
       "desc": "全明星、交易截止日、附加赛、季后赛、总决赛与选秀等联盟大事件。",
-      "file": "data/nba-league.json"
+      "file": "data/nba-league.json",
+      "cat": "体育"
     },
     {
       "slug": "f1",
       "name": "F1 赛程",
       "desc": "2027 赛季 24 站大奖赛正赛日期与发车时间，按 FIA 官方赛历。",
-      "file": "data/f1.json"
+      "file": "data/f1.json",
+      "cat": "体育"
     },
     {
       "slug": "ucl",
       "name": "欧冠焦点",
       "desc": "2026/27 欧冠淘汰赛各轮与决赛日期，按 UEFA 官方日程。",
-      "file": "data/ucl.json"
+      "file": "data/ucl.json",
+      "cat": "体育"
     },
     {
       "slug": "games",
       "name": "游戏发售",
       "desc": "2027 全球头部大作发售日，已定档与预计窗口分开标注。",
-      "file": "data/games.json"
+      "file": "data/games.json",
+      "cat": "娱乐"
     },
     {
       "slug": "esports",
       "name": "电竞大赛",
       "desc": "LoL、CS2、Valorant、Dota 全球头部赛事日期。",
-      "file": "data/esports.json"
+      "file": "data/esports.json",
+      "cat": "娱乐"
     }
   ]
 }
