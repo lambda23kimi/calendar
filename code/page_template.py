@@ -9,7 +9,7 @@ PAGE_TEMPLATE = r"""<!DOCTYPE html>
 a{color:var(--acc);text-decoration:none}button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
 .layout{display:flex;min-height:100vh;max-width:1440px;margin:0 auto}
 aside{width:264px;flex:none;padding:44px 30px;border-right:1px solid var(--line);position:sticky;top:0;height:100vh;overflow:auto}
-.brandrow{display:flex;align-items:center;gap:11px;font-size:15px;font-weight:700;letter-spacing:.02em}.brandrow img{width:38px;height:38px;border-radius:50%;border:1px solid var(--line)}
+.brandrow{display:flex;color:var(--ink);align-items:center;gap:11px;font-size:15px;font-weight:700;letter-spacing:.02em}.brandrow img{width:38px;height:38px;border-radius:50%;border:1px solid var(--line)}
 h1{font-size:29px;line-height:1.28;font-weight:700;letter-spacing:-.01em;margin:14px 0 10px}
 .sub{color:var(--mut);font-size:13.5px;line-height:1.75;margin:0 0 34px}
 .lbl{font-size:11px;font-weight:700;letter-spacing:.18em;color:var(--mut);margin:0 0 8px}
@@ -21,7 +21,7 @@ h1{font-size:29px;line-height:1.28;font-weight:700;letter-spacing:-.01em;margin:
 .ch .n{margin-left:auto;color:var(--mut);font-size:12px;font-variant-numeric:tabular-nums}
 .ch .pick{display:flex;align-items:center;gap:11px;cursor:pointer;flex:1;min-width:0;padding:6px 0}.ch input{appearance:none;width:20px;height:20px;margin:0;flex:none;border:1.5px solid #c9d2de;border-radius:6px;background:#fff;cursor:pointer;position:relative;transition:background-color .12s,border-color .12s}
 .ch input:checked{background:var(--c);border-color:var(--c)}
-.ch input:checked::after{content:"";position:absolute;left:6px;top:2.5px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.ch input:checked{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.5l2.5 2.5 4.5-5.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-size:12px;background-position:center;background-repeat:no-repeat}
 .ch input:focus-visible{outline:2px solid var(--c);outline-offset:2px}
 .ch .acts{margin-left:31px;width:calc(100% - 31px);display:flex;gap:6px;padding-bottom:2px}
 .ch .acts a,.ch .acts button{font-size:12.5px;color:#4b5563;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:#fff}
@@ -34,6 +34,10 @@ h1{font-size:29px;line-height:1.28;font-weight:700;letter-spacing:-.01em;margin:
 .ghost{border:1px solid var(--line);background:var(--panel);padding:12px 16px;border-radius:999px;font-size:14px;color:#4b5563}
 .note{color:#9aa3b2;font-size:12px;line-height:1.85;margin-top:30px}
 main{flex:1;padding:44px 44px 70px;min-width:0}
+#sideBtn{width:36px;height:36px;border-radius:9px;border:1px solid var(--line);background:#fff;color:#4b5563;font-size:16px}
+#sideBtn:hover{background:#eef1f6}
+aside{transition:margin-left .25s ease,opacity .2s ease}
+.layout.side-off aside{margin-left:-264px;opacity:0;pointer-events:none}
 .bar{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:26px}
 .bar h2{font-size:30px;font-weight:700;letter-spacing:-.01em;margin:0}
 .nav{display:flex;gap:2px}.nav button{width:34px;height:34px;border-radius:50%;color:#4b5563;font-size:16px}
@@ -92,12 +96,12 @@ main{padding:18px 12px 44px}
 </style></head><body>
 <div class="layout">
 <aside>
-<div class="brandrow"><img src="__AVATAR__" alt="Lambda23"><span>Lambda23 Calendar</span></div>
+<a class="brandrow" href="https://github.com/lambda23kimi/calendar" title="GitHub 仓库"><img src="__AVATAR__" alt="Lambda23"><span>Lambda23 Calendar</span></a>
 <div id="channels"></div>
-<p class="note"><a href="https://github.com/lambda23kimi/calendar">GitHub</a></p>
+
 </aside>
 <main>
-<div class="bar">
+<div class="bar"><button id="sideBtn" aria-label="收起侧边栏" title="收起/展开侧边栏">☰</button>
 <h2 id="title"></h2>
 <div class="nav"><button id="prev" aria-label="上一个">‹</button> <button id="todayBtn">今天</button> <button id="next" aria-label="下一个">›</button></div>
 <div class="views" role="tablist" aria-label="视图"><button data-v="week">周</button><button data-v="month" class="on">月</button><button data-v="year">年</button></div>
@@ -170,6 +174,7 @@ function render(){
  }
  bindEv();
 }
+$("#sideBtn").onclick=()=>document.querySelector(".layout").classList.toggle("side-off");
 renderChannels();render();
 </script></body></html>
 """
