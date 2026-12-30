@@ -1,0 +1,53 @@
+# λ Calendar · 主题订阅日历
+
+把你关心的事，提前约进日历。
+
+每个主题一条订阅链接，订进你自己的日历 App（Apple 日历 / Google 日历 / Outlook / 小米日历等），大事提前有数，日期变更自动同步。数据按官方日程逐条核对，预计窗口明确标注【预计】，官宣后更新。
+
+网页版订阅页：https://lambda23kimi.github.io/calendar/
+
+## 订阅链接（2027）
+
+| 主题 | 内容 | 订阅链接 |
+|---|---|---|
+| 宏观重磅 | 美联储议息、中国政策窗口、达沃斯、IMF 等全年重磅 | `https://lambda23kimi.github.io/calendar/major.ics` |
+| 全球央行 | 美联储、欧央行、英国央行、日本央行全年议息决议 | `https://lambda23kimi.github.io/calendar/central-banks.ics` |
+| 中国数据 | CPI、PMI、GDP、LPR、进出口、M2/社融 | `https://lambda23kimi.github.io/calendar/china-data.ics` |
+| 美国数据 | 非农、CPI、PCE、GDP、零售销售、ISM PMI | `https://lambda23kimi.github.io/calendar/us-data.ics` |
+
+更多主题陆续添加。想要什么主题，欢迎开 Issue 或在 Discussions 里提。
+
+## 怎么订阅
+
+**iPhone / iPad**：设置 → 日历 → 账户 → 添加账户 → 其他 → 添加已订阅的日历 → 粘贴链接。或在 Safari 打开网页版订阅页，点「订阅到日历」。
+
+**Mac**：日历 App → 文件 → 新建日历订阅 → 粘贴链接 → 订阅；自动刷新建议选「每小时」。
+
+**Google 日历**：网页版左侧「其他日历」→ + → 通过网址添加 → 粘贴链接。注意 Google 刷新订阅较慢（数小时至一天），且会忽略日历自带的提醒。
+
+**Outlook**：添加日历 → 从 Web 订阅 → 粘贴链接。
+
+**小米日历**：设置 → 日程导入 → URL 导入 → 粘贴链接。部分版本是一次性导入而非订阅，更新后需重新导入。
+
+## 数据说明
+
+- 来源：各国央行、国家统计局、BLS、BEA 等官方日程，每条事件附来源链接。
+- 【预计】= 官方日期未公布，按历年节奏给出的窗口；不带提醒，确定后自动升级为已定并带提前 1 天 + 1 小时提醒。
+- 时间：事件按发生地时区写入，日历 App 会自动换算到你的时区。
+- 更新：数据变更后重新生成，订阅端自动同步，无需重新订阅。
+
+## 仓库结构
+
+```
+channels.json          主题注册表（新增主题先登记这里）
+data/                  事件数据（官方日程核对后的人工维护数据）
+code/                  生成脚本（数据 -> .ics + 落地页，纯标准库零依赖）
+dist/                  构建产物（Actions 生成并部署到 GitHub Pages，不入库）
+.github/workflows/     自动构建与部署
+```
+
+本地构建：`python3 code/build.py && mv code/*.ics code/events.json data/ && python3 code/build_channels.py`
+
+## License
+
+代码以 GPL-3.0 发布。事件日期来自各官方机构公开日程，仅做整理与格式转换。
