@@ -39,14 +39,16 @@
 ## 仓库结构
 
 ```
-channels.json          主题注册表（新增主题先登记这里）
+channels.json          主题注册表（构建脚本直接读它，新增主题先登记这里）
 data/                  事件数据（官方日程核对后的人工维护数据）
 code/                  生成脚本（数据 -> .ics + 落地页，纯标准库零依赖）
 dist/                  构建产物（Actions 生成并部署到 GitHub Pages，不入库）
 .github/workflows/     自动构建与部署
+.github/ISSUE_TEMPLATE/ Issue 模板（新主题/数据纠错）
+assets/                头像等静态资源
 ```
 
-本地构建：`python3 code/build.py && mv code/*.ics code/events.json data/ && python3 code/build_channels.py`
+本地构建：`python3 code/build_channels.py`
 
 ## License
 
