@@ -13,6 +13,7 @@ DATA, DIST = ROOT / "data", ROOT / "dist"
 DIST.mkdir(exist_ok=True)
 CST = ZoneInfo("Asia/Shanghai")
 BASE = "https://lambda23kimi.github.io/calendar"
+from page_template import PAGE_TEMPLATE
 
 def esc(s):
     return s.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
@@ -83,48 +84,19 @@ channels = [
      norm(json.loads((DATA / "us-data-events.json").read_text(encoding="utf-8")), "America/New_York", "time_et")),
 ]
 
-cards = ""
+import json as _json
+payload = []
 for slug, name, desc, evs in channels:
-    (DIST / f"{slug}.ics").write_text(make_ics(evs, f"λ Calendar · {name}"),
+    (DIST / f"{slug}.ics").write_text(make_ics(evs, f"Lambda23 Calendar · {name}"),
                                       encoding="utf-8", newline="")
     conf = sum(1 for e in evs if e["status"] == "confirmed")
-    nxt = next((e for e in evs if e["date"] >= "2027-01-01"), evs[0])
-    cards += f"""
-    <section class="card">
-      <h2>{name}</h2><p class="desc">{desc}</p>
-      <p class="meta">2027 全年 {len(evs)} 条 · 已定 {conf} · 预计 {len(evs)-conf} · 下一条 {nxt['date']} {html.escape(nxt['title'])}</p>
-      <div class="row">
-        <a class="btn" href="webcal://lambda23kimi.github.io/calendar/{slug}.ics">订阅到日历</a>
-        <button class="ghost" onclick="navigator.clipboard.writeText('{BASE}/{slug}.ics');this.textContent='已复制'">复制订阅链接</button>
-        <a class="ghost" href="{slug}.ics" download>下载 .ics</a>
-      </div>
-    </section>"""
     print(slug, len(evs), "confirmed", conf)
-
-page = f"""<!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>λ Calendar · 主题订阅日历</title>
-<style>
- body{{margin:0;background:#faf6ef;color:#2b2118;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}}
- main{{max-width:760px;margin:0 auto;padding:48px 20px 64px}}
- .brand{{color:#e8762c;font-weight:700;letter-spacing:.08em}}
- h1{{font-size:34px;line-height:1.25;margin:10px 0 8px}}
- .sub{{color:#7a6a58;line-height:1.7;margin:0 0 32px}}
- .card{{background:#fff;border:1px solid #f0e2d0;border-radius:16px;padding:22px;margin:16px 0;box-shadow:0 2px 10px rgba(180,120,60,.06)}}
- .card h2{{margin:0 0 6px;font-size:21px}} .desc{{color:#5c4d3d;line-height:1.65;margin:0}}
- .meta{{color:#a08a6f;font-size:13px;margin:12px 0 16px}}
- .row{{display:flex;gap:10px;flex-wrap:wrap}}
- .btn{{background:#e8762c;color:#fff;text-decoration:none;padding:10px 18px;border-radius:999px;font-weight:600}}
- .ghost{{background:#fff;border:1px solid #e8d5bd;color:#8a5a2b;padding:10px 16px;border-radius:999px;text-decoration:none;cursor:pointer;font-size:14px}}
- footer{{color:#a08a6f;font-size:13px;line-height:1.8;margin-top:36px}}
-</style></head><body><main>
-<p class="brand">λ CALENDAR</p>
-<h1>把你关心的事，提前约进日历</h1>
-<p class="sub">帮你过滤海量的信息，把你感兴趣的给到你。每个主题一条订阅链接，订进你自己的日历 App，2027 全年大事提前有数。日期按官方日程核对，预计窗口明确标注，官宣后更新。</p>
-{cards}
-<footer>数据来源：各国央行、国家统计局、BLS、BEA 等官方日程，逐条附来源链接。<br>
-Google 日历刷新订阅较慢（数小时至一天），Apple 日历可自设刷新频率。预计事件不带提醒，日期确定后自动升级。</footer>
-</main></body></html>"""
+    payload.append({"slug": slug, "name": name, "desc": desc, "events": [
+        {"title": e["title"], "date": e["date"], "end": e.get("end"),
+         "dt": e.get("dt"), "status": e["status"], "note": e["note"],
+         "src": e.get("src"), "brief": e.get("brief")} for e in evs]})
+DATA_JSON = _json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
+page = PAGE_TEMPLATE.replace("__DATA__", DATA_JSON).replace("__BASE__", BASE)
 (DIST / "index.html").write_text(page, encoding="utf-8")
+import shutil; shutil.copy(ROOT/"assets"/"avatar.png", DIST/"avatar.png")
 print("dist done")
