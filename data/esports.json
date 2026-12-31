@@ -16,7 +16,8 @@
     "note_tw": "四賽區揭幕戰：聖保羅/柏林/曼谷/杭州（太平洋賽區1月11日先行，其餘賽區1月14日起）",
     "title_es": "VALORANT VCT Kickoff 2027",
     "note_es": "Arranque en las cuatro ligas: São Paulo, Berlín, Bangkok y Hangzhou (Pacífico desde el 11 de enero; el resto, desde el 14 de enero)",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T035000Z"
   },
   {
     "id": "esports-vct-masters-seoul",
@@ -35,7 +36,8 @@
     "note_tw": "韓國首爾（高陽），VCT 首站大師賽",
     "title_es": "VALORANT Masters Seúl",
     "note_es": "Seúl, Corea del Sur (Goyang); primer Masters del VCT",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T035000Z"
   },
   {
     "id": "esports-lol-first-stand-2027",
@@ -74,7 +76,8 @@
     "note_tw": "阿根廷布宜諾斯艾利斯，FiReSPORTS 主辦，淘汰賽 Movistar Arena",
     "title_es": "CS2 Major Buenos Aires",
     "note_es": "Buenos Aires, Argentina, organizado por FiReSPORTS; playoffs en el Movistar Arena",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T035000Z"
   },
   {
     "id": "esports-vct-masters-valencia",
@@ -93,7 +96,8 @@
     "note_tw": "西班牙瓦倫西亞，第二站大師賽",
     "title_es": "VALORANT Masters Valencia",
     "note_es": "Valencia, España; segundo Masters",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T035000Z"
   },
   {
     "id": "esports-lol-msi-2027",
@@ -172,7 +176,8 @@
     "note_tw": "美國奧斯汀，VCT 年度總決賽",
     "title_es": "VALORANT Champions 2027",
     "note_es": "Austin, Estados Unidos; final anual del VCT",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T035000Z"
   },
   {
     "id": "esports-lol-worlds-2027",
@@ -191,8 +196,9 @@
     "note_tw": "預計 10 月中-11 月中（KeSPA 暫定 10/15-11/14），瑞士輪名古屋、淘汰賽水原、決賽首爾",
     "title_es": "League of Legends Worlds S17",
     "note_es": "Previsto de mediados de octubre a mediados de noviembre (KeSPA: 15/10-14/11 provisional); fase suiza en Nagoya, eliminatorias en Suwon y final en Seúl",
-    "rev": 1,
-    "review_by": "2027-08-16"
+    "rev": 2,
+    "review_by": "2027-08-16",
+    "updated_at": "20261231T035000Z"
   },
   {
     "id": "esports-cs2-major-shanghai",
@@ -211,6 +217,7 @@
     "note_tw": "中國上海，完美世界主辦",
     "title_es": "CS2 Major Shanghái",
     "note_es": "Shanghái, China, organizado por Perfect World",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T035000Z"
   }
 ]
