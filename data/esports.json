@@ -15,7 +15,8 @@
     "title_tw": "VALORANT VCT Kickoff 2027",
     "note_tw": "四賽區揭幕戰：聖保羅/柏林/曼谷/杭州（太平洋賽區1月11日先行，其餘賽區1月14日起）",
     "title_es": "VALORANT VCT Kickoff 2027",
-    "note_es": "Arranque en las cuatro ligas: São Paulo, Berlín, Bangkok y Hangzhou (Pacífico desde el 11 de enero; el resto, desde el 14 de enero)"
+    "note_es": "Arranque en las cuatro ligas: São Paulo, Berlín, Bangkok y Hangzhou (Pacífico desde el 11 de enero; el resto, desde el 14 de enero)",
+    "rev": 1
   },
   {
     "id": "esports-vct-masters-seoul",
@@ -33,7 +34,8 @@
     "title_tw": "VALORANT Masters 首爾",
     "note_tw": "韓國首爾（高陽），VCT 首站大師賽",
     "title_es": "VALORANT Masters Seúl",
-    "note_es": "Seúl, Corea del Sur (Goyang); primer Masters del VCT"
+    "note_es": "Seúl, Corea del Sur (Goyang); primer Masters del VCT",
+    "rev": 1
   },
   {
     "id": "esports-lol-first-stand-2027",
@@ -51,7 +53,9 @@
     "title_tw": "英雄聯盟 First Stand: All In",
     "note_tw": "預計 2027 年初賽季揭幕，中國舉辦，日期未官宣",
     "title_es": "League of Legends First Stand: All In",
-    "note_es": "Previsto para principios de 2027 como torneo inaugural de la temporada, en China; fecha sin anunciar"
+    "note_es": "Previsto para principios de 2027 como torneo inaugural de la temporada, en China; fecha sin anunciar",
+    "rev": 1,
+    "review_by": "2027-01-15"
   },
   {
     "id": "esports-cs2-major-buenos-aires",
@@ -69,7 +73,8 @@
     "title_tw": "CS2 Major 布宜諾斯艾利斯",
     "note_tw": "阿根廷布宜諾斯艾利斯，FiReSPORTS 主辦，淘汰賽 Movistar Arena",
     "title_es": "CS2 Major Buenos Aires",
-    "note_es": "Buenos Aires, Argentina, organizado por FiReSPORTS; playoffs en el Movistar Arena"
+    "note_es": "Buenos Aires, Argentina, organizado por FiReSPORTS; playoffs en el Movistar Arena",
+    "rev": 1
   },
   {
     "id": "esports-vct-masters-valencia",
@@ -87,7 +92,8 @@
     "title_tw": "VALORANT Masters 瓦倫西亞",
     "note_tw": "西班牙瓦倫西亞，第二站大師賽",
     "title_es": "VALORANT Masters Valencia",
-    "note_es": "Valencia, España; segundo Masters"
+    "note_es": "Valencia, España; segundo Masters",
+    "rev": 1
   },
   {
     "id": "esports-lol-msi-2027",
@@ -105,7 +111,9 @@
     "title_tw": "英雄聯盟 MSI 2027",
     "note_tw": "預計 2027 年年中，西班牙瓦倫西亞 Feria de Valencia，日期未官宣",
     "title_es": "League of Legends MSI 2027",
-    "note_es": "Previsto para mediados de 2027 en Feria Valencia, Valencia, España; fecha sin anunciar"
+    "note_es": "Previsto para mediados de 2027 en Feria Valencia, Valencia, España; fecha sin anunciar",
+    "rev": 1,
+    "review_by": "2027-05-02"
   },
   {
     "id": "esports-ewc-2027",
@@ -123,7 +131,9 @@
     "title_tw": "電競世界盃 Esports World Cup 2027",
     "note_tw": "預計 2027 年 7-8 月，沙特利雅得，多專案（含 Dota 2）",
     "title_es": "Esports World Cup 2027",
-    "note_es": "Previsto para julio-agosto de 2027 en Riad, Arabia Saudí; múltiples títulos (incl. Dota 2)"
+    "note_es": "Previsto para julio-agosto de 2027 en Riad, Arabia Saudí; múltiples títulos (incl. Dota 2)",
+    "rev": 1,
+    "review_by": "2027-05-02"
   },
   {
     "id": "esports-dota-ti-2027",
@@ -141,7 +151,9 @@
     "title_tw": "Dota 2 國際邀請賽 TI 2027",
     "note_tw": "預計 2027 年 8 月視窗，Valve 未官宣城市與日期",
     "title_es": "Dota 2 The International TI 2027",
-    "note_es": "Previsto para agosto de 2027; Valve aún no ha anunciado ciudad ni fechas"
+    "note_es": "Previsto para agosto de 2027; Valve aún no ha anunciado ciudad ni fechas",
+    "rev": 1,
+    "review_by": "2027-06-02"
   },
   {
     "id": "esports-vct-champions-2027",
@@ -159,7 +171,8 @@
     "title_tw": "VALORANT Champions 2027",
     "note_tw": "美國奧斯汀，VCT 年度總決賽",
     "title_es": "VALORANT Champions 2027",
-    "note_es": "Austin, Estados Unidos; final anual del VCT"
+    "note_es": "Austin, Estados Unidos; final anual del VCT",
+    "rev": 1
   },
   {
     "id": "esports-lol-worlds-2027",
@@ -177,7 +190,9 @@
     "title_tw": "英雄聯盟 S17 全球總決賽",
     "note_tw": "預計 10 月中-11 月中（KeSPA 暫定 10/15-11/14），瑞士輪名古屋、淘汰賽水原、決賽首爾",
     "title_es": "League of Legends Worlds S17",
-    "note_es": "Previsto de mediados de octubre a mediados de noviembre (KeSPA: 15/10-14/11 provisional); fase suiza en Nagoya, eliminatorias en Suwon y final en Seúl"
+    "note_es": "Previsto de mediados de octubre a mediados de noviembre (KeSPA: 15/10-14/11 provisional); fase suiza en Nagoya, eliminatorias en Suwon y final en Seúl",
+    "rev": 1,
+    "review_by": "2027-08-16"
   },
   {
     "id": "esports-cs2-major-shanghai",
@@ -195,6 +210,7 @@
     "title_tw": "CS2 Major 上海",
     "note_tw": "中國上海，完美世界主辦",
     "title_es": "CS2 Major Shanghái",
-    "note_es": "Shanghái, China, organizado por Perfect World"
+    "note_es": "Shanghái, China, organizado por Perfect World",
+    "rev": 1
   }
 ]
