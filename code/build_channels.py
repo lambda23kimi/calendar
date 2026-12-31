@@ -45,9 +45,9 @@ def make_ics(events, cal_name, slug="", color="#1d4ed8", lang="zh"):
              f"COLOR:{color}", f"SOURCE:{BASE}/{slug}{LANG_SUFFIX[lang]}.ics",
              "REFRESH-INTERVAL;VALUE=DURATION:P1D", "X-PUBLISHED-TTL:P1D"]
     for e in events:
-        stamp = "20261231T030000Z"  # 每次数据变更递增 SEQUENCE 并更新 DTSTAMP，订阅端才会刷新
+        stamp = e.get("updated_at", "20261231T030000Z")  # 改事件时递增 rev 并更新 updated_at，订阅端才会刷新
         lines += ["BEGIN:VEVENT", f"UID:{e['id']}@calendar.lambda23",
-                  f"DTSTAMP:{stamp}", "SEQUENCE:1"]
+                  f"DTSTAMP:{stamp}", f"SEQUENCE:{e.get('rev', 1)}"]
         if e.get("dt"):
             start = datetime.fromisoformat(e["dt"]).astimezone(timezone.utc)
             lines.append("DTSTART:" + start.strftime("%Y%m%dT%H%M%SZ"))
@@ -146,6 +146,7 @@ for c in channels:
     assert len(_ids) == len(set(_ids)), f"频道内事件 ID 重复: {c[0]}"
 for e in _all:
     assert e["status"] in ("confirmed", "expected"), f"status 非法: {e['id']}"
+    assert e["status"] != "expected" or e.get("review_by"), f"expected 缺 review_by: {e['id']}"
     assert not e.get("end") or e["end"] >= e["date"], f"end<date: {e['id']}"
     if e.get("dt"):
         assert datetime.fromisoformat(e["dt"]).tzinfo, f"dt 缺时区偏移: {e['id']}"
