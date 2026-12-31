@@ -9,133 +9,139 @@ PAGE_TEMPLATE = r"""<!DOCTYPE html>
 <meta property="og:image" content="https://lambda23kimi.github.io/calendar/avatar.png"><meta property="og:url" content="https://lambda23kimi.github.io/calendar/">
 <meta name="twitter:card" content="summary">
 <style>
-:root{--bg:#f8fafc;--panel:#fff;--ink:#0f172a;--mut:#475569;--mut2:#64748b;--faint:#94a3b8;--line:#e2e8f0;--acc:#2563eb;--accsoft:#eff6ff;--hover:#eef2f7}
-@media(prefers-color-scheme:dark){:root{--bg:#0f172a;--panel:#1e293b;--ink:#f8fafc;--mut:#cbd5e1;--mut2:#94a3b8;--faint:#64748b;--line:#334155;--acc:#60a5fa;--accsoft:#1e3a5f;--hover:#273549}}
+:root{--bg:#fff;--side:#f5f5f7;--panel:#fff;--ink:#1d1d1f;--mut:#6e6e73;--mut2:#86868b;--faint:#c7c7cc;--line:#f0f0f2;--acc:#0066cc;--red:#ff3b30;--track:#e8e8ed;--hover:#e8e8ed;--segon:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#1c1c1e;--side:#2c2c2e;--panel:#2c2c2e;--ink:#f5f5f7;--mut:#aeaeb2;--mut2:#8e8e93;--faint:#48484a;--line:#38383a;--acc:#2997ff;--track:#3a3a3c;--hover:#3a3a3c;--segon:#636366}}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"SF Pro Text","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"SF Pro Text","PingFang SC",sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--acc);text-decoration:none}button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
 .layout{display:flex;min-height:100vh;max-width:1440px;margin:0 auto}
-aside{width:296px;flex:none;padding:26px 20px;border-right:1px solid var(--line);position:sticky;top:0;height:100vh;overflow:auto}
-.brandrow{display:flex;color:var(--ink);align-items:center;gap:11px;font-size:15px;font-weight:700;letter-spacing:.02em}.brandrow img{width:30px;height:30px;border-radius:50%;border:1px solid var(--line)}
-h1{font-size:29px;line-height:1.28;font-weight:700;letter-spacing:-.01em;margin:14px 0 10px}
-.sub{color:var(--mut);font-size:13.5px;line-height:1.75;margin:0 0 34px}
-.lbl{font-size:11px;font-weight:700;letter-spacing:.18em;color:var(--mut);margin:0 0 8px}
-.ch{display:flex;align-items:center;gap:8px;text-align:left;padding:7px 8px;margin:1px -8px;border-radius:10px;transition:background .15s}
+aside{width:264px;flex:none;background:var(--side);padding:20px 12px;position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column;transition:margin-left .25s ease,opacity .2s ease}
+.layout.side-off aside{margin-left:-264px;opacity:0;pointer-events:none}
+.brandrow{display:flex;color:var(--ink);align-items:center;gap:9px;font-size:15px;font-weight:600;padding:2px 10px 16px}
+.brandrow img{width:28px;height:28px;border-radius:50%}
+#channels{flex:1}
+.cathead{display:flex;align-items:center;padding:7px 10px;border-radius:7px;font-size:13.5px;font-weight:600;cursor:pointer;user-select:none}
+.cathead:hover{background:var(--hover)}
+.cathead .chev{color:var(--mut2);font-size:10px;margin-right:6px;transition:transform .15s;display:inline-block}
+.cathead.closed .chev{transform:rotate(-90deg)}
+.cathead button,.ch .acts button,.grp .acts button{margin-left:auto;font-size:12px;color:var(--acc);padding:2px 4px;white-space:nowrap;opacity:0;transition:opacity .12s}
+.cathead:hover button,.ch:hover .acts button,.grp:hover .acts button,.cathead:focus-within button,.ch:focus-within .acts button,.grp:focus-within .acts button,.cathead button:focus-visible,.ch .acts button:focus-visible,.grp .acts button:focus-visible{opacity:1}
+.cathead.all{cursor:default}
+.ch{display:flex;align-items:center;gap:8px;padding:5px 10px 5px 26px;border-radius:7px}
 .ch:hover{background:var(--hover)}
-
-
-.ch b{font-size:14.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ch .n{margin-left:auto;color:var(--mut);font-size:12px;font-variant-numeric:tabular-nums}
-.ch .pick{display:flex;align-items:center;gap:9px;cursor:pointer;flex:1;min-width:0;padding:2px 0}.ch input{appearance:none;width:20px;height:20px;margin:0;flex:none;border:1.5px solid var(--faint);border-radius:6px;background:var(--panel);cursor:pointer;position:relative;transition:background-color .12s,border-color .12s}
+.ch .pick{display:flex;align-items:center;gap:9px;cursor:pointer;flex:1;min-width:0}
+.ch input{appearance:none;width:16px;height:16px;margin:0;flex:none;border:1.5px solid var(--faint);border-radius:5px;background:var(--panel);cursor:pointer;transition:background-color .12s,border-color .12s}
 .ch input:checked{background:var(--c);border-color:var(--c)}
-.ch input:checked{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.5l2.5 2.5 4.5-5.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-size:12px;background-position:center;background-repeat:no-repeat}
 .ch input:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+.ch b{font-size:13.5px;font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ch.off b{color:var(--mut2)}
 .ch .acts{margin-left:auto;display:flex}
-.ch .acts a,.ch .acts button{font-size:12px;color:var(--mut);padding:6px 11px;white-space:nowrap;border-radius:999px;border:1px solid var(--line);background:var(--panel)}
-.ch .acts a:hover,.ch .acts button:hover{background:var(--hover);color:var(--ink)}
-.ch.off b{color:var(--faint)}
-.desc{color:var(--mut);font-size:13px;line-height:1.75;margin:20px 0 0;min-height:44px}
-.subrow{display:flex;gap:8px;margin-top:18px}
-.btn{flex:1;text-align:center;background:var(--ink);color:#fff;padding:12px;border-radius:999px;font-weight:600;font-size:14px;transition:background .15s}
-.btn:hover{background:#1d4fd1}
-.ghost{border:1px solid var(--line);background:var(--panel);padding:12px 16px;border-radius:999px;font-size:14px;color:var(--mut)}
-.note{color:var(--mut2);font-size:12px;line-height:1.85;margin-top:30px}
-main{flex:1;padding:24px 28px 40px;min-width:0}
-#sideBtn{width:38px;height:38px;border-radius:9px;border:1px solid var(--line);background:var(--panel);color:var(--mut);font-size:16px}
-#sideBtn:hover{background:var(--hover)}
-aside{transition:margin-left .25s ease,opacity .2s ease}
-.layout.side-off aside{margin-left:-296px;opacity:0;pointer-events:none}
-.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
-.bar h2{font-size:22px;font-weight:700;letter-spacing:-.01em;margin:0}
-.nav{display:flex;gap:2px}.nav button{width:38px;height:38px;border-radius:50%;color:var(--mut);font-size:16px}
-.nav button:hover{background:var(--hover)}.nav #todayBtn{width:auto;padding:0 14px;border-radius:999px;font-size:13.5px;border:1px solid var(--line);background:var(--panel)}
-.views{margin-left:auto;display:flex;gap:2px;border:1px solid var(--line);border-radius:9px;padding:3px;background:var(--panel)}
-.views button{padding:8px 18px;border-radius:6px;color:var(--mut);font-weight:600;font-size:14px;transition:background-color .15s,color .15s}
-.views button.on{background:var(--ink);color:var(--bg)}
-.grid{display:grid;grid-template-columns:repeat(7,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--panel)}
-.dow{color:var(--mut);font-size:12px;font-weight:600;text-align:left;padding:10px 12px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-.cell{min-height:92px;padding:6px 7px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
-.cell.dim{background:var(--bg)}.cell.dim .d{color:var(--faint)}
-.cell .d{display:inline-flex;align-items:center;justify-content:center;width:25px;height:25px;font-size:13px;font-weight:600;color:var(--mut);border-radius:50%;margin-bottom:4px;font-variant-numeric:tabular-nums}
-.cell.today .d{background:var(--acc);color:#fff}
-.ev{display:block;width:100%;text-align:left;background:transparent;color:var(--ink);border-left:3px solid var(--fg);border-radius:0 5px 5px 0;padding:4px 8px;margin:2px 0;font-size:12px;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background .12s}
-.ev:hover{background:var(--bg2)}
-.ev.exp{border-left-style:dashed;color:var(--mut2)}
-.more{color:var(--acc);font-size:11px;padding:2px 8px;display:block;text-align:left}.tagline{color:var(--mut);font-size:12px;line-height:1.6;margin:12px 2px 0}.legend{color:var(--mut2);font-size:11.5px;margin:6px 2px 0}.cathead{display:flex;align-items:center}.cathead button{margin-left:auto;font-size:12px;color:var(--mut);padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--panel);letter-spacing:0}.empty{padding:60px 20px;text-align:center;color:var(--mut)}.searchbox{position:relative;margin-bottom:14px;max-width:420px}
-#search{width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);font:inherit;font-size:14px}
-#sres{position:absolute;top:calc(100% + 6px);left:0;right:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 40px rgba(20,24,31,.16);z-index:90;overflow:hidden;display:none}
-#sres button{display:block;width:100%;text-align:left;padding:10px 14px;font-size:13.5px;color:var(--ink)}
-#sres button:hover{background:var(--hover)}#sres .sd{color:var(--mut2);font-size:12px;margin-right:8px}
-.week .cell{min-height:260px}.week .ev{white-space:normal}
-.year{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:22px}
-.ym{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;cursor:pointer;transition:border-color .15s,background-color .15s}
-.ym:hover{border-color:var(--acc);background:var(--hover)}
-.ym h3{margin:0 0 13px;font-size:16px;font-weight:700}
-.ym .mg{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}
-.ym .md{font-size:11.5px;color:#aeb7c4;padding:3px 0 2px;border-radius:6px;font-variant-numeric:tabular-nums}
-.ym .md.has{color:var(--ink);font-weight:700}.ym .dots{display:flex;gap:2px;justify-content:center;height:5px;margin-top:1px}.ym .dots i{width:5px;height:5px;border-radius:50%}
-.ym .cnt{color:var(--mut);font-size:12px;margin-top:13px}
-.detail{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px 30px;margin-top:24px;display:none}
-.detail.show{display:block;animation:up .25s ease}
-#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,16px);background:#14181f;color:#fff;padding:12px 22px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:0 12px 32px rgba(20,24,31,.25);max-width:90vw;text-align:center}
-#toast.show{opacity:1;transform:translate(-50%,0)}
-.langrow{display:flex;gap:2px;border:1px solid var(--line);border-radius:9px;padding:3px;background:var(--panel);margin-top:16px;width:100%}
-.langrow button{flex:1;padding:6px 2px;border-radius:6px;color:var(--mut);font-weight:600;font-size:12.5px;white-space:nowrap;text-align:center}
-.langrow button.on{background:var(--ink);color:var(--bg)}
-.grp{display:flex;align-items:center;gap:8px;padding:7px 8px;margin:1px -8px;border-radius:10px}
+.grp{display:flex;align-items:center;padding:5px 10px 5px 26px;border-radius:7px}
 .grp:hover{background:var(--hover)}
-.grp .tog{display:flex;align-items:center;gap:6px;flex:1;text-align:left;padding:2px 0}
-.grp .tog b{font-size:15px;font-weight:700}
-.grp .chev{color:var(--mut);font-size:11px;transition:transform .15s;display:inline-block}
+.grp .tog{display:flex;align-items:center;gap:6px;flex:1;text-align:left;padding:0}
+.grp .tog b{font-size:13.5px;font-weight:400}
+.grp .chev{color:var(--mut2);font-size:10px;transition:transform .15s;display:inline-block}
 .grp.open .chev{transform:rotate(90deg)}
 .grp .acts{margin-left:auto;display:flex}
-.grp .acts button{font-size:12px;color:var(--mut);padding:6px 11px;white-space:nowrap;border-radius:999px;border:1px solid var(--line);background:var(--panel)}
-.grp .acts button:hover{background:var(--hover);color:var(--ink)}
-.kids{margin-left:14px;border-left:1px solid var(--line);padding-left:8px}
-.cathead{font-size:12px;font-weight:700;color:var(--mut2);letter-spacing:.12em;margin:20px 6px 6px}
-.submenu{position:fixed;z-index:100;max-height:calc(100vh - 16px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 40px rgba(20,24,31,.16);padding:6px;min-width:210px}
-.submenu a,.submenu button{display:block;width:100%;text-align:left;padding:10px 14px;border:0;background:none;font-size:14px;color:var(--ink);border-radius:9px;cursor:pointer;text-decoration:none;box-sizing:border-box}
-.submenu a:hover,.submenu button:hover{background:var(--hover)}.qrbox{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0 4px;border-top:1px solid var(--line);margin-top:6px}.qrbox svg{width:128px;height:128px;background:#fff;border-radius:8px}.qrbox span{color:var(--mut2);font-size:11.5px}
-@keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+.kids .ch{padding-left:44px}
+.langrow{display:flex;background:var(--track);border-radius:8px;padding:2px;margin-top:18px}
+.langrow button{flex:1;padding:4px 2px;border-radius:6px;color:var(--ink);font-size:12px;white-space:nowrap;text-align:center}
+.langrow button.on{background:var(--segon);box-shadow:0 1px 3px rgba(0,0,0,.12);font-weight:600}
+main{flex:1;padding:24px 32px 40px;min-width:0}
+.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+#sideBtn{color:var(--mut2);font-size:17px;padding:4px 6px}
+.bar h2{font-size:30px;font-weight:700;letter-spacing:-.02em;margin:0}
+.nav{display:flex;align-items:center;gap:2px}
+.nav button{color:var(--acc);font-size:16px;padding:4px 8px}
+.nav #todayBtn{color:var(--ink);font-size:14px}
+.segs{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+.views,.mode{display:inline-flex;background:var(--track);border-radius:9px;padding:2px}
+.views button,.mode button{border-radius:7px;padding:5px 18px;font-size:13px;color:var(--ink)}
+.views button.on,.mode button.on{background:var(--segon);box-shadow:0 1px 4px rgba(0,0,0,.14);font-weight:600}
+.searchbox{position:relative;margin-bottom:14px;max-width:420px}
+#search{width:100%;padding:9px 14px;border:0;border-radius:10px;background:var(--side);color:var(--ink);font:inherit;font-size:14px}
+#sres{position:absolute;top:calc(100% + 6px);left:0;right:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 40px rgba(0,0,0,.16);z-index:90;overflow:hidden;display:none}
+#sres button{display:block;width:100%;text-align:left;padding:10px 14px;font-size:13.5px;color:var(--ink)}
+#sres button:hover{background:var(--hover)}#sres .sd{color:var(--mut2);font-size:12px;margin-right:8px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr)}
+.dow{color:var(--mut2);font-size:11px;letter-spacing:.06em;padding:6px 10px}
+.cell{min-height:108px;padding:8px 10px;border-bottom:1px solid var(--line);overflow:hidden}
+.cell.dim .d{color:var(--faint)}
+.cell .d{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;font-size:16px;font-weight:300;color:var(--ink);border-radius:50%;margin-bottom:4px;font-variant-numeric:tabular-nums}
+.cell.today .d{background:var(--red);color:#fff;font-weight:600}
+.ev{display:block;width:100%;text-align:left;position:relative;color:var(--ink);padding:2px 0 2px 14px;margin:1px 0;font-size:12.5px;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-radius:5px}
+.ev::before{content:"";position:absolute;left:2px;top:50%;transform:translateY(-50%);width:7px;height:7px;border-radius:50%;background:var(--fg)}
+.ev:hover{background:var(--hover)}
+.ev.exp{color:var(--mut2)}
+.more{color:var(--acc);font-size:11px;padding:2px 0 2px 14px;display:block;text-align:left}
+.week .cell{min-height:260px}.week .ev{white-space:normal}
+.year{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:22px}
+.ym{background:var(--side);border-radius:16px;padding:20px;cursor:pointer;transition:background-color .15s}
+.ym:hover{background:var(--hover)}
+.ym h3{margin:0 0 13px;font-size:16px;font-weight:700}
+.ym .mg{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}
+.ym .md{font-size:11.5px;color:var(--faint);padding:3px 0 2px;border-radius:6px;font-variant-numeric:tabular-nums}
+.ym .md.has{color:var(--ink);font-weight:700}.ym .dots{display:flex;gap:2px;justify-content:center;height:5px;margin-top:1px}.ym .dots i{width:5px;height:5px;border-radius:50%}
+.ym .cnt{color:var(--mut);font-size:12px;margin-top:13px}
+.tl{max-width:820px}
+.tl h3{font-size:22px;font-weight:700;letter-spacing:-.01em;margin:36px 0 4px}
+.tl h3:first-child{margin-top:6px}
+.tlday{display:flex;gap:26px;padding:18px 0;border-top:1px solid var(--line)}
+.tlday .dn{font-size:34px;font-weight:300;width:56px;flex:none;font-variant-numeric:tabular-nums}
+.tlday.today .dn{color:var(--red);font-weight:600}
+.tlday .dw{color:var(--mut2);font-size:13px;padding-top:14px;width:76px;flex:none}
+.tlday .its{flex:1;min-width:0;padding-top:4px}
+.tlday .ev{font-size:15px;padding:6px 0 6px 18px;white-space:normal}
+.tlday .ev::before{width:8px;height:8px;left:2px}
+.legend{color:var(--mut2);font-size:11.5px;margin:22px 2px 0}
+.empty{padding:60px 20px;text-align:center;color:var(--mut)}
+.detail{background:var(--side);border-radius:18px;padding:26px 30px;margin-top:24px;display:none}
+.detail.show{display:block;animation:up .25s ease;position:sticky;bottom:16px;z-index:50;box-shadow:0 12px 32px rgba(0,0,0,.14)}
 .detail h3{margin:0 0 8px;font-size:20px;font-weight:700}
 .detail .meta{color:var(--mut);font-size:13px;margin-bottom:12px}
 .detail p{line-height:1.85;color:var(--mut);white-space:pre-wrap;margin:8px 0;font-size:14.5px}
-.tag{display:inline-block;background:var(--accsoft);color:var(--acc);border-radius:999px;padding:2px 11px;font-size:12px;font-weight:600;margin-left:8px}
-.tag.exp{background:transparent;border:1px dashed #b9cdf5;color:#4a74c9}
+.tag{display:inline-block;background:var(--track);color:var(--mut);border-radius:999px;padding:2px 11px;font-size:12px;font-weight:600;margin-left:8px}
+.tag.exp{background:transparent;border:1px dashed var(--faint);color:var(--mut2)}
+.submenu{position:fixed;z-index:100;max-height:calc(100vh - 16px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 40px rgba(0,0,0,.16);padding:6px;min-width:210px}
+.submenu a,.submenu button{display:block;width:100%;text-align:left;padding:10px 14px;border:0;background:none;font-size:14px;color:var(--ink);border-radius:9px;cursor:pointer;text-decoration:none;box-sizing:border-box}
+.submenu a:hover,.submenu button:hover{background:var(--hover)}
+.qrbox{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0 4px;border-top:1px solid var(--line);margin-top:6px}.qrbox svg{width:128px;height:128px;background:#fff;border-radius:8px}.qrbox span{color:var(--mut2);font-size:11.5px}
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,16px);background:#14181f;color:#fff;padding:12px 22px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:0 12px 32px rgba(0,0,0,.25);max-width:90vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+@media(hover:none){.cathead button,.ch .acts button,.grp .acts button{opacity:1}}
 @media(max-width:860px){
 .layout{flex-direction:column}
-aside{width:auto;height:auto;position:static;border-right:0;border-bottom:1px solid var(--line);padding:18px 16px 12px}
-.brandrow img{width:32px;height:32px}
-#channels{display:none;grid-template-columns:1fr;gap:0;margin-top:10px}.layout.chan-open #channels{display:grid}.layout.side-off aside{margin-left:0;opacity:1;pointer-events:auto}
-.ch{margin:0;padding:8px 6px}.ch .acts{margin-left:auto}
-.ch .acts a,.ch .acts button{padding:5px 10px;border:1px solid var(--line)}
-.note{margin-top:10px}
+aside{width:auto;height:auto;position:static;padding:16px 12px 12px}
+#channels{display:none;margin-top:8px}.layout.chan-open #channels{display:block}.langrow{display:none}.layout.chan-open .langrow{display:flex}.layout.side-off aside{margin-left:0;opacity:1;pointer-events:auto}
 main{padding:18px 12px 44px}
-.bar{gap:10px;margin-bottom:14px}.bar h2{font-size:22px;width:100%}
-.views{margin-left:0}
+.bar{gap:10px}.bar h2{font-size:24px}
+.segs{margin-left:0}
+.views button,.mode button{padding:5px 13px}
 .cell{min-height:76px;padding:5px 4px}
-.cell .d{width:21px;height:21px;font-size:12px}
-.ev{font-size:10px;padding:2px 4px;border-left-width:2px}
-.dow{padding:7px 5px}
+.cell .d{width:23px;height:23px;font-size:14px}
+.ev{font-size:10px;padding:2px 0 2px 10px}.ev::before{width:5px;height:5px;left:1px}
+.dow{padding:6px 4px}
 .week .cell{min-height:200px}
 .year{grid-template-columns:1fr 1fr;gap:12px}
 .ym{padding:13px}
 .detail{padding:18px}
+.tlday{gap:14px}.tlday .dn{font-size:28px;width:44px}.tlday .dw{width:58px}
 }
 </style></head><body>
 <div class="layout">
 <aside>
 <a class="brandrow" href="https://github.com/lambda23kimi/calendar" title="GitHub 仓库"><img src="__AVATAR__" alt="Lambda23"><span>Lambda23 Calendar</span></a>
+<div id="channels"></div>
 <div class="langrow" role="group" aria-label="Language"><button data-lang="zh">简体</button><button data-lang="tw">繁體</button><button data-lang="en">EN</button><button data-lang="ja">日本語</button><button data-lang="es">ES</button></div>
-<p class="tagline" id="tagline"></p><p class="legend" id="legend"></p><div id="channels" style="margin-top:14px"></div>
 
 </aside>
 <main>
 <div class="bar"><button id="sideBtn" aria-label="收起侧边栏" title="收起/展开侧边栏">☰</button>
 <h2 id="title"></h2>
 <div class="nav"><button id="prev" aria-label="上一个">‹</button> <button id="todayBtn">今天</button> <button id="next" aria-label="下一个">›</button></div>
-<div class="views" role="tablist" aria-label="视图"><button data-v="week">周</button><button data-v="month" class="on">月</button><button data-v="year">年</button></div>
+<div class="segs"><div class="mode" role="tablist" aria-label="Mode"><button data-m="cal" class="on">日历</button><button data-m="tl">时间线</button></div><div class="views" role="tablist" aria-label="视图"><button data-v="week">周</button><button data-v="month" class="on">月</button><button data-v="year">年</button></div></div>
 </div>
 <div class="searchbox"><input id="search" type="search" autocomplete="off"><div id="sres"></div></div>
 <div id="cal"></div>
@@ -2443,14 +2449,16 @@ var qrcode = function() {
 </script><script>
 const DATA=__DATA__, BASE="__BASE__";
 const COLORS=[["#1d4ed8","#e3ecfd"],["#9333ea","#f3e8fd"],["#dc2626","#fde8e8"],["#059669","#e0f5ec"],["#ea580c","#fdeee3"],["#0891b2","#e0f4f9"],["#db2777","#fce7f3"],["#65a30d","#ecfccb"],["#7c3aed","#ede9fe"],["#b45309","#fef3c7"],["#0f766e","#ccfbf1"],["#be123c","#ffe4e6"],["#4d7c0f","#f7fee7"],["#1e40af","#dbeafe"]];
-let sel=new Set([0]), view="month", cur=new Date(2027,0,1), nbaOpen=false;
+let sel=new Set([0]), view="month", mode="cal", cur=new Date(2027,0,1), nbaOpen=false, catOpen={};
 try{const sv=JSON.parse(localStorage.getItem("l23-sel"));if(Array.isArray(sv))sel=new Set(sv.filter(i=>i>=0&&i<DATA.length));
-const vv=localStorage.getItem("l23-view");if(["week","month","year"].includes(vv)){view=vv;document.querySelectorAll(".views button").forEach(x=>x.classList.toggle("on",x.dataset.v===view))}}catch(e){}
+const vv=localStorage.getItem("l23-view");if(["week","month","year"].includes(vv)){view=vv;document.querySelectorAll(".views button").forEach(x=>x.classList.toggle("on",x.dataset.v===view))}
+const mv=localStorage.getItem("l23-mode");if(["cal","tl"].includes(mv))mode=mv;
+const cv=JSON.parse(localStorage.getItem("l23-cats"));if(cv&&typeof cv==="object")catOpen=cv}catch(e){}
 const STR={
-zh:{scan:"扫码在手机上订阅",search:"搜索事件…",tagline:"免费主题日历",legend:"虚线 = 预计日期，官宣后自动修正",allSub:"全部主题",empty:"没有选中任何主题，勾选左侧主题即可预览",today:"今天",week:"周",month:"月",year:"年",sub:"订阅",apple:"Apple 日历订阅",google:"Google 日历订阅",outlook:"Outlook 订阅",copy:"复制订阅链接",copied:"订阅链接已复制，去粘贴到你的日历里面去",prompt:"复制这个订阅链接，粘贴到你的日历里：",allday:"全天",local:"（你的本地时间）",expected:"预计 · ",more:n=>"还有 "+n+" 条",events:n=>n+" 条事件",expTag:"预计窗口",confTag:"日期已定",source:"官方来源",cats:{"财经":"财经","体育":"体育","娱乐":"娱乐"},nbaAll:"NBA 全集",title:"Lambda23 Calendar · 主题订阅日历",locale:"zh-CN"},
-en:{scan:"Scan to subscribe on your phone",search:"Search events…",tagline:"Free topic calendars",legend:"Dashed = expected date, corrected when announced",allSub:"All Topics",empty:"No topics selected — tick topics on the left to preview",today:"Today",week:"Week",month:"Month",year:"Year",sub:"Subscribe",apple:"Subscribe in Apple Calendar",google:"Subscribe in Google Calendar",outlook:"Subscribe in Outlook",copy:"Copy subscription link",copied:"Link copied — paste it into your calendar app",prompt:"Copy this subscription link into your calendar:",allday:"All day",local:" (your local time)",expected:"Expected · ",more:n=>"+"+n+" more",events:n=>n+" events",expTag:"Expected window",confTag:"Confirmed",source:"Official source",cats:{"财经":"Finance","体育":"Sports","娱乐":"Entertainment"},nbaAll:"NBA All",title:"Lambda23 Calendar · Topic Calendars",locale:"en-US"},
-ja:{scan:"スマホでスキャンして購読",search:"イベント検索…",tagline:"無料テーマカレンダー",legend:"破線 = 予定日、正式発表後に自動修正",allSub:"全テーマ",empty:"テーマが選択されていません。左で選んでください",today:"今日",week:"週",month:"月",year:"年",sub:"購読",apple:"Appleカレンダーで購読",google:"Googleカレンダーで購読",outlook:"Outlookで購読",copy:"購読リンクをコピー",copied:"リンクをコピーしました。カレンダーに貼り付けてください",prompt:"この購読リンクをカレンダーに貼り付けてください：",allday:"終日",local:"（あなたの現地時間）",expected:"予定 · ",more:n=>"他 "+n+" 件",events:n=>n+" 件",expTag:"予定",confTag:"確定",source:"公式ソース",cats:{"财经":"金融","体育":"スポーツ","娱乐":"エンタメ"},nbaAll:"NBA 全試合",title:"Lambda23 Calendar · テーマ別カレンダー",locale:"ja-JP"},
-tw:{scan:"掃碼在手機上訂閱",search:"搜尋事件…",tagline:"免費主題日曆",legend:"虛線 = 預計日期，官宣後自動修正",allSub:"全部主題",empty:"沒有選中任何主題，勾選左側主題即可預覽",today:"今天",week:"週",month:"月",year:"年",sub:"訂閱",apple:"Apple 行事曆訂閱",google:"Google 日曆訂閱",outlook:"Outlook 訂閱",copy:"複製訂閱連結",copied:"訂閱連結已複製，去貼到你的行事曆裡面去",prompt:"複製這個訂閱連結，貼到你的行事曆裡：",allday:"全天",local:"（你的本地時間）",expected:"預計 · ",more:n=>"還有 "+n+" 條",events:n=>n+" 條事件",expTag:"預計窗口",confTag:"日期已定",source:"官方來源",cats:{"财经":"財經","体育":"體育","娱乐":"娛樂"},nbaAll:"NBA 全集",title:"Lambda23 Calendar · 主題訂閱日曆",locale:"zh-TW"},es:{scan:"Escanea para suscribirte en el móvil",search:"Buscar eventos…",tagline:"Calendarios temáticos gratuitos",legend:"Discontinua = fecha prevista, se corrige al anunciarse",allSub:"Todos los temas",empty:"Sin temas seleccionados: marca temas a la izquierda",today:"Hoy",week:"Semana",month:"Mes",year:"Año",sub:"Suscribirse",apple:"Suscribirse en Apple Calendar",google:"Suscribirse en Google Calendar",outlook:"Suscribirse en Outlook",copy:"Copiar enlace de suscripción",copied:"Enlace copiado: pégalo en tu calendario",prompt:"Copia este enlace de suscripción en tu calendario:",allday:"Todo el día",local:" (tu hora local)",expected:"Previsto · ",more:n=>"+"+n+" más",events:n=>n+" eventos",expTag:"Fecha prevista",confTag:"Confirmado",source:"Fuente oficial",cats:{"财经":"Finanzas","体育":"Deportes","娱乐":"Entretenimiento"},nbaAll:"NBA Todo",title:"Lambda23 Calendar · Calendarios por tema",locale:"es-ES"}};
+zh:{scan:"扫码在手机上订阅",search:"搜索事件…",tagline:"免费主题日历",legend:"灰字 = 预计日期，官宣后自动修正",allSub:"全部主题",empty:"没有选中任何主题，勾选左侧主题即可预览",tlEmpty:"接下来没有事件了，换个主题看看",cal:"日历",tl:"时间线",today:"今天",week:"周",month:"月",year:"年",sub:"订阅",apple:"Apple 日历订阅",google:"Google 日历订阅",outlook:"Outlook 订阅",copy:"复制订阅链接",copied:"订阅链接已复制，去粘贴到你的日历里面去",prompt:"复制这个订阅链接，粘贴到你的日历里：",allday:"全天",local:"（你的本地时间）",expected:"预计 · ",more:n=>"还有 "+n+" 条",events:n=>n+" 条事件",expTag:"预计窗口",confTag:"日期已定",source:"官方来源",cats:{"财经":"财经","体育":"体育","娱乐":"娱乐"},nbaAll:"NBA 全集",title:"Lambda23 Calendar · 主题订阅日历",locale:"zh-CN"},
+en:{scan:"Scan to subscribe on your phone",search:"Search events…",tagline:"Free topic calendars",legend:"Gray = expected date, corrected when announced",allSub:"All Topics",empty:"No topics selected — tick topics on the left to preview",tlEmpty:"No upcoming events — try another topic",cal:"Calendar",tl:"Timeline",today:"Today",week:"Week",month:"Month",year:"Year",sub:"Subscribe",apple:"Subscribe in Apple Calendar",google:"Subscribe in Google Calendar",outlook:"Subscribe in Outlook",copy:"Copy subscription link",copied:"Link copied — paste it into your calendar app",prompt:"Copy this subscription link into your calendar:",allday:"All day",local:" (your local time)",expected:"Expected · ",more:n=>"+"+n+" more",events:n=>n+" events",expTag:"Expected window",confTag:"Confirmed",source:"Official source",cats:{"财经":"Finance","体育":"Sports","娱乐":"Entertainment"},nbaAll:"NBA All",title:"Lambda23 Calendar · Topic Calendars",locale:"en-US"},
+ja:{scan:"スマホでスキャンして購読",search:"イベント検索…",tagline:"無料テーマカレンダー",legend:"グレー = 予定日、正式発表後に自動修正",allSub:"全テーマ",empty:"テーマが選択されていません。左で選んでください",tlEmpty:"今後のイベントはありません。別のテーマをお試しください",cal:"カレンダー",tl:"タイムライン",today:"今日",week:"週",month:"月",year:"年",sub:"購読",apple:"Appleカレンダーで購読",google:"Googleカレンダーで購読",outlook:"Outlookで購読",copy:"購読リンクをコピー",copied:"リンクをコピーしました。カレンダーに貼り付けてください",prompt:"この購読リンクをカレンダーに貼り付けてください：",allday:"終日",local:"（あなたの現地時間）",expected:"予定 · ",more:n=>"他 "+n+" 件",events:n=>n+" 件",expTag:"予定",confTag:"確定",source:"公式ソース",cats:{"财经":"金融","体育":"スポーツ","娱乐":"エンタメ"},nbaAll:"NBA 全試合",title:"Lambda23 Calendar · テーマ別カレンダー",locale:"ja-JP"},
+tw:{scan:"掃碼在手機上訂閱",search:"搜尋事件…",tagline:"免費主題日曆",legend:"灰字 = 預計日期，官宣後自動修正",allSub:"全部主題",empty:"沒有選中任何主題，勾選左側主題即可預覽",tlEmpty:"接下來沒有事件了，換個主題看看",cal:"日曆",tl:"時間線",today:"今天",week:"週",month:"月",year:"年",sub:"訂閱",apple:"Apple 行事曆訂閱",google:"Google 日曆訂閱",outlook:"Outlook 訂閱",copy:"複製訂閱連結",copied:"訂閱連結已複製，去貼到你的行事曆裡面去",prompt:"複製這個訂閱連結，貼到你的行事曆裡：",allday:"全天",local:"（你的本地時間）",expected:"預計 · ",more:n=>"還有 "+n+" 條",events:n=>n+" 條事件",expTag:"預計窗口",confTag:"日期已定",source:"官方來源",cats:{"财经":"財經","体育":"體育","娱乐":"娛樂"},nbaAll:"NBA 全集",title:"Lambda23 Calendar · 主題訂閱日曆",locale:"zh-TW"},es:{scan:"Escanea para suscribirte en el móvil",search:"Buscar eventos…",tagline:"Calendarios temáticos gratuitos",legend:"Gris = fecha prevista, se corrige al anunciarse",allSub:"Todos los temas",empty:"Sin temas seleccionados: marca temas a la izquierda",tlEmpty:"Sin eventos próximos: prueba otro tema",cal:"Calendario",tl:"Cronología",today:"Hoy",week:"Semana",month:"Mes",year:"Año",sub:"Suscribirse",apple:"Suscribirse en Apple Calendar",google:"Suscribirse en Google Calendar",outlook:"Suscribirse en Outlook",copy:"Copiar enlace de suscripción",copied:"Enlace copiado: pégalo en tu calendario",prompt:"Copia este enlace de suscripción en tu calendario:",allday:"Todo el día",local:" (tu hora local)",expected:"Previsto · ",more:n=>"+"+n+" más",events:n=>n+" eventos",expTag:"Fecha prevista",confTag:"Confirmado",source:"Fuente oficial",cats:{"财经":"Finanzas","体育":"Deportes","娱乐":"Entretenimiento"},nbaAll:"NBA Todo",title:"Lambda23 Calendar · Calendarios por tema",locale:"es-ES"}};
 let LANG=(()=>{try{const v=localStorage.getItem("l23-lang");return["zh","tw","en","ja","es"].includes(v)?v:null}catch(e){return null}})()||(()=>{const l=(navigator.language||"en").toLowerCase();if(l.startsWith("zh-tw")||l.startsWith("zh-hk")||l.startsWith("zh-mo")||l.includes("hant"))return"tw";if(l.startsWith("zh"))return"zh";if(l.startsWith("ja"))return"ja";if(l.startsWith("es"))return"es";return"en"})();
 const T=()=>STR[LANG];
 const cName=c=>LANG==="zh"?c.name:(c["name_"+LANG]||c.name);
@@ -2461,8 +2469,10 @@ function applyLang(){
  document.documentElement.lang=T().locale;document.title=T().title;
  $("#todayBtn").textContent=T().today;
  document.querySelectorAll(".views button").forEach(b=>b.textContent=T()[b.dataset.v]);
+ document.querySelectorAll(".mode button").forEach(b=>{b.textContent=T()[b.dataset.m];b.classList.toggle("on",b.dataset.m===mode)});
+ document.querySelector(".views").style.display=mode==="tl"?"none":"";document.querySelector(".nav").style.display=mode==="tl"?"none":"";
  document.querySelectorAll(".langrow button").forEach(b=>b.classList.toggle("on",b.dataset.lang===LANG));
- $("#search").placeholder=T().search;$("#tagline").textContent=T().tagline;$("#legend").textContent=T().legend;renderChannels();render();if(lastDetail)showDetail(lastDetail);
+ $("#search").placeholder=T().search;renderChannels();render();if(lastDetail)showDetail(lastDetail);
 }
 document.querySelectorAll(".langrow button").forEach(b=>b.onclick=()=>{LANG=b.dataset.lang;try{localStorage.setItem("l23-lang",LANG)}catch(e){}applyLang()});
 const $=s=>document.querySelector(s), pad=n=>String(n).padStart(2,"0");
@@ -2494,27 +2504,36 @@ function chRow(c,i){
  <span class="acts"><button data-sub="${c.slug}" data-name="${cName(c)}">${T().sub}</button></span></div>`;
 }
 function renderChannels(){
- let lastCat="",html="",i=0;
+ let html="",i=0;
  while(i<DATA.length){
-  const c=DATA[i];
-  if(c.cat&&c.cat!==lastCat){lastCat=c.cat;const cs={"财经":"finance-all","体育":"sports-all","娱乐":"entertainment-all"}[c.cat];html+=`<div class="cathead">${T().cats[c.cat]||c.cat}<button data-sub="${cs}" data-name="${T().cats[c.cat]}">${T().sub}</button></div>`}
-  if(c.group){
-   const kids=[];let j=i;
-   while(j<DATA.length&&DATA[j].group===c.group){kids.push(j);j++}
-   html+=`<div class="grp ${nbaOpen?'open':''}"><button class="tog" id="grpTog" aria-expanded="${nbaOpen}"><span class="chev">▶</span><b>${c.group}</b></button>
-   <span class="acts"><button data-sub="nba-all" data-name="${T().nbaAll}">${T().sub}</button></span></div>`;
-   if(nbaOpen)html+=`<div class="kids">`+kids.map(k=>chRow(DATA[k],k)).join("")+`</div>`;
-   i=j;continue;
+  const c=DATA[i],cat=c.cat||"";
+  const cs={"财经":"finance-all","体育":"sports-all","娱乐":"entertainment-all"}[cat];
+  const open=catOpen[cat]!==false;
+  html+=`<div class="cathead ${open?'':'closed'}" data-cat="${cat}" tabindex="0" role="button" aria-expanded="${open}"><span><span class="chev">▼</span>${T().cats[cat]||cat}</span><button data-sub="${cs}" data-name="${T().cats[cat]||cat}">${T().sub}</button></div>`;
+  let j=i;const rows=[];
+  while(j<DATA.length&&(DATA[j].cat||"")===cat){
+   if(DATA[j].group){
+    const kids=[];let k=j;
+    while(k<DATA.length&&DATA[k].group===DATA[j].group){kids.push(k);k++}
+    rows.push(`<div class="grp ${nbaOpen?'open':''}"><button class="tog" id="grpTog" aria-expanded="${nbaOpen}"><span class="chev">▶</span><b>${DATA[j].group}</b></button><span class="acts"><button data-sub="nba-all" data-name="${T().nbaAll}">${T().sub}</button></span></div>`+(nbaOpen?`<div class="kids">`+kids.map(x=>chRow(DATA[x],x)).join("")+"</div>":""));
+    j=k;continue;
+   }
+   rows.push(chRow(DATA[j],j));j++;
   }
-  html+=chRow(c,i);i++;
+  if(open)html+=rows.join("");
+  i=j;
  }
- html+=`<div class="cathead">${T().allSub}<button data-sub="all" data-name="${T().allSub}">${T().sub}</button></div>`;
+ html+=`<div class="cathead all"><span>${T().allSub}</span><button data-sub="all" data-name="${T().allSub}">${T().sub}</button></div>`;
  $("#channels").innerHTML=html;
+ document.querySelectorAll(".cathead[data-cat]").forEach(el=>{const tog=()=>{const c=el.dataset.cat;catOpen[c]=catOpen[c]===false?true:false;try{localStorage.setItem("l23-cats",JSON.stringify(catOpen))}catch(e){}renderChannels();const n=document.querySelector(`.cathead[data-cat="${c}"]`);if(n)n.focus()};
+ el.onclick=ev=>{if(ev.target.closest("[data-sub]"))return;tog()};
+ el.onkeydown=ev=>{if(ev.target.closest("[data-sub]"))return;if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();tog()}}});
  const tog=$("#grpTog");if(tog)tog.onclick=()=>{nbaOpen=!nbaOpen;renderChannels()};
  document.querySelectorAll(".ch input").forEach(b=>b.onchange=()=>{b.checked?sel.add(+b.dataset.i):sel.delete(+b.dataset.i);try{localStorage.setItem("l23-sel",JSON.stringify([...sel]))}catch(e){}renderChannels();render()});
  document.querySelectorAll("[data-sub]").forEach(b=>b.onclick=ev=>{ev.stopPropagation();subMenu(b,b.dataset.sub,b.dataset.name)});
 }
 document.querySelectorAll(".views button").forEach(b=>b.onclick=()=>{view=b.dataset.v;try{localStorage.setItem("l23-view",view)}catch(e){}document.querySelectorAll(".views button").forEach(x=>x.classList.toggle("on",x===b));render()});
+document.querySelectorAll(".mode button").forEach(b=>b.onclick=()=>{mode=b.dataset.m;try{localStorage.setItem("l23-mode",mode)}catch(e){}document.querySelectorAll(".mode button").forEach(x=>x.classList.toggle("on",x===b));document.querySelector(".views").style.display=mode==="tl"?"none":"";document.querySelector(".nav").style.display=mode==="tl"?"none":"";render()});
 $("#prev").onclick=()=>move(-1);$("#next").onclick=()=>move(1);
 $("#todayBtn").onclick=()=>{cur=new Date();if(cur.getFullYear()<2027)cur=new Date(2027,0,1);render()};
 function move(n){if(view==="month")cur=new Date(cur.getFullYear(),cur.getMonth()+n,1);
@@ -2538,7 +2557,26 @@ function bindEv(){document.querySelectorAll(".more").forEach(b=>b.onclick=()=>sh
  $("#detail").scrollIntoView({behavior:"smooth",block:"nearest"})})}
 function render(){
  const y=cur.getFullYear(),m=cur.getMonth(),cal=$("#cal");
- if(!sel.size){cal.innerHTML=`<div class="empty">${T().empty}</div>`;return}
+ if(!sel.size){$("#title").textContent=T()[mode];cal.innerHTML=`<div class="empty">${T().empty}</div>`;return}
+ if(mode==="tl"){
+  $("#title").textContent=T().tl;
+  const today=new Date();today.setHours(0,0,0,0);
+  const start=today.getFullYear()<2027?new Date(2027,0,1):today;
+  const byDay=new Map();
+  for(let d=new Date(start);d<new Date(2028,0,1);d.setDate(d.getDate()+1)){
+   const evs=evOn(d);if(evs.length)byDay.set(fmt(d),evs);
+  }
+  let h='<div class="tl">',lastM="";
+  for(const [ds,evs] of byDay){
+   const day=new Date(ds+"T12:00:00"),mk=ds.slice(0,7);
+   if(mk!==lastM){lastM=mk;h+=`<h3>${day.toLocaleDateString(T().locale,{year:"numeric",month:"long"})}</h3>`}
+   h+=`<div class="tlday ${ds===fmt(new Date())?'today':''}"><div class="dn">${day.getDate()}</div><div class="dw">${day.toLocaleDateString(T().locale,{month:"short",weekday:"short"})}</div><div class="its">`
+    +evs.map(e=>{const c=COLORS[e.ci%COLORS.length];return `<button class="ev ${e.status==='expected'?'exp':''}" style="--fg:${c[0]}" data-t="${encodeURIComponent(e.title)}" data-d="${e.date}" data-ci="${e.ci}">${e.status==='expected'?T().expected:''}${eTitle(e)}</button>`}).join("")
+    +"</div></div>";
+  }
+  cal.innerHTML=(byDay.size?h+`</div>`:`<div class="empty">${T().tlEmpty}</div>`)+`<p class="legend">${T().legend}</p>`;
+  bindEv();return;
+ }
  if(view==="month"){
   $("#title").textContent=new Date(y,m,1).toLocaleDateString(T().locale,{year:"numeric",month:"long"});
   const first=new Date(y,m,1),start=new Date(y,m,1-((first.getDay()+6)%7));
@@ -2568,6 +2606,7 @@ function render(){
   document.querySelectorAll(".ym").forEach(el=>el.onclick=()=>{cur=new Date(y,+el.dataset.m,1);view="month";
    document.querySelectorAll(".views button").forEach(x=>x.classList.toggle("on",x.dataset.v==="month"));render()});
  }
+ cal.innerHTML+=`<p class="legend">${T().legend}</p>`;
  bindEv();
 }
 $("#sideBtn").onclick=()=>{const L=document.querySelector(".layout");if(innerWidth<=860)L.classList.toggle("chan-open");else L.classList.toggle("side-off")};
@@ -2585,7 +2624,7 @@ $("#search").addEventListener("input",ev=>{
  box.querySelectorAll("button").forEach(b=>b.onclick=()=>{
   const e=DATA[+b.dataset.ci].events.find(x=>x.title===decodeURIComponent(b.dataset.t)&&x.date===b.dataset.d);
   box.style.display="none";if(!e)return;
-  sel.add(+b.dataset.ci);try{localStorage.setItem("l23-sel",JSON.stringify([...sel]))}catch(err){}cur=new Date(e.date+"T12:00:00");view="month";
+  sel.add(+b.dataset.ci);try{localStorage.setItem("l23-sel",JSON.stringify([...sel]))}catch(err){}cur=new Date(e.date+"T12:00:00");view="month";mode="cal";try{localStorage.setItem("l23-mode","cal");localStorage.setItem("l23-view","month")}catch(err){}document.querySelectorAll(".mode button").forEach(x=>x.classList.toggle("on",x.dataset.m==="cal"));document.querySelector(".views").style.display="";document.querySelector(".nav").style.display="";
   document.querySelectorAll(".views button").forEach(x=>x.classList.toggle("on",x.dataset.v==="month"));
   renderChannels();render();showDetail(e);$("#detail").scrollIntoView({behavior:"smooth",block:"nearest"})});
 });
