@@ -14,7 +14,8 @@
     "title_tw": "美國ISM製造業PMI（2026年12月）",
     "note_tw": "ISM製造業PMI，因新年假期調整至1月5日釋出，50為榮枯線。",
     "title_es": "PMI manufacturero ISM de EE. UU. (diciembre 2026)",
-    "note_es": "PMI manufacturero del ISM, movido al 5 de enero por el festivo de Año Nuevo; 50 marca expansión/contracción."
+    "note_es": "PMI manufacturero del ISM, movido al 5 de enero por el festivo de Año Nuevo; 50 marca expansión/contracción.",
+    "rev": 1
   },
   {
     "id": "us-nfp-2027-01-08",
@@ -31,7 +32,8 @@
     "title_tw": "美國非農就業報告（2026年12月）",
     "note_tw": "BLS就業形勢報告：非農新增就業、失業率與薪資增速，就業市場最重要月度資料。",
     "title_es": "Nóminas no agrícolas de EE. UU. (diciembre 2026)",
-    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral."
+    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral.",
+    "rev": 1
   },
   {
     "id": "us-umich-pre-2027-01-08",
@@ -48,7 +50,8 @@
     "title_tw": "密歇根大學消費者信心初值（2027年1月）",
     "note_tw": "密歇根大學消費者信心指數初值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, preliminar (enero 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-cpi-2027-01-13",
@@ -65,7 +68,8 @@
     "title_tw": "美國CPI（2026年12月）",
     "note_tw": "BLS消費者價格指數，衡量通脹的核心月度資料。",
     "title_es": "IPC de EE. UU. (diciembre 2026)",
-    "note_es": "IPC del BLS, el dato mensual central de inflación."
+    "note_es": "IPC del BLS, el dato mensual central de inflación.",
+    "rev": 1
   },
   {
     "id": "us-ppi-2027-01-14",
@@ -82,7 +86,8 @@
     "title_tw": "美國PPI（2026年12月）",
     "note_tw": "BLS生產者價格指數，反映企業端價格壓力，常領先CPI。",
     "title_es": "IPP de EE. UU. (diciembre 2026)",
-    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC."
+    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC.",
+    "rev": 1
   },
   {
     "id": "us-retail-2027-01-15",
@@ -99,7 +104,8 @@
     "title_tw": "美國零售銷售（2026年12月）",
     "note_tw": "Census零售與食品服務銷售初值，觀察美國消費強弱。",
     "title_es": "Ventas minoristas de EE. UU. (diciembre 2026)",
-    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU."
+    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU.",
+    "rev": 1
   },
   {
     "id": "us-umich-fin-2027-01-22",
@@ -116,7 +122,8 @@
     "title_tw": "密歇根大學消費者信心終值（2027年1月）",
     "note_tw": "密歇根大學消費者信心指數終值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, final (enero 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-gdp-2027-01-28",
@@ -133,7 +140,8 @@
     "title_tw": "美國GDP初值（2026年四季度及全年）",
     "note_tw": "BEA國內生產總值估計，與同日個人收入支出報告同時釋出。",
     "title_es": "PIB de EE. UU., avance (4T 2026 y año completo)",
-    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales."
+    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales.",
+    "rev": 1
   },
   {
     "id": "us-pce-2027-01-28",
@@ -150,7 +158,8 @@
     "title_tw": "美國PCE物價指數（2026年12月）",
     "note_tw": "BEA個人收入與支出報告含PCE物價指數，美聯儲最看重的通脹指標。",
     "title_es": "Índice de precios PCE de EE. UU. (diciembre 2026)",
-    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed."
+    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed.",
+    "rev": 1
   },
   {
     "id": "us-ism-mfg-2027-02-01",
@@ -167,7 +176,8 @@
     "title_tw": "美國ISM製造業PMI（2027年1月）",
     "note_tw": "ISM製造業PMI，每月首個工作日釋出，50為榮枯線。",
     "title_es": "PMI manufacturero ISM de EE. UU. (enero 2027)",
-    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción."
+    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción.",
+    "rev": 1
   },
   {
     "id": "us-nfp-2027-02-05",
@@ -184,7 +194,8 @@
     "title_tw": "美國非農就業報告（2027年1月）",
     "note_tw": "BLS就業形勢報告：非農新增就業、失業率與薪資增速，就業市場最重要月度資料。",
     "title_es": "Nóminas no agrícolas de EE. UU. (enero 2027)",
-    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral."
+    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral.",
+    "rev": 1
   },
   {
     "id": "us-cpi-2027-02-11",
@@ -201,7 +212,8 @@
     "title_tw": "美國CPI（2027年1月）",
     "note_tw": "BLS消費者價格指數，衡量通脹的核心月度資料。",
     "title_es": "IPC de EE. UU. (enero 2027)",
-    "note_es": "IPC del BLS, el dato mensual central de inflación."
+    "note_es": "IPC del BLS, el dato mensual central de inflación.",
+    "rev": 1
   },
   {
     "id": "us-ppi-2027-02-12",
@@ -218,7 +230,8 @@
     "title_tw": "美國PPI（2027年1月）",
     "note_tw": "BLS生產者價格指數，反映企業端價格壓力，常領先CPI。",
     "title_es": "IPP de EE. UU. (enero 2027)",
-    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC."
+    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC.",
+    "rev": 1
   },
   {
     "id": "us-umich-pre-2027-02-12",
@@ -235,7 +248,8 @@
     "title_tw": "密歇根大學消費者信心初值（2027年2月）",
     "note_tw": "密歇根大學消費者信心指數初值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, preliminar (febrero 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-retail-2027-02-17",
@@ -252,7 +266,8 @@
     "title_tw": "美國零售銷售（2027年1月）",
     "note_tw": "Census零售與食品服務銷售初值，觀察美國消費強弱。",
     "title_es": "Ventas minoristas de EE. UU. (enero 2027)",
-    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU."
+    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU.",
+    "rev": 1
   },
   {
     "id": "us-gdp-2027-02-25",
@@ -269,7 +284,8 @@
     "title_tw": "美國GDP修正值（第二次估計）（2026年四季度及全年）",
     "note_tw": "BEA國內生產總值估計，與同日個人收入支出報告同時釋出。",
     "title_es": "PIB de EE. UU., segunda estimación (4T 2026 y año completo)",
-    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales."
+    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales.",
+    "rev": 1
   },
   {
     "id": "us-pce-2027-02-25",
@@ -286,7 +302,8 @@
     "title_tw": "美國PCE物價指數（2027年1月）",
     "note_tw": "BEA個人收入與支出報告含PCE物價指數，美聯儲最看重的通脹指標。",
     "title_es": "Índice de precios PCE de EE. UU. (enero 2027)",
-    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed."
+    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed.",
+    "rev": 1
   },
   {
     "id": "us-umich-fin-2027-02-26",
@@ -303,7 +320,8 @@
     "title_tw": "密歇根大學消費者信心終值（2027年2月）",
     "note_tw": "密歇根大學消費者信心指數終值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, final (febrero 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-ism-mfg-2027-03-01",
@@ -320,7 +338,8 @@
     "title_tw": "美國ISM製造業PMI（2027年2月）",
     "note_tw": "ISM製造業PMI，每月首個工作日釋出，50為榮枯線。",
     "title_es": "PMI manufacturero ISM de EE. UU. (febrero 2027)",
-    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción."
+    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción.",
+    "rev": 1
   },
   {
     "id": "us-nfp-2027-03-05",
@@ -337,7 +356,8 @@
     "title_tw": "美國非農就業報告（2027年2月）",
     "note_tw": "BLS就業形勢報告：非農新增就業、失業率與薪資增速，就業市場最重要月度資料。",
     "title_es": "Nóminas no agrícolas de EE. UU. (febrero 2027)",
-    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral."
+    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral.",
+    "rev": 1
   },
   {
     "id": "us-cpi-2027-03-10",
@@ -354,7 +374,8 @@
     "title_tw": "美國CPI（2027年2月）",
     "note_tw": "BLS消費者價格指數，衡量通脹的核心月度資料。",
     "title_es": "IPC de EE. UU. (febrero 2027)",
-    "note_es": "IPC del BLS, el dato mensual central de inflación."
+    "note_es": "IPC del BLS, el dato mensual central de inflación.",
+    "rev": 1
   },
   {
     "id": "us-ppi-2027-03-12",
@@ -371,7 +392,8 @@
     "title_tw": "美國PPI（2027年2月）",
     "note_tw": "BLS生產者價格指數，反映企業端價格壓力，常領先CPI。",
     "title_es": "IPP de EE. UU. (febrero 2027)",
-    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC."
+    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC.",
+    "rev": 1
   },
   {
     "id": "us-umich-pre-2027-03-12",
@@ -388,7 +410,8 @@
     "title_tw": "密歇根大學消費者信心初值（2027年3月）",
     "note_tw": "密歇根大學消費者信心指數初值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, preliminar (marzo 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-retail-2027-03-16",
@@ -405,7 +428,8 @@
     "title_tw": "美國零售銷售（2027年2月）",
     "note_tw": "Census零售與食品服務銷售初值，觀察美國消費強弱。",
     "title_es": "Ventas minoristas de EE. UU. (febrero 2027)",
-    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU."
+    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU.",
+    "rev": 1
   },
   {
     "id": "us-umich-fin-2027-03-25",
@@ -422,7 +446,8 @@
     "title_tw": "密歇根大學消費者信心終值（2027年3月）",
     "note_tw": "密歇根大學消費者信心指數終值（週四釋出），含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, final (marzo 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final (publicación en jueves), con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final (publicación en jueves), con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-gdp-2027-03-31",
@@ -439,7 +464,8 @@
     "title_tw": "美國GDP終值（第三次估計）（2026年四季度及全年）",
     "note_tw": "BEA國內生產總值估計，與同日個人收入支出報告同時釋出。",
     "title_es": "PIB de EE. UU., tercera estimación (4T 2026 y año completo)",
-    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales."
+    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales.",
+    "rev": 1
   },
   {
     "id": "us-pce-2027-03-31",
@@ -456,7 +482,8 @@
     "title_tw": "美國PCE物價指數（2027年2月）",
     "note_tw": "BEA個人收入與支出報告含PCE物價指數，美聯儲最看重的通脹指標。",
     "title_es": "Índice de precios PCE de EE. UU. (febrero 2027)",
-    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed."
+    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed.",
+    "rev": 1
   },
   {
     "id": "us-ism-mfg-2027-04-01",
@@ -473,7 +500,8 @@
     "title_tw": "美國ISM製造業PMI（2027年3月）",
     "note_tw": "ISM製造業PMI，每月首個工作日釋出，50為榮枯線。",
     "title_es": "PMI manufacturero ISM de EE. UU. (marzo 2027)",
-    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción."
+    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción.",
+    "rev": 1
   },
   {
     "id": "us-nfp-2027-04-02",
@@ -490,7 +518,8 @@
     "title_tw": "美國非農就業報告（2027年3月）",
     "note_tw": "BLS就業形勢報告：非農新增就業、失業率與薪資增速，就業市場最重要月度資料。",
     "title_es": "Nóminas no agrícolas de EE. UU. (marzo 2027)",
-    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral."
+    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral.",
+    "rev": 1
   },
   {
     "id": "us-umich-pre-2027-04-09",
@@ -507,7 +536,8 @@
     "title_tw": "密歇根大學消費者信心初值（2027年4月）",
     "note_tw": "密歇根大學消費者信心指數初值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, preliminar (abril 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-cpi-2027-04-13",
@@ -524,7 +554,8 @@
     "title_tw": "美國CPI（2027年3月）",
     "note_tw": "BLS消費者價格指數，衡量通脹的核心月度資料。",
     "title_es": "IPC de EE. UU. (marzo 2027)",
-    "note_es": "IPC del BLS, el dato mensual central de inflación."
+    "note_es": "IPC del BLS, el dato mensual central de inflación.",
+    "rev": 1
   },
   {
     "id": "us-ppi-2027-04-14",
@@ -541,7 +572,8 @@
     "title_tw": "美國PPI（2027年3月）",
     "note_tw": "BLS生產者價格指數，反映企業端價格壓力，常領先CPI。",
     "title_es": "IPP de EE. UU. (marzo 2027)",
-    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC."
+    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC.",
+    "rev": 1
   },
   {
     "id": "us-retail-2027-04-16",
@@ -558,7 +590,8 @@
     "title_tw": "美國零售銷售（2027年3月）",
     "note_tw": "Census零售與食品服務銷售初值，觀察美國消費強弱。",
     "title_es": "Ventas minoristas de EE. UU. (marzo 2027)",
-    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU."
+    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU.",
+    "rev": 1
   },
   {
     "id": "us-umich-fin-2027-04-23",
@@ -575,7 +608,8 @@
     "title_tw": "密歇根大學消費者信心終值（2027年4月）",
     "note_tw": "密歇根大學消費者信心指數終值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, final (abril 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-gdp-2027-04-29",
@@ -592,7 +626,8 @@
     "title_tw": "美國GDP初值（2027年一季度）",
     "note_tw": "BEA國內生產總值估計，與同日個人收入支出報告同時釋出。",
     "title_es": "PIB de EE. UU., avance (1T 2027)",
-    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales."
+    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales.",
+    "rev": 1
   },
   {
     "id": "us-pce-2027-04-29",
@@ -609,7 +644,8 @@
     "title_tw": "美國PCE物價指數（2027年3月）",
     "note_tw": "BEA個人收入與支出報告含PCE物價指數，美聯儲最看重的通脹指標。",
     "title_es": "Índice de precios PCE de EE. UU. (marzo 2027)",
-    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed."
+    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed.",
+    "rev": 1
   },
   {
     "id": "us-ism-mfg-2027-05-03",
@@ -626,7 +662,8 @@
     "title_tw": "美國ISM製造業PMI（2027年4月）",
     "note_tw": "ISM製造業PMI，每月首個工作日釋出，50為榮枯線。",
     "title_es": "PMI manufacturero ISM de EE. UU. (abril 2027)",
-    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción."
+    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción.",
+    "rev": 1
   },
   {
     "id": "us-nfp-2027-05-07",
@@ -643,7 +680,8 @@
     "title_tw": "美國非農就業報告（2027年4月）",
     "note_tw": "BLS就業形勢報告：非農新增就業、失業率與薪資增速，就業市場最重要月度資料。",
     "title_es": "Nóminas no agrícolas de EE. UU. (abril 2027)",
-    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral."
+    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral.",
+    "rev": 1
   },
   {
     "id": "us-umich-pre-2027-05-07",
@@ -660,7 +698,8 @@
     "title_tw": "密歇根大學消費者信心初值（2027年5月）",
     "note_tw": "密歇根大學消費者信心指數初值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, preliminar (mayo 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-cpi-2027-05-12",
@@ -677,7 +716,8 @@
     "title_tw": "美國CPI（2027年4月）",
     "note_tw": "BLS消費者價格指數，衡量通脹的核心月度資料。",
     "title_es": "IPC de EE. UU. (abril 2027)",
-    "note_es": "IPC del BLS, el dato mensual central de inflación."
+    "note_es": "IPC del BLS, el dato mensual central de inflación.",
+    "rev": 1
   },
   {
     "id": "us-ppi-2027-05-13",
@@ -694,7 +734,8 @@
     "title_tw": "美國PPI（2027年4月）",
     "note_tw": "BLS生產者價格指數，反映企業端價格壓力，常領先CPI。",
     "title_es": "IPP de EE. UU. (abril 2027)",
-    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC."
+    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC.",
+    "rev": 1
   },
   {
     "id": "us-retail-2027-05-14",
@@ -711,7 +752,8 @@
     "title_tw": "美國零售銷售（2027年4月）",
     "note_tw": "Census零售與食品服務銷售初值，觀察美國消費強弱。",
     "title_es": "Ventas minoristas de EE. UU. (abril 2027)",
-    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU."
+    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU.",
+    "rev": 1
   },
   {
     "id": "us-umich-fin-2027-05-21",
@@ -728,7 +770,8 @@
     "title_tw": "密歇根大學消費者信心終值（2027年5月）",
     "note_tw": "密歇根大學消費者信心指數終值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, final (mayo 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-gdp-2027-05-27",
@@ -745,7 +788,8 @@
     "title_tw": "美國GDP修正值（第二次估計）（2027年一季度）",
     "note_tw": "BEA國內生產總值估計，與同日個人收入支出報告同時釋出。",
     "title_es": "PIB de EE. UU., segunda estimación (1T 2027)",
-    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales."
+    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales.",
+    "rev": 1
   },
   {
     "id": "us-pce-2027-05-27",
@@ -762,7 +806,8 @@
     "title_tw": "美國PCE物價指數（2027年4月）",
     "note_tw": "BEA個人收入與支出報告含PCE物價指數，美聯儲最看重的通脹指標。",
     "title_es": "Índice de precios PCE de EE. UU. (abril 2027)",
-    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed."
+    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed.",
+    "rev": 1
   },
   {
     "id": "us-ism-mfg-2027-06-01",
@@ -779,7 +824,8 @@
     "title_tw": "美國ISM製造業PMI（2027年5月）",
     "note_tw": "ISM製造業PMI，每月首個工作日釋出，50為榮枯線。",
     "title_es": "PMI manufacturero ISM de EE. UU. (mayo 2027)",
-    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción."
+    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción.",
+    "rev": 1
   },
   {
     "id": "us-nfp-2027-06-04",
@@ -796,7 +842,8 @@
     "title_tw": "美國非農就業報告（2027年5月）",
     "note_tw": "BLS就業形勢報告：非農新增就業、失業率與薪資增速，就業市場最重要月度資料。",
     "title_es": "Nóminas no agrícolas de EE. UU. (mayo 2027)",
-    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral."
+    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral.",
+    "rev": 1
   },
   {
     "id": "us-cpi-2027-06-10",
@@ -813,7 +860,8 @@
     "title_tw": "美國CPI（2027年5月）",
     "note_tw": "BLS消費者價格指數，衡量通脹的核心月度資料。",
     "title_es": "IPC de EE. UU. (mayo 2027)",
-    "note_es": "IPC del BLS, el dato mensual central de inflación."
+    "note_es": "IPC del BLS, el dato mensual central de inflación.",
+    "rev": 1
   },
   {
     "id": "us-ppi-2027-06-11",
@@ -830,7 +878,8 @@
     "title_tw": "美國PPI（2027年5月）",
     "note_tw": "BLS生產者價格指數，反映企業端價格壓力，常領先CPI。",
     "title_es": "IPP de EE. UU. (mayo 2027)",
-    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC."
+    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC.",
+    "rev": 1
   },
   {
     "id": "us-umich-pre-2027-06-11",
@@ -847,7 +896,8 @@
     "title_tw": "密歇根大學消費者信心初值（2027年6月）",
     "note_tw": "密歇根大學消費者信心指數初值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, preliminar (junio 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-retail-2027-06-16",
@@ -864,7 +914,8 @@
     "title_tw": "美國零售銷售（2027年5月）",
     "note_tw": "Census零售與食品服務銷售初值，觀察美國消費強弱。",
     "title_es": "Ventas minoristas de EE. UU. (mayo 2027)",
-    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU."
+    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU.",
+    "rev": 1
   },
   {
     "id": "us-gdp-2027-06-25",
@@ -881,7 +932,8 @@
     "title_tw": "美國GDP終值（第三次估計）（2027年一季度）",
     "note_tw": "BEA國內生產總值估計，與同日個人收入支出報告同時釋出。",
     "title_es": "PIB de EE. UU., tercera estimación (1T 2027)",
-    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales."
+    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales.",
+    "rev": 1
   },
   {
     "id": "us-pce-2027-06-25",
@@ -898,7 +950,8 @@
     "title_tw": "美國PCE物價指數（2027年5月）",
     "note_tw": "BEA個人收入與支出報告含PCE物價指數，美聯儲最看重的通脹指標。",
     "title_es": "Índice de precios PCE de EE. UU. (mayo 2027)",
-    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed."
+    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed.",
+    "rev": 1
   },
   {
     "id": "us-umich-fin-2027-06-25",
@@ -915,7 +968,8 @@
     "title_tw": "密歇根大學消費者信心終值（2027年6月）",
     "note_tw": "密歇根大學消費者信心指數終值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, final (junio 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-ism-mfg-2027-07-01",
@@ -932,7 +986,8 @@
     "title_tw": "美國ISM製造業PMI（2027年6月）",
     "note_tw": "ISM製造業PMI，每月首個工作日釋出，50為榮枯線。",
     "title_es": "PMI manufacturero ISM de EE. UU. (junio 2027)",
-    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción."
+    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción.",
+    "rev": 1
   },
   {
     "id": "us-nfp-2027-07-02",
@@ -949,7 +1004,8 @@
     "title_tw": "美國非農就業報告（2027年6月）",
     "note_tw": "BLS就業形勢報告：非農新增就業、失業率與薪資增速，就業市場最重要月度資料。",
     "title_es": "Nóminas no agrícolas de EE. UU. (junio 2027)",
-    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral."
+    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral.",
+    "rev": 1
   },
   {
     "id": "us-cpi-2027-07-14",
@@ -966,7 +1022,8 @@
     "title_tw": "美國CPI（2027年6月）",
     "note_tw": "BLS消費者價格指數，衡量通脹的核心月度資料。",
     "title_es": "IPC de EE. UU. (junio 2027)",
-    "note_es": "IPC del BLS, el dato mensual central de inflación."
+    "note_es": "IPC del BLS, el dato mensual central de inflación.",
+    "rev": 1
   },
   {
     "id": "us-ppi-2027-07-15",
@@ -983,7 +1040,8 @@
     "title_tw": "美國PPI（2027年6月）",
     "note_tw": "BLS生產者價格指數，反映企業端價格壓力，常領先CPI。",
     "title_es": "IPP de EE. UU. (junio 2027)",
-    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC."
+    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC.",
+    "rev": 1
   },
   {
     "id": "us-retail-2027-07-16",
@@ -1000,7 +1058,8 @@
     "title_tw": "美國零售銷售（2027年6月）",
     "note_tw": "Census零售與食品服務銷售初值，觀察美國消費強弱。",
     "title_es": "Ventas minoristas de EE. UU. (junio 2027)",
-    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU."
+    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU.",
+    "rev": 1
   },
   {
     "id": "us-umich-pre-2027-07-16",
@@ -1017,7 +1076,8 @@
     "title_tw": "密歇根大學消費者信心初值（2027年7月）",
     "note_tw": "密歇根大學消費者信心指數初值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, preliminar (julio 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-gdp-2027-07-29",
@@ -1034,7 +1094,8 @@
     "title_tw": "美國GDP初值（2027年二季度）",
     "note_tw": "BEA國內生產總值估計，與同日個人收入支出報告同時釋出。",
     "title_es": "PIB de EE. UU., avance (2T 2027)",
-    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales."
+    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales.",
+    "rev": 1
   },
   {
     "id": "us-pce-2027-07-29",
@@ -1051,7 +1112,8 @@
     "title_tw": "美國PCE物價指數（2027年6月）",
     "note_tw": "BEA個人收入與支出報告含PCE物價指數，美聯儲最看重的通脹指標。",
     "title_es": "Índice de precios PCE de EE. UU. (junio 2027)",
-    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed."
+    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed.",
+    "rev": 1
   },
   {
     "id": "us-umich-fin-2027-07-30",
@@ -1068,7 +1130,8 @@
     "title_tw": "密歇根大學消費者信心終值（2027年7月）",
     "note_tw": "密歇根大學消費者信心指數終值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, final (julio 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-ism-mfg-2027-08-02",
@@ -1085,7 +1148,8 @@
     "title_tw": "美國ISM製造業PMI（2027年7月）",
     "note_tw": "ISM製造業PMI，每月首個工作日釋出，50為榮枯線。",
     "title_es": "PMI manufacturero ISM de EE. UU. (julio 2027)",
-    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción."
+    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción.",
+    "rev": 1
   },
   {
     "id": "us-nfp-2027-08-06",
@@ -1102,7 +1166,8 @@
     "title_tw": "美國非農就業報告（2027年7月）",
     "note_tw": "BLS就業形勢報告：非農新增就業、失業率與薪資增速，就業市場最重要月度資料。",
     "title_es": "Nóminas no agrícolas de EE. UU. (julio 2027)",
-    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral."
+    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral.",
+    "rev": 1
   },
   {
     "id": "us-ppi-2027-08-10",
@@ -1119,7 +1184,8 @@
     "title_tw": "美國PPI（2027年7月）",
     "note_tw": "BLS生產者價格指數，反映企業端價格壓力，常領先CPI。",
     "title_es": "IPP de EE. UU. (julio 2027)",
-    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC."
+    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC.",
+    "rev": 1
   },
   {
     "id": "us-cpi-2027-08-11",
@@ -1136,7 +1202,8 @@
     "title_tw": "美國CPI（2027年7月）",
     "note_tw": "BLS消費者價格指數，衡量通脹的核心月度資料。",
     "title_es": "IPC de EE. UU. (julio 2027)",
-    "note_es": "IPC del BLS, el dato mensual central de inflación."
+    "note_es": "IPC del BLS, el dato mensual central de inflación.",
+    "rev": 1
   },
   {
     "id": "us-umich-pre-2027-08-13",
@@ -1153,7 +1220,8 @@
     "title_tw": "密歇根大學消費者信心初值（2027年8月）",
     "note_tw": "密歇根大學消費者信心指數初值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, preliminar (agosto 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-retail-2027-08-16",
@@ -1170,7 +1238,8 @@
     "title_tw": "美國零售銷售（2027年7月）",
     "note_tw": "Census零售與食品服務銷售初值，觀察美國消費強弱。",
     "title_es": "Ventas minoristas de EE. UU. (julio 2027)",
-    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU."
+    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU.",
+    "rev": 1
   },
   {
     "id": "us-gdp-2027-08-25",
@@ -1187,7 +1256,8 @@
     "title_tw": "美國GDP修正值（第二次估計）（2027年二季度）",
     "note_tw": "BEA國內生產總值估計，與同日個人收入支出報告同時釋出。",
     "title_es": "PIB de EE. UU., segunda estimación (2T 2027)",
-    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales."
+    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales.",
+    "rev": 1
   },
   {
     "id": "us-pce-2027-08-25",
@@ -1204,7 +1274,8 @@
     "title_tw": "美國PCE物價指數（2027年7月）",
     "note_tw": "BEA個人收入與支出報告含PCE物價指數，美聯儲最看重的通脹指標。",
     "title_es": "Índice de precios PCE de EE. UU. (julio 2027)",
-    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed."
+    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed.",
+    "rev": 1
   },
   {
     "id": "us-umich-fin-2027-08-27",
@@ -1221,7 +1292,8 @@
     "title_tw": "密歇根大學消費者信心終值（2027年8月）",
     "note_tw": "密歇根大學消費者信心指數終值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, final (agosto 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-ism-mfg-2027-09-01",
@@ -1238,7 +1310,8 @@
     "title_tw": "美國ISM製造業PMI（2027年8月）",
     "note_tw": "ISM製造業PMI，每月首個工作日釋出，50為榮枯線。",
     "title_es": "PMI manufacturero ISM de EE. UU. (agosto 2027)",
-    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción."
+    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción.",
+    "rev": 1
   },
   {
     "id": "us-nfp-2027-09-03",
@@ -1255,7 +1328,8 @@
     "title_tw": "美國非農就業報告（2027年8月）",
     "note_tw": "BLS就業形勢報告：非農新增就業、失業率與薪資增速，就業市場最重要月度資料。",
     "title_es": "Nóminas no agrícolas de EE. UU. (agosto 2027)",
-    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral."
+    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral.",
+    "rev": 1
   },
   {
     "id": "us-ppi-2027-09-10",
@@ -1272,7 +1346,8 @@
     "title_tw": "美國PPI（2027年8月）",
     "note_tw": "BLS生產者價格指數，反映企業端價格壓力，常領先CPI。",
     "title_es": "IPP de EE. UU. (agosto 2027)",
-    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC."
+    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC.",
+    "rev": 1
   },
   {
     "id": "us-umich-pre-2027-09-10",
@@ -1289,7 +1364,8 @@
     "title_tw": "密歇根大學消費者信心初值（2027年9月）",
     "note_tw": "密歇根大學消費者信心指數初值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, preliminar (septiembre 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-cpi-2027-09-14",
@@ -1306,7 +1382,8 @@
     "title_tw": "美國CPI（2027年8月）",
     "note_tw": "BLS消費者價格指數，衡量通脹的核心月度資料。",
     "title_es": "IPC de EE. UU. (agosto 2027)",
-    "note_es": "IPC del BLS, el dato mensual central de inflación."
+    "note_es": "IPC del BLS, el dato mensual central de inflación.",
+    "rev": 1
   },
   {
     "id": "us-retail-2027-09-16",
@@ -1323,7 +1400,8 @@
     "title_tw": "美國零售銷售（2027年8月）",
     "note_tw": "Census零售與食品服務銷售初值，觀察美國消費強弱。",
     "title_es": "Ventas minoristas de EE. UU. (agosto 2027)",
-    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU."
+    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU.",
+    "rev": 1
   },
   {
     "id": "us-umich-fin-2027-09-24",
@@ -1340,7 +1418,8 @@
     "title_tw": "密歇根大學消費者信心終值（2027年9月）",
     "note_tw": "密歇根大學消費者信心指數終值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, final (septiembre 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-gdp-2027-09-30",
@@ -1357,7 +1436,8 @@
     "title_tw": "美國GDP終值（第三次估計）（2027年二季度）",
     "note_tw": "BEA國內生產總值估計，與同日個人收入支出報告同時釋出。",
     "title_es": "PIB de EE. UU., tercera estimación (2T 2027)",
-    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales."
+    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales.",
+    "rev": 1
   },
   {
     "id": "us-pce-2027-09-30",
@@ -1374,7 +1454,8 @@
     "title_tw": "美國PCE物價指數（2027年8月）",
     "note_tw": "BEA個人收入與支出報告含PCE物價指數，美聯儲最看重的通脹指標。",
     "title_es": "Índice de precios PCE de EE. UU. (agosto 2027)",
-    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed."
+    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed.",
+    "rev": 1
   },
   {
     "id": "us-ism-mfg-2027-10-01",
@@ -1391,7 +1472,8 @@
     "title_tw": "美國ISM製造業PMI（2027年9月）",
     "note_tw": "ISM製造業PMI，每月首個工作日釋出，50為榮枯線。",
     "title_es": "PMI manufacturero ISM de EE. UU. (septiembre 2027)",
-    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción."
+    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción.",
+    "rev": 1
   },
   {
     "id": "us-nfp-2027-10-08",
@@ -1408,7 +1490,8 @@
     "title_tw": "美國非農就業報告（2027年9月）",
     "note_tw": "BLS就業形勢報告：非農新增就業、失業率與薪資增速，就業市場最重要月度資料。",
     "title_es": "Nóminas no agrícolas de EE. UU. (septiembre 2027)",
-    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral."
+    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral.",
+    "rev": 1
   },
   {
     "id": "us-umich-pre-2027-10-08",
@@ -1425,7 +1508,8 @@
     "title_tw": "密歇根大學消費者信心初值（2027年10月）",
     "note_tw": "密歇根大學消費者信心指數初值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, preliminar (octubre 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-cpi-2027-10-14",
@@ -1442,7 +1526,8 @@
     "title_tw": "美國CPI（2027年9月）",
     "note_tw": "BLS消費者價格指數，衡量通脹的核心月度資料。",
     "title_es": "IPC de EE. UU. (septiembre 2027)",
-    "note_es": "IPC del BLS, el dato mensual central de inflación."
+    "note_es": "IPC del BLS, el dato mensual central de inflación.",
+    "rev": 1
   },
   {
     "id": "us-ppi-2027-10-15",
@@ -1459,7 +1544,8 @@
     "title_tw": "美國PPI（2027年9月）",
     "note_tw": "BLS生產者價格指數，反映企業端價格壓力，常領先CPI。",
     "title_es": "IPP de EE. UU. (septiembre 2027)",
-    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC."
+    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC.",
+    "rev": 1
   },
   {
     "id": "us-retail-2027-10-15",
@@ -1476,7 +1562,8 @@
     "title_tw": "美國零售銷售（2027年9月）",
     "note_tw": "Census零售與食品服務銷售初值，觀察美國消費強弱。",
     "title_es": "Ventas minoristas de EE. UU. (septiembre 2027)",
-    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU."
+    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU.",
+    "rev": 1
   },
   {
     "id": "us-umich-fin-2027-10-22",
@@ -1493,7 +1580,8 @@
     "title_tw": "密歇根大學消費者信心終值（2027年10月）",
     "note_tw": "密歇根大學消費者信心指數終值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, final (octubre 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-gdp-2027-10-28",
@@ -1510,7 +1598,8 @@
     "title_tw": "美國GDP初值（2027年三季度）",
     "note_tw": "BEA國內生產總值估計，與同日個人收入支出報告同時釋出。",
     "title_es": "PIB de EE. UU., avance (3T 2027)",
-    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales."
+    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales.",
+    "rev": 1
   },
   {
     "id": "us-pce-2027-10-28",
@@ -1527,7 +1616,8 @@
     "title_tw": "美國PCE物價指數（2027年9月）",
     "note_tw": "BEA個人收入與支出報告含PCE物價指數，美聯儲最看重的通脹指標。",
     "title_es": "Índice de precios PCE de EE. UU. (septiembre 2027)",
-    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed."
+    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed.",
+    "rev": 1
   },
   {
     "id": "us-ism-mfg-2027-11-01",
@@ -1544,7 +1634,8 @@
     "title_tw": "美國ISM製造業PMI（2027年10月）",
     "note_tw": "ISM製造業PMI，每月首個工作日釋出，50為榮枯線。",
     "title_es": "PMI manufacturero ISM de EE. UU. (octubre 2027)",
-    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción."
+    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción.",
+    "rev": 1
   },
   {
     "id": "us-nfp-2027-11-05",
@@ -1561,7 +1652,8 @@
     "title_tw": "美國非農就業報告（2027年10月）",
     "note_tw": "BLS就業形勢報告：非農新增就業、失業率與薪資增速，就業市場最重要月度資料。",
     "title_es": "Nóminas no agrícolas de EE. UU. (octubre 2027)",
-    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral."
+    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral.",
+    "rev": 1
   },
   {
     "id": "us-umich-pre-2027-11-05",
@@ -1578,7 +1670,8 @@
     "title_tw": "密歇根大學消費者信心初值（2027年11月）",
     "note_tw": "密歇根大學消費者信心指數初值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, preliminar (noviembre 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-cpi-2027-11-10",
@@ -1595,7 +1688,8 @@
     "title_tw": "美國CPI（2027年10月）",
     "note_tw": "BLS消費者價格指數，衡量通脹的核心月度資料。",
     "title_es": "IPC de EE. UU. (octubre 2027)",
-    "note_es": "IPC del BLS, el dato mensual central de inflación."
+    "note_es": "IPC del BLS, el dato mensual central de inflación.",
+    "rev": 1
   },
   {
     "id": "us-ppi-2027-11-12",
@@ -1612,7 +1706,8 @@
     "title_tw": "美國PPI（2027年10月）",
     "note_tw": "BLS生產者價格指數，反映企業端價格壓力，常領先CPI。",
     "title_es": "IPP de EE. UU. (octubre 2027)",
-    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC."
+    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC.",
+    "rev": 1
   },
   {
     "id": "us-retail-2027-11-16",
@@ -1629,7 +1724,8 @@
     "title_tw": "美國零售銷售（2027年10月）",
     "note_tw": "Census零售與食品服務銷售初值，觀察美國消費強弱。",
     "title_es": "Ventas minoristas de EE. UU. (octubre 2027)",
-    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU."
+    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU.",
+    "rev": 1
   },
   {
     "id": "us-umich-fin-2027-11-19",
@@ -1646,7 +1742,8 @@
     "title_tw": "密歇根大學消費者信心終值（2027年11月）",
     "note_tw": "密歇根大學消費者信心指數終值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, final (noviembre 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-gdp-2027-11-24",
@@ -1663,7 +1760,8 @@
     "title_tw": "美國GDP修正值（第二次估計）（2027年三季度）",
     "note_tw": "BEA國內生產總值估計，與同日個人收入支出報告同時釋出。",
     "title_es": "PIB de EE. UU., segunda estimación (3T 2027)",
-    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales."
+    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales.",
+    "rev": 1
   },
   {
     "id": "us-pce-2027-11-24",
@@ -1680,7 +1778,8 @@
     "title_tw": "美國PCE物價指數（2027年10月）",
     "note_tw": "BEA個人收入與支出報告含PCE物價指數，美聯儲最看重的通脹指標。",
     "title_es": "Índice de precios PCE de EE. UU. (octubre 2027)",
-    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed."
+    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed.",
+    "rev": 1
   },
   {
     "id": "us-ism-mfg-2027-12-01",
@@ -1697,7 +1796,8 @@
     "title_tw": "美國ISM製造業PMI（2027年11月）",
     "note_tw": "ISM製造業PMI，每月首個工作日釋出，50為榮枯線。",
     "title_es": "PMI manufacturero ISM de EE. UU. (noviembre 2027)",
-    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción."
+    "note_es": "PMI manufacturero del ISM, primer día laborable del mes; 50 marca expansión/contracción.",
+    "rev": 1
   },
   {
     "id": "us-nfp-2027-12-03",
@@ -1714,7 +1814,8 @@
     "title_tw": "美國非農就業報告（2027年11月）",
     "note_tw": "BLS就業形勢報告：非農新增就業、失業率與薪資增速，就業市場最重要月度資料。",
     "title_es": "Nóminas no agrícolas de EE. UU. (noviembre 2027)",
-    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral."
+    "note_es": "Informe de empleo del BLS: nóminas no agrícolas, tasa de paro y salarios; el dato mensual clave del mercado laboral.",
+    "rev": 1
   },
   {
     "id": "us-umich-pre-2027-12-03",
@@ -1731,7 +1832,8 @@
     "title_tw": "密歇根大學消費者信心初值（2027年12月）",
     "note_tw": "密歇根大學消費者信心指數初值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, preliminar (diciembre 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato preliminar, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-cpi-2027-12-10",
@@ -1748,7 +1850,8 @@
     "title_tw": "美國CPI（2027年11月）",
     "note_tw": "BLS消費者價格指數，衡量通脹的核心月度資料。",
     "title_es": "IPC de EE. UU. (noviembre 2027)",
-    "note_es": "IPC del BLS, el dato mensual central de inflación."
+    "note_es": "IPC del BLS, el dato mensual central de inflación.",
+    "rev": 1
   },
   {
     "id": "us-ppi-2027-12-15",
@@ -1765,7 +1868,8 @@
     "title_tw": "美國PPI（2027年11月）",
     "note_tw": "BLS生產者價格指數，反映企業端價格壓力，常領先CPI。",
     "title_es": "IPP de EE. UU. (noviembre 2027)",
-    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC."
+    "note_es": "IPP del BLS: presión de precios en las empresas, a menudo anticipa al IPC.",
+    "rev": 1
   },
   {
     "id": "us-retail-2027-12-15",
@@ -1782,7 +1886,8 @@
     "title_tw": "美國零售銷售（2027年11月）",
     "note_tw": "Census零售與食品服務銷售初值，觀察美國消費強弱。",
     "title_es": "Ventas minoristas de EE. UU. (noviembre 2027)",
-    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU."
+    "note_es": "Ventas minoristas y de servicios de comida del Census, dato preliminar; termómetro del consumo en EE. UU.",
+    "rev": 1
   },
   {
     "id": "us-umich-fin-2027-12-17",
@@ -1799,7 +1904,8 @@
     "title_tw": "密歇根大學消費者信心終值（2027年12月）",
     "note_tw": "密歇根大學消費者信心指數終值，含通脹預期。",
     "title_es": "Confianza del consumidor Michigan, final (diciembre 2027)",
-    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación."
+    "note_es": "Confianza del consumidor de la Universidad de Michigan, dato final, con expectativas de inflación.",
+    "rev": 1
   },
   {
     "id": "us-gdp-2027-12-22",
@@ -1816,7 +1922,8 @@
     "title_tw": "美國GDP終值（第三次估計）（2027年三季度）",
     "note_tw": "BEA國內生產總值估計，與同日個人收入支出報告同時釋出。",
     "title_es": "PIB de EE. UU., tercera estimación (3T 2027)",
-    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales."
+    "note_es": "Estimación del PIB del BEA, publicada el mismo día que el informe de ingresos y gastos personales.",
+    "rev": 1
   },
   {
     "id": "us-pce-2027-12-22",
@@ -1833,6 +1940,7 @@
     "title_tw": "美國PCE物價指數（2027年11月）",
     "note_tw": "BEA個人收入與支出報告含PCE物價指數，美聯儲最看重的通脹指標。",
     "title_es": "Índice de precios PCE de EE. UU. (noviembre 2027)",
-    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed."
+    "note_es": "Informe de ingresos y gastos personales del BEA, con el índice de precios PCE, el indicador de inflación preferido de la Fed.",
+    "rev": 1
   }
 ]
