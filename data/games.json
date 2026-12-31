@@ -15,7 +15,8 @@
     "title_tw": "彈丸論破 2×2 發售",
     "note_tw": "PC/PS5/Xbox/Switch/Switch 2，Spike Chunsoft",
     "title_es": "Lanzamiento: Danganronpa 2x2",
-    "note_es": "PC/PS5/Xbox/Switch/Switch 2, Spike Chunsoft"
+    "note_es": "PC/PS5/Xbox/Switch/Switch 2, Spike Chunsoft",
+    "rev": 1
   },
   {
     "id": "game-stranger-than-heaven",
@@ -33,7 +34,8 @@
     "title_tw": "Stranger Than Heaven 發售",
     "note_tw": "PS5/Xbox/PC，如龍工作室新作",
     "title_es": "Lanzamiento: Stranger Than Heaven",
-    "note_es": "PS5/Xbox/PC, nuevo título de Ryu Ga Gotoku Studio"
+    "note_es": "PS5/Xbox/PC, nuevo título de Ryu Ga Gotoku Studio",
+    "rev": 1
   },
   {
     "id": "game-ananta",
@@ -51,7 +53,8 @@
     "title_tw": "無限大 Ananta 發售",
     "note_tw": "PC/PS5/移動端，網易開放世界",
     "title_es": "Lanzamiento: Ananta",
-    "note_es": "PC/PS5/móvil, mundo abierto de NetEase"
+    "note_es": "PC/PS5/móvil, mundo abierto de NetEase",
+    "rev": 1
   },
   {
     "id": "game-titan-quest-2",
@@ -69,7 +72,8 @@
     "title_tw": "泰坦之旅 2 正式版發售",
     "note_tw": "PC/PS5/Xbox，THQ Nordic",
     "title_es": "Lanzamiento: Titan Quest II (versión completa)",
-    "note_es": "PC/PS5/Xbox, THQ Nordic"
+    "note_es": "PC/PS5/Xbox, THQ Nordic",
+    "rev": 1
   },
   {
     "id": "game-forza-horizon-6-ps5",
@@ -87,7 +91,8 @@
     "title_tw": "極限競速：地平線 6 PS5 版發售",
     "note_tw": "PS5 版登陸",
     "title_es": "Lanzamiento: Forza Horizon 6 en PS5",
-    "note_es": "Llega la versión de PS5"
+    "note_es": "Llega la versión de PS5",
+    "rev": 1
   },
   {
     "id": "game-metroid-ravenous",
@@ -105,7 +110,8 @@
     "title_tw": "Metroid Ravenous 發售",
     "note_tw": "Switch 2 獨佔，任天堂",
     "title_es": "Lanzamiento: Metroid Ravenous",
-    "note_es": "Exclusivo de Switch 2, Nintendo"
+    "note_es": "Exclusivo de Switch 2, Nintendo",
+    "rev": 1
   },
   {
     "id": "game-until-dawn-2",
@@ -123,7 +129,8 @@
     "title_tw": "直到黎明 2 發售",
     "note_tw": "PS5 獨佔",
     "title_es": "Lanzamiento: Until Dawn 2",
-    "note_es": "Exclusivo de PS5"
+    "note_es": "Exclusivo de PS5",
+    "rev": 1
   },
   {
     "id": "game-witchbrook",
@@ -141,7 +148,8 @@
     "title_tw": "Witchbrook 發售",
     "note_tw": "PC/PS5/Xbox/Switch/Switch 2，Chucklefish",
     "title_es": "Lanzamiento: Witchbrook",
-    "note_es": "PC/PS5/Xbox/Switch/Switch 2, Chucklefish"
+    "note_es": "PC/PS5/Xbox/Switch/Switch 2, Chucklefish",
+    "rev": 1
   },
   {
     "id": "game-tropico-7",
@@ -159,7 +167,8 @@
     "title_tw": "海島大亨 7 發售",
     "note_tw": "PC/PS5/Xbox/Switch 2",
     "title_es": "Lanzamiento: Tropico 7",
-    "note_es": "PC/PS5/Xbox/Switch 2"
+    "note_es": "PC/PS5/Xbox/Switch 2",
+    "rev": 1
   },
   {
     "id": "game-metro-2039",
@@ -177,7 +186,8 @@
     "title_tw": "地鐵 2039 發售",
     "note_tw": "PC/PS5/Xbox，4A Games",
     "title_es": "Lanzamiento: Metro 2039",
-    "note_es": "PC/PS5/Xbox, 4A Games"
+    "note_es": "PC/PS5/Xbox, 4A Games",
+    "rev": 1
   },
   {
     "id": "game-tomb-raider-atlantis",
@@ -195,7 +205,8 @@
     "title_tw": "古墓麗影：亞特蘭蒂斯遺產 發售",
     "note_tw": "PC/PS5/Xbox/Switch 2，Crystal Dynamics",
     "title_es": "Lanzamiento: Tomb Raider: Legacy of Atlantis",
-    "note_es": "PC/PS5/Xbox/Switch 2, Crystal Dynamics"
+    "note_es": "PC/PS5/Xbox/Switch 2, Crystal Dynamics",
+    "rev": 1
   },
   {
     "id": "game-persona-4-revival",
@@ -213,7 +224,8 @@
     "title_tw": "女神異聞錄 4 Revival 發售",
     "note_tw": "PC/PS5/Xbox，Atlus 重製（Switch 2 版 5 月）",
     "title_es": "Lanzamiento: Persona 4 Revival",
-    "note_es": "PC/PS5/Xbox, remake de Atlus (versión de Switch 2 en mayo)"
+    "note_es": "PC/PS5/Xbox, remake de Atlus (versión de Switch 2 en mayo)",
+    "rev": 1
   },
   {
     "id": "game-fable",
@@ -231,7 +243,8 @@
     "title_tw": "神鬼寓言 Fable 發售",
     "note_tw": "PC/PS5/Xbox，Playground 重啟作",
     "title_es": "Lanzamiento: Fable",
-    "note_es": "PC/PS5/Xbox, reinicio de Playground"
+    "note_es": "PC/PS5/Xbox, reinicio de Playground",
+    "rev": 1
   },
   {
     "id": "game-warhammer-dark-heresy",
@@ -249,7 +262,8 @@
     "title_tw": "戰錘 40K：黑暗異端 發售",
     "note_tw": "PC/PS5/Xbox，Owlcat",
     "title_es": "Lanzamiento: Warhammer 40,000: Dark Heresy",
-    "note_es": "PC/PS5/Xbox, Owlcat"
+    "note_es": "PC/PS5/Xbox, Owlcat",
+    "rev": 1
   },
   {
     "id": "game-kirby-world-beyond",
@@ -267,7 +281,8 @@
     "title_tw": "Kirby and the World Beyond 發售",
     "note_tw": "Switch 2，任天堂",
     "title_es": "Lanzamiento: Kirby and the World Beyond",
-    "note_es": "Switch 2, Nintendo"
+    "note_es": "Switch 2, Nintendo",
+    "rev": 1
   },
   {
     "id": "game-gundam-rogue-orbit",
@@ -285,7 +300,8 @@
     "title_tw": "Gundam Rogue Orbit 發售",
     "note_tw": "PC/PS5/Xbox",
     "title_es": "Lanzamiento: Gundam Rogue Orbit",
-    "note_es": "PC/PS5/Xbox"
+    "note_es": "PC/PS5/Xbox",
+    "rev": 1
   },
   {
     "id": "game-duskbloods",
@@ -303,7 +319,8 @@
     "title_tw": "The Duskbloods 發售",
     "note_tw": "Switch 2 獨佔，FromSoftware",
     "title_es": "Lanzamiento: The Duskbloods",
-    "note_es": "Exclusivo de Switch 2, FromSoftware"
+    "note_es": "Exclusivo de Switch 2, FromSoftware",
+    "rev": 1
   },
   {
     "id": "game-spyro-realm-beyond",
@@ -321,7 +338,8 @@
     "title_tw": "Spyro: A Realm Beyond 發售",
     "note_tw": "PC/PS5/Xbox/Switch 2",
     "title_es": "Lanzamiento: Spyro: A Realm Beyond",
-    "note_es": "PC/PS5/Xbox/Switch 2"
+    "note_es": "PC/PS5/Xbox/Switch 2",
+    "rev": 1
   },
   {
     "id": "game-exodus",
@@ -339,7 +357,8 @@
     "title_tw": "Exodus 發售",
     "note_tw": "PC/PS5/Xbox，Archetype 科幻 RPG",
     "title_es": "Lanzamiento: Exodus",
-    "note_es": "PC/PS5/Xbox, RPG de ciencia ficción de Archetype"
+    "note_es": "PC/PS5/Xbox, RPG de ciencia ficción de Archetype",
+    "rev": 1
   },
   {
     "id": "game-ff7-revelation",
@@ -357,7 +376,8 @@
     "title_tw": "最終幻想 VII Revelation 發售",
     "note_tw": "PC/PS5/Xbox/Switch 2，重製三部曲終章",
     "title_es": "Lanzamiento: Final Fantasy VII Revelation",
-    "note_es": "PC/PS5/Xbox/Switch 2, cierre de la trilogía remake"
+    "note_es": "PC/PS5/Xbox/Switch 2, cierre de la trilogía remake",
+    "rev": 1
   },
   {
     "id": "game-injustice-3",
@@ -375,7 +395,8 @@
     "title_tw": "不義聯盟 3 發售",
     "note_tw": "PC/PS5/Xbox/Switch 2",
     "title_es": "Lanzamiento: Injustice 3",
-    "note_es": "PC/PS5/Xbox/Switch 2"
+    "note_es": "PC/PS5/Xbox/Switch 2",
+    "rev": 1
   },
   {
     "id": "game-lords-fallen-2",
@@ -393,7 +414,8 @@
     "title_tw": "墮落之主 2 發售",
     "note_tw": "PC/PS5/Xbox",
     "title_es": "Lanzamiento: Lords of the Fallen 2",
-    "note_es": "PC/PS5/Xbox"
+    "note_es": "PC/PS5/Xbox",
+    "rev": 1
   },
   {
     "id": "game-god-of-war-laufey",
@@ -411,7 +433,8 @@
     "title_tw": "戰神 Laufey 發售",
     "note_tw": "PS5 獨佔，Santa Monica",
     "title_es": "Lanzamiento: God of War Laufey",
-    "note_es": "Exclusivo de PS5, Santa Monica"
+    "note_es": "Exclusivo de PS5, Santa Monica",
+    "rev": 1
   },
   {
     "id": "game-simpsons-hit-run",
@@ -429,7 +452,9 @@
     "title_tw": "辛普森一家：Hit & Run 重製 發售",
     "note_tw": "預計 2027 年夏季視窗，PC/PS5/Xbox/Switch 2",
     "title_es": "Lanzamiento: The Simpsons: Hit & Run (remake)",
-    "note_es": "Previsto para el verano de 2027, PC/PS5/Xbox/Switch 2"
+    "note_es": "Previsto para el verano de 2027, PC/PS5/Xbox/Switch 2",
+    "rev": 1,
+    "review_by": "2027-05-18"
   },
   {
     "id": "game-resident-evil-veronica",
@@ -447,7 +472,9 @@
     "title_tw": "生化危機 Veronica 發售",
     "note_tw": "預計 2027 年秋季視窗，代號維羅妮卡重製，PC/PS5/Xbox/Switch 2",
     "title_es": "Lanzamiento: Resident Evil Veronica",
-    "note_es": "Previsto para el otoño de 2027, remake de Code: Veronica, PC/PS5/Xbox/Switch 2"
+    "note_es": "Previsto para el otoño de 2027, remake de Code: Veronica, PC/PS5/Xbox/Switch 2",
+    "rev": 1,
+    "review_by": "2027-08-18"
   },
   {
     "id": "game-kingdom-hearts-4",
@@ -465,7 +492,9 @@
     "title_tw": "王國之心 4 發售",
     "note_tw": "預計 2027 年末視窗，PC/PS5/Xbox/Switch 2",
     "title_es": "Lanzamiento: Kingdom Hearts IV",
-    "note_es": "Previsto para finales de 2027, PC/PS5/Xbox/Switch 2"
+    "note_es": "Previsto para finales de 2027, PC/PS5/Xbox/Switch 2",
+    "rev": 1,
+    "review_by": "2027-09-17"
   },
   {
     "id": "game-pokemon-winds-waves",
@@ -483,7 +512,9 @@
     "title_tw": "寶可夢 風與浪 發售",
     "note_tw": "預計 2027 年內（正作慣例 11 月），Switch 2 第十世代",
     "title_es": "Lanzamiento: Pokémon Winds and Waves",
-    "note_es": "Previsto para 2027 (los títulos principales suelen salir en noviembre), décima generación en Switch 2"
+    "note_es": "Previsto para 2027 (los títulos principales suelen salir en noviembre), décima generación en Switch 2",
+    "rev": 1,
+    "review_by": "2027-10-18"
   },
   {
     "id": "game-judas",
@@ -501,7 +532,9 @@
     "title_tw": "Judas 發售",
     "note_tw": "預計 2027 年內，PC/PS5/Xbox，Ken Levine 新作",
     "title_es": "Lanzamiento: Judas",
-    "note_es": "Previsto para 2027, PC/PS5/Xbox, nuevo juego de Ken Levine"
+    "note_es": "Previsto para 2027, PC/PS5/Xbox, nuevo juego de Ken Levine",
+    "rev": 1,
+    "review_by": "2027-03-01"
   },
   {
     "id": "game-marvel-iron-man",
@@ -519,7 +552,9 @@
     "title_tw": "漫威鋼鐵俠 發售",
     "note_tw": "預計 2027 年內，PC/PS5/Xbox，EA Motive",
     "title_es": "Lanzamiento: Marvel's Iron Man",
-    "note_es": "Previsto para 2027, PC/PS5/Xbox, EA Motive"
+    "note_es": "Previsto para 2027, PC/PS5/Xbox, EA Motive",
+    "rev": 1,
+    "review_by": "2027-03-01"
   },
   {
     "id": "game-marvel-1943",
@@ -537,7 +572,9 @@
     "title_tw": "漫威 1943：九頭蛇崛起 發售",
     "note_tw": "預計 2027 年內，PC/PS5/Xbox",
     "title_es": "Lanzamiento: Marvel 1943: Rise of Hydra",
-    "note_es": "Previsto para 2027, PC/PS5/Xbox"
+    "note_es": "Previsto para 2027, PC/PS5/Xbox",
+    "rev": 1,
+    "review_by": "2027-03-01"
   },
   {
     "id": "game-state-of-decay-3",
@@ -555,7 +592,9 @@
     "title_tw": "腐爛國度 3 發售",
     "note_tw": "預計 2027 年內，PC/Xbox",
     "title_es": "Lanzamiento: State of Decay 3",
-    "note_es": "Previsto para 2027, PC/Xbox"
+    "note_es": "Previsto para 2027, PC/Xbox",
+    "rev": 1,
+    "review_by": "2027-03-01"
   },
   {
     "id": "game-wolf-among-us-2",
@@ -573,7 +612,9 @@
     "title_tw": "與狼同行 2 發售",
     "note_tw": "預計 2027 年內，PC/PS5/Xbox",
     "title_es": "Lanzamiento: The Wolf Among Us 2",
-    "note_es": "Previsto para 2027, PC/PS5/Xbox"
+    "note_es": "Previsto para 2027, PC/PS5/Xbox",
+    "rev": 1,
+    "review_by": "2027-03-01"
   },
   {
     "id": "game-xenoblade-genesis",
@@ -591,7 +632,9 @@
     "title_tw": "異度神劍 Genesis 發售",
     "note_tw": "預計 2027 年內，Switch 2",
     "title_es": "Lanzamiento: Xenoblade Genesis",
-    "note_es": "Previsto para 2027, Switch 2"
+    "note_es": "Previsto para 2027, Switch 2",
+    "rev": 1,
+    "review_by": "2027-03-01"
   },
   {
     "id": "game-mh-wilds-ascendance",
@@ -609,7 +652,9 @@
     "title_tw": "怪物獵人荒野：Ascendance 擴充套件 發售",
     "note_tw": "預計 2027 年內，PC/PS5/Xbox/Switch 2 大型擴充套件",
     "title_es": "Lanzamiento: Monster Hunter Wilds: Ascendance (expansión)",
-    "note_es": "Previsto para 2027, gran expansión en PC/PS5/Xbox/Switch 2"
+    "note_es": "Previsto para 2027, gran expansión en PC/PS5/Xbox/Switch 2",
+    "rev": 1,
+    "review_by": "2027-03-01"
   },
   {
     "id": "game-armored-core-prisoners",
@@ -627,7 +672,9 @@
     "title_tw": "裝甲核心：Prisoner's Vigil 發售",
     "note_tw": "預計 2027 年內，FromSoftware",
     "title_es": "Lanzamiento: Armored Core: Prisoner's Vigil",
-    "note_es": "Previsto para 2027, FromSoftware"
+    "note_es": "Previsto para 2027, FromSoftware",
+    "rev": 1,
+    "review_by": "2027-03-01"
   },
   {
     "id": "game-clockwork-revolution",
@@ -645,7 +692,9 @@
     "title_tw": "Clockwork Revolution 發售",
     "note_tw": "預計 2027 年內，PC/Xbox，inXile",
     "title_es": "Lanzamiento: Clockwork Revolution",
-    "note_es": "Previsto para 2027, PC/Xbox, inXile"
+    "note_es": "Previsto para 2027, PC/Xbox, inXile",
+    "rev": 1,
+    "review_by": "2027-03-01"
   },
   {
     "id": "game-kena-kosmora",
@@ -663,6 +712,8 @@
     "title_tw": "Kena: Scars of Kosmora 發售",
     "note_tw": "預計 2027 年內，PC/PS5",
     "title_es": "Lanzamiento: Kena: Scars of Kosmora",
-    "note_es": "Previsto para 2027, PC/PS5"
+    "note_es": "Previsto para 2027, PC/PS5",
+    "rev": 1,
+    "review_by": "2027-03-01"
   }
 ]
