@@ -7,7 +7,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战爵士。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Jazz",
+    "title_ja": "セルティックス @ ジャズ",
+    "note_en": "NBA regular season. Celtics on the road at the Jazz.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでジャズと対戦。",
+    "title_tw": "凱爾特人 @ 爵士",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰爵士。",
+    "title_es": "Celtics @ Jazz",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Jazz."
   },
   {
     "id": "nba-celtics-2027-01-02-por",
@@ -17,7 +25,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战开拓者。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Trail Blazers",
+    "title_ja": "セルティックス @ トレイルブレイザーズ",
+    "note_en": "NBA regular season. Celtics on the road at the Trail Blazers.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでトレイルブレイザーズと対戦。",
+    "title_tw": "凱爾特人 @ 開拓者",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰開拓者。",
+    "title_es": "Celtics @ Trail Blazers",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Trail Blazers."
   },
   {
     "id": "nba-celtics-2027-01-04-phx",
@@ -27,7 +43,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战太阳。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Suns",
+    "title_ja": "セルティックス @ サンズ",
+    "note_en": "NBA regular season. Celtics on the road at the Suns.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでサンズと対戦。",
+    "title_tw": "凱爾特人 @ 太陽",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰太陽。",
+    "title_es": "Celtics @ Suns",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Suns."
   },
   {
     "id": "nba-celtics-2027-01-07-lal",
@@ -37,7 +61,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战湖人。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Lakers",
+    "title_ja": "セルティックス @ レイカーズ",
+    "note_en": "NBA regular season. Celtics on the road at the Lakers.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでレイカーズと対戦。",
+    "title_tw": "凱爾特人 @ 湖人",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰湖人。",
+    "title_es": "Celtics @ Lakers",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Lakers."
   },
   {
     "id": "nba-celtics-2027-01-09-lac",
@@ -47,7 +79,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战快船。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Clippers",
+    "title_ja": "セルティックス @ クリッパーズ",
+    "note_en": "NBA regular season. Celtics on the road at the Clippers.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでクリッパーズと対戦。",
+    "title_tw": "凱爾特人 @ 快船",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰快船。",
+    "title_es": "Celtics @ Clippers",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Clippers."
   },
   {
     "id": "nba-celtics-2027-01-11-hou",
@@ -57,7 +97,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战火箭。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Rockets",
+    "title_ja": "セルティックス vs ロケッツ",
+    "note_en": "NBA regular season. Celtics at home against the Rockets.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでロケッツと対戦。",
+    "title_tw": "凱爾特人 vs 火箭",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰火箭。",
+    "title_es": "Celtics vs Rockets",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Rockets."
   },
   {
     "id": "nba-celtics-2027-01-13-nyk",
@@ -67,7 +115,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战尼克斯。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Knicks",
+    "title_ja": "セルティックス vs ニックス",
+    "note_en": "NBA regular season. Celtics at home against the Knicks.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでニックスと対戦。",
+    "title_tw": "凱爾特人 vs 尼克斯",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰尼克斯。",
+    "title_es": "Celtics vs Knicks",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Knicks."
   },
   {
     "id": "nba-celtics-2027-01-16-bkn",
@@ -77,7 +133,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战篮网。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Nets",
+    "title_ja": "セルティックス vs ネッツ",
+    "note_en": "NBA regular season. Celtics at home against the Nets.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでネッツと対戦。",
+    "title_tw": "凱爾特人 vs 籃網",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰籃網。",
+    "title_es": "Celtics vs Nets",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Nets."
   },
   {
     "id": "nba-celtics-2027-01-18-was",
@@ -87,7 +151,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战奇才。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Wizards",
+    "title_ja": "セルティックス @ ウィザーズ",
+    "note_en": "NBA regular season. Celtics on the road at the Wizards.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでウィザーズと対戦。",
+    "title_tw": "凱爾特人 @ 奇才",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰奇才。",
+    "title_es": "Celtics @ Wizards",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Wizards."
   },
   {
     "id": "nba-celtics-2027-01-20-ind",
@@ -97,7 +169,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战步行者。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Pacers",
+    "title_ja": "セルティックス vs ペイサーズ",
+    "note_en": "NBA regular season. Celtics at home against the Pacers.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでペイサーズと対戦。",
+    "title_tw": "凱爾特人 vs 步行者",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰步行者。",
+    "title_es": "Celtics vs Pacers",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Pacers."
   },
   {
     "id": "nba-celtics-2027-01-21-phi",
@@ -107,7 +187,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战76人。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs 76ers",
+    "title_ja": "セルティックス vs 76ers",
+    "note_en": "NBA regular season. Celtics at home against the 76ers.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームで76ersと対戦。",
+    "title_tw": "凱爾特人 vs 76人",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰76人。",
+    "title_es": "Celtics vs 76ers",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra 76ers."
   },
   {
     "id": "nba-celtics-2027-01-23-cha",
@@ -117,7 +205,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战黄蜂。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Hornets",
+    "title_ja": "セルティックス vs ホーネッツ",
+    "note_en": "NBA regular season. Celtics at home against the Hornets.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでホーネッツと対戦。",
+    "title_tw": "凱爾特人 vs 黃蜂",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰黃蜂。",
+    "title_es": "Celtics vs Hornets",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Hornets."
   },
   {
     "id": "nba-celtics-2027-01-25-tor",
@@ -127,7 +223,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战猛龙。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Raptors",
+    "title_ja": "セルティックス vs ラプターズ",
+    "note_en": "NBA regular season. Celtics at home against the Raptors.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでラプターズと対戦。",
+    "title_tw": "凱爾特人 vs 猛龍",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰猛龍。",
+    "title_es": "Celtics vs Raptors",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Raptors."
   },
   {
     "id": "nba-celtics-2027-01-27-lac",
@@ -137,7 +241,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战快船。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Clippers",
+    "title_ja": "セルティックス vs クリッパーズ",
+    "note_en": "NBA regular season. Celtics at home against the Clippers.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでクリッパーズと対戦。",
+    "title_tw": "凱爾特人 vs 快船",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰快船。",
+    "title_es": "Celtics vs Clippers",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Clippers."
   },
   {
     "id": "nba-celtics-2027-01-29-phx",
@@ -147,7 +259,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战太阳。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Suns",
+    "title_ja": "セルティックス vs サンズ",
+    "note_en": "NBA regular season. Celtics at home against the Suns.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでサンズと対戦。",
+    "title_tw": "凱爾特人 vs 太陽",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰太陽。",
+    "title_es": "Celtics vs Suns",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Suns."
   },
   {
     "id": "nba-celtics-2027-01-31-tor",
@@ -157,7 +277,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战猛龙。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Raptors",
+    "title_ja": "セルティックス @ ラプターズ",
+    "note_en": "NBA regular season. Celtics on the road at the Raptors.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでラプターズと対戦。",
+    "title_tw": "凱爾特人 @ 猛龍",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰猛龍。",
+    "title_es": "Celtics @ Raptors",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Raptors."
   },
   {
     "id": "nba-celtics-2027-02-02-lal",
@@ -167,7 +295,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战湖人。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Lakers",
+    "title_ja": "セルティックス vs レイカーズ",
+    "note_en": "NBA regular season. Celtics at home against the Lakers.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでレイカーズと対戦。",
+    "title_tw": "凱爾特人 vs 湖人",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰湖人。",
+    "title_es": "Celtics vs Lakers",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Lakers."
   },
   {
     "id": "nba-celtics-2027-02-04-cha",
@@ -177,7 +313,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战黄蜂。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Hornets",
+    "title_ja": "セルティックス @ ホーネッツ",
+    "note_en": "NBA regular season. Celtics on the road at the Hornets.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでホーネッツと対戦。",
+    "title_tw": "凱爾特人 @ 黃蜂",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰黃蜂。",
+    "title_es": "Celtics @ Hornets",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Hornets."
   },
   {
     "id": "nba-celtics-2027-02-05-atl",
@@ -187,7 +331,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战老鹰。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Hawks",
+    "title_ja": "セルティックス @ ホークス",
+    "note_en": "NBA regular season. Celtics on the road at the Hawks.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでホークスと対戦。",
+    "title_tw": "凱爾特人 @ 老鷹",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰老鷹。",
+    "title_es": "Celtics @ Hawks",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Hawks."
   },
   {
     "id": "nba-celtics-2027-02-07-phi",
@@ -197,7 +349,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战76人。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ 76ers",
+    "title_ja": "セルティックス @ 76ers",
+    "note_en": "NBA regular season. Celtics on the road at the 76ers.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイで76ersと対戦。",
+    "title_tw": "凱爾特人 @ 76人",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰76人。",
+    "title_es": "Celtics @ 76ers",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante 76ers."
   },
   {
     "id": "nba-celtics-2027-02-09-den",
@@ -207,7 +367,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战掘金。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Nuggets",
+    "title_ja": "セルティックス vs ナゲッツ",
+    "note_en": "NBA regular season. Celtics at home against the Nuggets.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでナゲッツと対戦。",
+    "title_tw": "凱爾特人 vs 掘金",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰掘金。",
+    "title_es": "Celtics vs Nuggets",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Nuggets."
   },
   {
     "id": "nba-celtics-2027-02-10-gsw",
@@ -217,7 +385,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战勇士。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Warriors",
+    "title_ja": "セルティックス vs ウォリアーズ",
+    "note_en": "NBA regular season. Celtics at home against the Warriors.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでウォリアーズと対戦。",
+    "title_tw": "凱爾特人 vs 勇士",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰勇士。",
+    "title_es": "Celtics vs Warriors",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Warriors."
   },
   {
     "id": "nba-celtics-2027-02-12-min",
@@ -227,7 +403,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战森林狼。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Timberwolves",
+    "title_ja": "セルティックス vs ティンバーウルブズ",
+    "note_en": "NBA regular season. Celtics at home against the Timberwolves.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでティンバーウルブズと対戦。",
+    "title_tw": "凱爾特人 vs 森林狼",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰森林狼。",
+    "title_es": "Celtics vs Timberwolves",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Timberwolves."
   },
   {
     "id": "nba-celtics-2027-02-14-tor",
@@ -237,7 +421,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战猛龙。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Raptors",
+    "title_ja": "セルティックス vs ラプターズ",
+    "note_en": "NBA regular season. Celtics at home against the Raptors.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでラプターズと対戦。",
+    "title_tw": "凱爾特人 vs 猛龍",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰猛龍。",
+    "title_es": "Celtics vs Raptors",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Raptors."
   },
   {
     "id": "nba-celtics-2027-02-17-okc",
@@ -247,7 +439,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战雷霆。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Thunder",
+    "title_ja": "セルティックス @ サンダー",
+    "note_en": "NBA regular season. Celtics on the road at the Thunder.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでサンダーと対戦。",
+    "title_tw": "凱爾特人 @ 雷霆",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰雷霆。",
+    "title_es": "Celtics @ Thunder",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Thunder."
   },
   {
     "id": "nba-celtics-2027-02-18-mem",
@@ -257,7 +457,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战灰熊。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Grizzlies",
+    "title_ja": "セルティックス @ グリズリーズ",
+    "note_en": "NBA regular season. Celtics on the road at the Grizzlies.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでグリズリーズと対戦。",
+    "title_tw": "凱爾特人 @ 灰熊",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰灰熊。",
+    "title_es": "Celtics @ Grizzlies",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Grizzlies."
   },
   {
     "id": "nba-celtics-2027-02-26-cle",
@@ -267,7 +475,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战骑士。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Cavaliers",
+    "title_ja": "セルティックス vs キャバリアーズ",
+    "note_en": "NBA regular season. Celtics at home against the Cavaliers.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでキャバリアーズと対戦。",
+    "title_tw": "凱爾特人 vs 騎士",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰騎士。",
+    "title_es": "Celtics vs Cavaliers",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Cavaliers."
   },
   {
     "id": "nba-celtics-2027-02-28-min",
@@ -277,7 +493,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战森林狼。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Timberwolves",
+    "title_ja": "セルティックス @ ティンバーウルブズ",
+    "note_en": "NBA regular season. Celtics on the road at the Timberwolves.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでティンバーウルブズと対戦。",
+    "title_tw": "凱爾特人 @ 森林狼",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰森林狼。",
+    "title_es": "Celtics @ Timberwolves",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Timberwolves."
   },
   {
     "id": "nba-celtics-2027-03-02-ind",
@@ -287,7 +511,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战步行者。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Pacers",
+    "title_ja": "セルティックス @ ペイサーズ",
+    "note_en": "NBA regular season. Celtics on the road at the Pacers.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでペイサーズと対戦。",
+    "title_tw": "凱爾特人 @ 步行者",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰步行者。",
+    "title_es": "Celtics @ Pacers",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Pacers."
   },
   {
     "id": "nba-celtics-2027-03-05-det",
@@ -297,7 +529,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战活塞。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Pistons",
+    "title_ja": "セルティックス @ ピストンズ",
+    "note_en": "NBA regular season. Celtics on the road at the Pistons.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでピストンズと対戦。",
+    "title_tw": "凱爾特人 @ 活塞",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰活塞。",
+    "title_es": "Celtics @ Pistons",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Pistons."
   },
   {
     "id": "nba-celtics-2027-03-07-phi",
@@ -307,7 +547,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战76人。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs 76ers",
+    "title_ja": "セルティックス vs 76ers",
+    "note_en": "NBA regular season. Celtics at home against the 76ers.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームで76ersと対戦。",
+    "title_tw": "凱爾特人 vs 76人",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰76人。",
+    "title_es": "Celtics vs 76ers",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra 76ers."
   },
   {
     "id": "nba-celtics-2027-03-09-chi",
@@ -317,7 +565,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战公牛。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Bulls",
+    "title_ja": "セルティックス @ ブルズ",
+    "note_en": "NBA regular season. Celtics on the road at the Bulls.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでブルズと対戦。",
+    "title_tw": "凱爾特人 @ 公牛",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰公牛。",
+    "title_es": "Celtics @ Bulls",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Bulls."
   },
   {
     "id": "nba-celtics-2027-03-11-mem",
@@ -327,7 +583,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战灰熊。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Grizzlies",
+    "title_ja": "セルティックス vs グリズリーズ",
+    "note_en": "NBA regular season. Celtics at home against the Grizzlies.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでグリズリーズと対戦。",
+    "title_tw": "凱爾特人 vs 灰熊",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰灰熊。",
+    "title_es": "Celtics vs Grizzlies",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Grizzlies."
   },
   {
     "id": "nba-celtics-2027-03-12-okc",
@@ -337,7 +601,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战雷霆。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Thunder",
+    "title_ja": "セルティックス vs サンダー",
+    "note_en": "NBA regular season. Celtics at home against the Thunder.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでサンダーと対戦。",
+    "title_tw": "凱爾特人 vs 雷霆",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰雷霆。",
+    "title_es": "Celtics vs Thunder",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Thunder."
   },
   {
     "id": "nba-celtics-2027-03-14-nyk",
@@ -347,7 +619,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战尼克斯。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Knicks",
+    "title_ja": "セルティックス @ ニックス",
+    "note_en": "NBA regular season. Celtics on the road at the Knicks.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでニックスと対戦。",
+    "title_tw": "凱爾特人 @ 尼克斯",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰尼克斯。",
+    "title_es": "Celtics @ Knicks",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Knicks."
   },
   {
     "id": "nba-celtics-2027-03-16-sac",
@@ -357,7 +637,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战国王。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Kings",
+    "title_ja": "セルティックス vs キングス",
+    "note_en": "NBA regular season. Celtics at home against the Kings.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでキングスと対戦。",
+    "title_tw": "凱爾特人 vs 國王",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰國王。",
+    "title_es": "Celtics vs Kings",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Kings."
   },
   {
     "id": "nba-celtics-2027-03-18-orl",
@@ -367,7 +655,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战魔术。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Magic",
+    "title_ja": "セルティックス vs マジック",
+    "note_en": "NBA regular season. Celtics at home against the Magic.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでマジックと対戦。",
+    "title_tw": "凱爾特人 vs 魔術",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰魔術。",
+    "title_es": "Celtics vs Magic",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Magic."
   },
   {
     "id": "nba-celtics-2027-03-21-nop",
@@ -377,7 +673,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战鹈鹕。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Pelicans",
+    "title_ja": "セルティックス vs ペリカンズ",
+    "note_en": "NBA regular season. Celtics at home against the Pelicans.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでペリカンズと対戦。",
+    "title_tw": "凱爾特人 vs 鵜鶘",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰鵜鶘。",
+    "title_es": "Celtics vs Pelicans",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Pelicans."
   },
   {
     "id": "nba-celtics-2027-03-23-bkn",
@@ -387,7 +691,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战篮网。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Nets",
+    "title_ja": "セルティックス @ ネッツ",
+    "note_en": "NBA regular season. Celtics on the road at the Nets.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでネッツと対戦。",
+    "title_tw": "凱爾特人 @ 籃網",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰籃網。",
+    "title_es": "Celtics @ Nets",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Nets."
   },
   {
     "id": "nba-celtics-2027-03-24-sas",
@@ -397,7 +709,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战马刺。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Spurs",
+    "title_ja": "セルティックス vs スパーズ",
+    "note_en": "NBA regular season. Celtics at home against the Spurs.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでスパーズと対戦。",
+    "title_tw": "凱爾特人 vs 馬刺",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰馬刺。",
+    "title_es": "Celtics vs Spurs",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Spurs."
   },
   {
     "id": "nba-celtics-2027-03-27-mia",
@@ -407,7 +727,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战热火。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Heat",
+    "title_ja": "セルティックス @ ヒート",
+    "note_en": "NBA regular season. Celtics on the road at the Heat.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでヒートと対戦。",
+    "title_tw": "凱爾特人 @ 熱火",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰熱火。",
+    "title_es": "Celtics @ Heat",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Heat."
   },
   {
     "id": "nba-celtics-2027-03-28-nop",
@@ -417,7 +745,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战鹈鹕。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Pelicans",
+    "title_ja": "セルティックス @ ペリカンズ",
+    "note_en": "NBA regular season. Celtics on the road at the Pelicans.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでペリカンズと対戦。",
+    "title_tw": "凱爾特人 @ 鵜鶘",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰鵜鶘。",
+    "title_es": "Celtics @ Pelicans",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Pelicans."
   },
   {
     "id": "nba-celtics-2027-03-30-ind",
@@ -427,7 +763,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战步行者。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Pacers",
+    "title_ja": "セルティックス @ ペイサーズ",
+    "note_en": "NBA regular season. Celtics on the road at the Pacers.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでペイサーズと対戦。",
+    "title_tw": "凱爾特人 @ 步行者",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰步行者。",
+    "title_es": "Celtics @ Pacers",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Pacers."
   },
   {
     "id": "nba-celtics-2027-04-01-cle",
@@ -437,7 +781,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战骑士。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Cavaliers",
+    "title_ja": "セルティックス @ キャバリアーズ",
+    "note_en": "NBA regular season. Celtics on the road at the Cavaliers.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでキャバリアーズと対戦。",
+    "title_tw": "凱爾特人 @ 騎士",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰騎士。",
+    "title_es": "Celtics @ Cavaliers",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Cavaliers."
   },
   {
     "id": "nba-celtics-2027-04-02-mia",
@@ -447,7 +799,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战热火。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Heat",
+    "title_ja": "セルティックス vs ヒート",
+    "note_en": "NBA regular season. Celtics at home against the Heat.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでヒートと対戦。",
+    "title_tw": "凱爾特人 vs 熱火",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰熱火。",
+    "title_es": "Celtics vs Heat",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Heat."
   },
   {
     "id": "nba-celtics-2027-04-04-nyk",
@@ -457,7 +817,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战尼克斯。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Knicks",
+    "title_ja": "セルティックス @ ニックス",
+    "note_en": "NBA regular season. Celtics on the road at the Knicks.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでニックスと対戦。",
+    "title_tw": "凱爾特人 @ 尼克斯",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰尼克斯。",
+    "title_es": "Celtics @ Knicks",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Knicks."
   },
   {
     "id": "nba-celtics-2027-04-07-orl",
@@ -467,7 +835,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战魔术。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Magic",
+    "title_ja": "セルティックス @ マジック",
+    "note_en": "NBA regular season. Celtics on the road at the Magic.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでマジックと対戦。",
+    "title_tw": "凱爾特人 @ 魔術",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰魔術。",
+    "title_es": "Celtics @ Magic",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Magic."
   },
   {
     "id": "nba-celtics-2027-04-09-atl",
@@ -477,7 +853,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人客场挑战老鹰。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics @ Hawks",
+    "title_ja": "セルティックス @ ホークス",
+    "note_en": "NBA regular season. Celtics on the road at the Hawks.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスアウェイでホークスと対戦。",
+    "title_tw": "凱爾特人 @ 老鷹",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人客場挑戰老鷹。",
+    "title_es": "Celtics @ Hawks",
+    "note_es": "Temporada regular de la NBA. Celtics de visita ante Hawks."
   },
   {
     "id": "nba-celtics-2027-04-11-mil",
@@ -487,6 +871,14 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA 2026-27 常规赛，凯尔特人主场迎战雄鹿。",
-    "src": "https://fantasydata.com/nba/boston-celtics-schedule"
+    "src": "https://fantasydata.com/nba/boston-celtics-schedule",
+    "title_en": "Celtics vs Bucks",
+    "title_ja": "セルティックス vs バックス",
+    "note_en": "NBA regular season. Celtics at home against the Bucks.",
+    "note_ja": "NBAレギュラーシーズン。セルティックスホームでバックスと対戦。",
+    "title_tw": "凱爾特人 vs 雄鹿",
+    "note_tw": "NBA 2026-27 常規賽，凱爾特人主場迎戰雄鹿。",
+    "title_es": "Celtics vs Bucks",
+    "note_es": "Temporada regular de la NBA. Celtics en casa contra Bucks."
   }
 ]

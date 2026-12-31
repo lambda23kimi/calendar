@@ -7,7 +7,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战湖人。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Lakers",
+    "title_ja": "ブルズ vs レイカーズ",
+    "note_en": "NBA regular season. Bulls at home against the Lakers.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでレイカーズと対戦。",
+    "title_tw": "公牛 vs 湖人",
+    "note_tw": "NBA常規賽，公牛主場迎戰湖人。",
+    "title_es": "Bulls vs Lakers",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Lakers."
   },
   {
     "id": "nba-bulls-2027-01-04-pacers",
@@ -17,7 +25,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战步行者。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Pacers",
+    "title_ja": "ブルズ @ ペイサーズ",
+    "note_en": "NBA regular season. Bulls on the road at the Pacers.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでペイサーズと対戦。",
+    "title_tw": "公牛 @ 步行者",
+    "note_tw": "NBA常規賽，公牛客場挑戰步行者。",
+    "title_es": "Bulls @ Pacers",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Pacers."
   },
   {
     "id": "nba-bulls-2027-01-05-bucks",
@@ -27,7 +43,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战雄鹿。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Bucks",
+    "title_ja": "ブルズ vs バックス",
+    "note_en": "NBA regular season. Bulls at home against the Bucks.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでバックスと対戦。",
+    "title_tw": "公牛 vs 雄鹿",
+    "note_tw": "NBA常規賽，公牛主場迎戰雄鹿。",
+    "title_es": "Bulls vs Bucks",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Bucks."
   },
   {
     "id": "nba-bulls-2027-01-07-kings",
@@ -37,7 +61,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战国王。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Kings",
+    "title_ja": "ブルズ @ キングス",
+    "note_en": "NBA regular season. Bulls on the road at the Kings.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでキングスと対戦。",
+    "title_tw": "公牛 @ 國王",
+    "note_tw": "NBA常規賽，公牛客場挑戰國王。",
+    "title_es": "Bulls @ Kings",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Kings."
   },
   {
     "id": "nba-bulls-2027-01-09-warriors",
@@ -47,7 +79,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战勇士。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Warriors",
+    "title_ja": "ブルズ @ ウォリアーズ",
+    "note_en": "NBA regular season. Bulls on the road at the Warriors.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでウォリアーズと対戦。",
+    "title_tw": "公牛 @ 勇士",
+    "note_tw": "NBA常規賽，公牛客場挑戰勇士。",
+    "title_es": "Bulls @ Warriors",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Warriors."
   },
   {
     "id": "nba-bulls-2027-01-10-suns",
@@ -57,7 +97,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战太阳。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Suns",
+    "title_ja": "ブルズ @ サンズ",
+    "note_en": "NBA regular season. Bulls on the road at the Suns.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでサンズと対戦。",
+    "title_tw": "公牛 @ 太陽",
+    "note_tw": "NBA常規賽，公牛客場挑戰太陽。",
+    "title_es": "Bulls @ Suns",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Suns."
   },
   {
     "id": "nba-bulls-2027-01-12-jazz",
@@ -67,7 +115,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战爵士。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Jazz",
+    "title_ja": "ブルズ @ ジャズ",
+    "note_en": "NBA regular season. Bulls on the road at the Jazz.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでジャズと対戦。",
+    "title_tw": "公牛 @ 爵士",
+    "note_tw": "NBA常規賽，公牛客場挑戰爵士。",
+    "title_es": "Bulls @ Jazz",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Jazz."
   },
   {
     "id": "nba-bulls-2027-01-14-timberwolves",
@@ -77,7 +133,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战森林狼。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Timberwolves",
+    "title_ja": "ブルズ vs ティンバーウルブズ",
+    "note_en": "NBA regular season. Bulls at home against the Timberwolves.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでティンバーウルブズと対戦。",
+    "title_tw": "公牛 vs 森林狼",
+    "note_tw": "NBA常規賽，公牛主場迎戰森林狼。",
+    "title_es": "Bulls vs Timberwolves",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Timberwolves."
   },
   {
     "id": "nba-bulls-2027-01-17-raptors",
@@ -87,7 +151,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战猛龙。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Raptors",
+    "title_ja": "ブルズ vs ラプターズ",
+    "note_en": "NBA regular season. Bulls at home against the Raptors.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでラプターズと対戦。",
+    "title_tw": "公牛 vs 猛龍",
+    "note_tw": "NBA常規賽，公牛主場迎戰猛龍。",
+    "title_es": "Bulls vs Raptors",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Raptors."
   },
   {
     "id": "nba-bulls-2027-01-19-raptors",
@@ -97,7 +169,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战猛龙。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Raptors",
+    "title_ja": "ブルズ @ ラプターズ",
+    "note_en": "NBA regular season. Bulls on the road at the Raptors.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでラプターズと対戦。",
+    "title_tw": "公牛 @ 猛龍",
+    "note_tw": "NBA常規賽，公牛客場挑戰猛龍。",
+    "title_es": "Bulls @ Raptors",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Raptors."
   },
   {
     "id": "nba-bulls-2027-01-20-nets",
@@ -107,7 +187,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战篮网。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Nets",
+    "title_ja": "ブルズ @ ネッツ",
+    "note_en": "NBA regular season. Bulls on the road at the Nets.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでネッツと対戦。",
+    "title_tw": "公牛 @ 籃網",
+    "note_tw": "NBA常規賽，公牛客場挑戰籃網。",
+    "title_es": "Bulls @ Nets",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Nets."
   },
   {
     "id": "nba-bulls-2027-01-23-76ers",
@@ -117,7 +205,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战76人。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs 76ers",
+    "title_ja": "ブルズ vs 76ers",
+    "note_en": "NBA regular season. Bulls at home against the 76ers.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームで76ersと対戦。",
+    "title_tw": "公牛 vs 76人",
+    "note_tw": "NBA常規賽，公牛主場迎戰76人。",
+    "title_es": "Bulls vs 76ers",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra 76ers."
   },
   {
     "id": "nba-bulls-2027-01-25-mavericks",
@@ -127,7 +223,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战独行侠。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Mavericks",
+    "title_ja": "ブルズ vs マーベリックス",
+    "note_en": "NBA regular season. Bulls at home against the Mavericks.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでマーベリックスと対戦。",
+    "title_tw": "公牛 vs 獨行俠",
+    "note_tw": "NBA常規賽，公牛主場迎戰獨行俠。",
+    "title_es": "Bulls vs Mavericks",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Mavericks."
   },
   {
     "id": "nba-bulls-2027-01-26-pacers",
@@ -137,7 +241,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战步行者。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Pacers",
+    "title_ja": "ブルズ @ ペイサーズ",
+    "note_en": "NBA regular season. Bulls on the road at the Pacers.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでペイサーズと対戦。",
+    "title_tw": "公牛 @ 步行者",
+    "note_tw": "NBA常規賽，公牛客場挑戰步行者。",
+    "title_es": "Bulls @ Pacers",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Pacers."
   },
   {
     "id": "nba-bulls-2027-01-28-magic",
@@ -147,7 +259,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战魔术。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Magic",
+    "title_ja": "ブルズ @ マジック",
+    "note_en": "NBA regular season. Bulls on the road at the Magic.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでマジックと対戦。",
+    "title_tw": "公牛 @ 魔術",
+    "note_tw": "NBA常規賽，公牛客場挑戰魔術。",
+    "title_es": "Bulls @ Magic",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Magic."
   },
   {
     "id": "nba-bulls-2027-01-31-thunder",
@@ -157,7 +277,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战雷霆。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Thunder",
+    "title_ja": "ブルズ @ サンダー",
+    "note_en": "NBA regular season. Bulls on the road at the Thunder.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでサンダーと対戦。",
+    "title_tw": "公牛 @ 雷霆",
+    "note_tw": "NBA常規賽，公牛客場挑戰雷霆。",
+    "title_es": "Bulls @ Thunder",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Thunder."
   },
   {
     "id": "nba-bulls-2027-02-02-pistons",
@@ -167,7 +295,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战活塞。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Pistons",
+    "title_ja": "ブルズ @ ピストンズ",
+    "note_en": "NBA regular season. Bulls on the road at the Pistons.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでピストンズと対戦。",
+    "title_tw": "公牛 @ 活塞",
+    "note_tw": "NBA常規賽，公牛客場挑戰活塞。",
+    "title_es": "Bulls @ Pistons",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Pistons."
   },
   {
     "id": "nba-bulls-2027-02-04-thunder",
@@ -177,7 +313,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战雷霆。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Thunder",
+    "title_ja": "ブルズ vs サンダー",
+    "note_en": "NBA regular season. Bulls at home against the Thunder.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでサンダーと対戦。",
+    "title_tw": "公牛 vs 雷霆",
+    "note_tw": "NBA常規賽，公牛主場迎戰雷霆。",
+    "title_es": "Bulls vs Thunder",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Thunder."
   },
   {
     "id": "nba-bulls-2027-02-06-pelicans",
@@ -187,7 +331,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战鹈鹕。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Pelicans",
+    "title_ja": "ブルズ vs ペリカンズ",
+    "note_en": "NBA regular season. Bulls at home against the Pelicans.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでペリカンズと対戦。",
+    "title_tw": "公牛 vs 鵜鶘",
+    "note_tw": "NBA常規賽，公牛主場迎戰鵜鶘。",
+    "title_es": "Bulls vs Pelicans",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Pelicans."
   },
   {
     "id": "nba-bulls-2027-02-08-wizards",
@@ -197,7 +349,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战奇才。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Wizards",
+    "title_ja": "ブルズ @ ウィザーズ",
+    "note_en": "NBA regular season. Bulls on the road at the Wizards.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでウィザーズと対戦。",
+    "title_tw": "公牛 @ 奇才",
+    "note_tw": "NBA常規賽，公牛客場挑戰奇才。",
+    "title_es": "Bulls @ Wizards",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Wizards."
   },
   {
     "id": "nba-bulls-2027-02-09-warriors",
@@ -207,7 +367,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战勇士。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Warriors",
+    "title_ja": "ブルズ vs ウォリアーズ",
+    "note_en": "NBA regular season. Bulls at home against the Warriors.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでウォリアーズと対戦。",
+    "title_tw": "公牛 vs 勇士",
+    "note_tw": "NBA常規賽，公牛主場迎戰勇士。",
+    "title_es": "Bulls vs Warriors",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Warriors."
   },
   {
     "id": "nba-bulls-2027-02-11-nuggets",
@@ -217,7 +385,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战掘金。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Nuggets",
+    "title_ja": "ブルズ @ ナゲッツ",
+    "note_en": "NBA regular season. Bulls on the road at the Nuggets.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでナゲッツと対戦。",
+    "title_tw": "公牛 @ 掘金",
+    "note_tw": "NBA常規賽，公牛客場挑戰掘金。",
+    "title_es": "Bulls @ Nuggets",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Nuggets."
   },
   {
     "id": "nba-bulls-2027-02-14-trail-blazers",
@@ -227,7 +403,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战开拓者。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Trail Blazers",
+    "title_ja": "ブルズ @ トレイルブレイザーズ",
+    "note_en": "NBA regular season. Bulls on the road at the Trail Blazers.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでトレイルブレイザーズと対戦。",
+    "title_tw": "公牛 @ 開拓者",
+    "note_tw": "NBA常規賽，公牛客場挑戰開拓者。",
+    "title_es": "Bulls @ Trail Blazers",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Trail Blazers."
   },
   {
     "id": "nba-bulls-2027-02-16-lakers",
@@ -237,7 +421,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战湖人。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Lakers",
+    "title_ja": "ブルズ @ レイカーズ",
+    "note_en": "NBA regular season. Bulls on the road at the Lakers.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでレイカーズと対戦。",
+    "title_tw": "公牛 @ 湖人",
+    "note_tw": "NBA常規賽，公牛客場挑戰湖人。",
+    "title_es": "Bulls @ Lakers",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Lakers."
   },
   {
     "id": "nba-bulls-2027-02-17-clippers",
@@ -247,7 +439,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战快船。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Clippers",
+    "title_ja": "ブルズ @ クリッパーズ",
+    "note_en": "NBA regular season. Bulls on the road at the Clippers.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでクリッパーズと対戦。",
+    "title_tw": "公牛 @ 快船",
+    "note_tw": "NBA常規賽，公牛客場挑戰快船。",
+    "title_es": "Bulls @ Clippers",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Clippers."
   },
   {
     "id": "nba-bulls-2027-02-25-hawks",
@@ -257,7 +457,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战老鹰。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Hawks",
+    "title_ja": "ブルズ vs ホークス",
+    "note_en": "NBA regular season. Bulls at home against the Hawks.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでホークスと対戦。",
+    "title_tw": "公牛 vs 老鷹",
+    "note_tw": "NBA常規賽，公牛主場迎戰老鷹。",
+    "title_es": "Bulls vs Hawks",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Hawks."
   },
   {
     "id": "nba-bulls-2027-02-27-nets",
@@ -267,7 +475,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战篮网。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Nets",
+    "title_ja": "ブルズ vs ネッツ",
+    "note_en": "NBA regular season. Bulls at home against the Nets.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでネッツと対戦。",
+    "title_tw": "公牛 vs 籃網",
+    "note_tw": "NBA常規賽，公牛主場迎戰籃網。",
+    "title_es": "Bulls vs Nets",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Nets."
   },
   {
     "id": "nba-bulls-2027-03-01-pistons",
@@ -277,7 +493,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战活塞。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Pistons",
+    "title_ja": "ブルズ @ ピストンズ",
+    "note_en": "NBA regular season. Bulls on the road at the Pistons.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでピストンズと対戦。",
+    "title_tw": "公牛 @ 活塞",
+    "note_tw": "NBA常規賽，公牛客場挑戰活塞。",
+    "title_es": "Bulls @ Pistons",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Pistons."
   },
   {
     "id": "nba-bulls-2027-03-03-hawks",
@@ -287,7 +511,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战老鹰。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Hawks",
+    "title_ja": "ブルズ @ ホークス",
+    "note_en": "NBA regular season. Bulls on the road at the Hawks.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでホークスと対戦。",
+    "title_tw": "公牛 @ 老鷹",
+    "note_tw": "NBA常規賽，公牛客場挑戰老鷹。",
+    "title_es": "Bulls @ Hawks",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Hawks."
   },
   {
     "id": "nba-bulls-2027-03-06-hornets",
@@ -297,7 +529,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战黄蜂。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Hornets",
+    "title_ja": "ブルズ vs ホーネッツ",
+    "note_en": "NBA regular season. Bulls at home against the Hornets.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでホーネッツと対戦。",
+    "title_tw": "公牛 vs 黃蜂",
+    "note_tw": "NBA常規賽，公牛主場迎戰黃蜂。",
+    "title_es": "Bulls vs Hornets",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Hornets."
   },
   {
     "id": "nba-bulls-2027-03-07-trail-blazers",
@@ -307,7 +547,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战开拓者。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Trail Blazers",
+    "title_ja": "ブルズ vs トレイルブレイザーズ",
+    "note_en": "NBA regular season. Bulls at home against the Trail Blazers.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでトレイルブレイザーズと対戦。",
+    "title_tw": "公牛 vs 開拓者",
+    "note_tw": "NBA常規賽，公牛主場迎戰開拓者。",
+    "title_es": "Bulls vs Trail Blazers",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Trail Blazers."
   },
   {
     "id": "nba-bulls-2027-03-09-celtics",
@@ -317,7 +565,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战凯尔特人。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Celtics",
+    "title_ja": "ブルズ vs セルティックス",
+    "note_en": "NBA regular season. Bulls at home against the Celtics.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでセルティックスと対戦。",
+    "title_tw": "公牛 vs 凱爾特人",
+    "note_tw": "NBA常規賽，公牛主場迎戰凱爾特人。",
+    "title_es": "Bulls vs Celtics",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Celtics."
   },
   {
     "id": "nba-bulls-2027-03-11-suns",
@@ -327,7 +583,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战太阳。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Suns",
+    "title_ja": "ブルズ vs サンズ",
+    "note_en": "NBA regular season. Bulls at home against the Suns.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでサンズと対戦。",
+    "title_tw": "公牛 vs 太陽",
+    "note_tw": "NBA常規賽，公牛主場迎戰太陽。",
+    "title_es": "Bulls vs Suns",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Suns."
   },
   {
     "id": "nba-bulls-2027-03-13-grizzlies",
@@ -337,7 +601,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战灰熊。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Grizzlies",
+    "title_ja": "ブルズ vs グリズリーズ",
+    "note_en": "NBA regular season. Bulls at home against the Grizzlies.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでグリズリーズと対戦。",
+    "title_tw": "公牛 vs 灰熊",
+    "note_tw": "NBA常規賽，公牛主場迎戰灰熊。",
+    "title_es": "Bulls vs Grizzlies",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Grizzlies."
   },
   {
     "id": "nba-bulls-2027-03-15-magic",
@@ -347,7 +619,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战魔术。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Magic",
+    "title_ja": "ブルズ vs マジック",
+    "note_en": "NBA regular season. Bulls at home against the Magic.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでマジックと対戦。",
+    "title_tw": "公牛 vs 魔術",
+    "note_tw": "NBA常規賽，公牛主場迎戰魔術。",
+    "title_es": "Bulls vs Magic",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Magic."
   },
   {
     "id": "nba-bulls-2027-03-17-76ers",
@@ -357,7 +637,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战76人。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ 76ers",
+    "title_ja": "ブルズ @ 76ers",
+    "note_en": "NBA regular season. Bulls on the road at the 76ers.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイで76ersと対戦。",
+    "title_tw": "公牛 @ 76人",
+    "note_tw": "NBA常規賽，公牛客場挑戰76人。",
+    "title_es": "Bulls @ 76ers",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante 76ers."
   },
   {
     "id": "nba-bulls-2027-03-20-cavaliers",
@@ -367,7 +655,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战骑士。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Cavaliers",
+    "title_ja": "ブルズ @ キャバリアーズ",
+    "note_en": "NBA regular season. Bulls on the road at the Cavaliers.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでキャバリアーズと対戦。",
+    "title_tw": "公牛 @ 騎士",
+    "note_tw": "NBA常規賽，公牛客場挑戰騎士。",
+    "title_es": "Bulls @ Cavaliers",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Cavaliers."
   },
   {
     "id": "nba-bulls-2027-03-22-kings",
@@ -377,7 +673,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战国王。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Kings",
+    "title_ja": "ブルズ vs キングス",
+    "note_en": "NBA regular season. Bulls at home against the Kings.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでキングスと対戦。",
+    "title_tw": "公牛 vs 國王",
+    "note_tw": "NBA常規賽，公牛主場迎戰國王。",
+    "title_es": "Bulls vs Kings",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Kings."
   },
   {
     "id": "nba-bulls-2027-03-24-magic",
@@ -387,7 +691,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战魔术。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Magic",
+    "title_ja": "ブルズ vs マジック",
+    "note_en": "NBA regular season. Bulls at home against the Magic.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでマジックと対戦。",
+    "title_tw": "公牛 vs 魔術",
+    "note_tw": "NBA常規賽，公牛主場迎戰魔術。",
+    "title_es": "Bulls vs Magic",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Magic."
   },
   {
     "id": "nba-bulls-2027-03-25-grizzlies",
@@ -397,7 +709,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战灰熊。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Grizzlies",
+    "title_ja": "ブルズ @ グリズリーズ",
+    "note_en": "NBA regular season. Bulls on the road at the Grizzlies.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでグリズリーズと対戦。",
+    "title_tw": "公牛 @ 灰熊",
+    "note_tw": "NBA常規賽，公牛客場挑戰灰熊。",
+    "title_es": "Bulls @ Grizzlies",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Grizzlies."
   },
   {
     "id": "nba-bulls-2027-03-27-clippers",
@@ -407,7 +727,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战快船。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Clippers",
+    "title_ja": "ブルズ vs クリッパーズ",
+    "note_en": "NBA regular season. Bulls at home against the Clippers.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでクリッパーズと対戦。",
+    "title_tw": "公牛 vs 快船",
+    "note_tw": "NBA常規賽，公牛主場迎戰快船。",
+    "title_es": "Bulls vs Clippers",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Clippers."
   },
   {
     "id": "nba-bulls-2027-03-29-pacers",
@@ -417,7 +745,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战步行者。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Pacers",
+    "title_ja": "ブルズ vs ペイサーズ",
+    "note_en": "NBA regular season. Bulls at home against the Pacers.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでペイサーズと対戦。",
+    "title_tw": "公牛 vs 步行者",
+    "note_tw": "NBA常規賽，公牛主場迎戰步行者。",
+    "title_es": "Bulls vs Pacers",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Pacers."
   },
   {
     "id": "nba-bulls-2027-03-31-wizards",
@@ -427,7 +763,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战奇才。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Wizards",
+    "title_ja": "ブルズ @ ウィザーズ",
+    "note_en": "NBA regular season. Bulls on the road at the Wizards.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでウィザーズと対戦。",
+    "title_tw": "公牛 @ 奇才",
+    "note_tw": "NBA常規賽，公牛客場挑戰奇才。",
+    "title_es": "Bulls @ Wizards",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Wizards."
   },
   {
     "id": "nba-bulls-2027-04-02-pistons",
@@ -437,7 +781,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战活塞。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Pistons",
+    "title_ja": "ブルズ vs ピストンズ",
+    "note_en": "NBA regular season. Bulls at home against the Pistons.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでピストンズと対戦。",
+    "title_tw": "公牛 vs 活塞",
+    "note_tw": "NBA常規賽，公牛主場迎戰活塞。",
+    "title_es": "Bulls vs Pistons",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Pistons."
   },
   {
     "id": "nba-bulls-2027-04-04-rockets",
@@ -447,7 +799,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战火箭。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Rockets",
+    "title_ja": "ブルズ @ ロケッツ",
+    "note_en": "NBA regular season. Bulls on the road at the Rockets.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでロケッツと対戦。",
+    "title_tw": "公牛 @ 火箭",
+    "note_tw": "NBA常規賽，公牛客場挑戰火箭。",
+    "title_es": "Bulls @ Rockets",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Rockets."
   },
   {
     "id": "nba-bulls-2027-04-06-bucks",
@@ -457,7 +817,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战雄鹿。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Bucks",
+    "title_ja": "ブルズ @ バックス",
+    "note_en": "NBA regular season. Bulls on the road at the Bucks.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでバックスと対戦。",
+    "title_tw": "公牛 @ 雄鹿",
+    "note_tw": "NBA常規賽，公牛客場挑戰雄鹿。",
+    "title_es": "Bulls @ Bucks",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Bucks."
   },
   {
     "id": "nba-bulls-2027-04-07-hornets",
@@ -467,7 +835,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战黄蜂。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Hornets",
+    "title_ja": "ブルズ vs ホーネッツ",
+    "note_en": "NBA regular season. Bulls at home against the Hornets.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでホーネッツと対戦。",
+    "title_tw": "公牛 vs 黃蜂",
+    "note_tw": "NBA常規賽，公牛主場迎戰黃蜂。",
+    "title_es": "Bulls vs Hornets",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Hornets."
   },
   {
     "id": "nba-bulls-2027-04-09-bucks",
@@ -477,7 +853,15 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛主场迎战雄鹿。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls vs Bucks",
+    "title_ja": "ブルズ vs バックス",
+    "note_en": "NBA regular season. Bulls at home against the Bucks.",
+    "note_ja": "NBAレギュラーシーズン。ブルズホームでバックスと対戦。",
+    "title_tw": "公牛 vs 雄鹿",
+    "note_tw": "NBA常規賽，公牛主場迎戰雄鹿。",
+    "title_es": "Bulls vs Bucks",
+    "note_es": "Temporada regular de la NBA. Bulls en casa contra Bucks."
   },
   {
     "id": "nba-bulls-2027-04-11-pelicans",
@@ -487,6 +871,14 @@
     "end": null,
     "status": "confirmed",
     "note": "NBA常规赛，公牛客场挑战鹈鹕。",
-    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf"
+    "src": "https://nbaschedules.us/printable-schedules/chicago-bulls-2026-27.pdf",
+    "title_en": "Bulls @ Pelicans",
+    "title_ja": "ブルズ @ ペリカンズ",
+    "note_en": "NBA regular season. Bulls on the road at the Pelicans.",
+    "note_ja": "NBAレギュラーシーズン。ブルズアウェイでペリカンズと対戦。",
+    "title_tw": "公牛 @ 鵜鶘",
+    "note_tw": "NBA常規賽，公牛客場挑戰鵜鶘。",
+    "title_es": "Bulls @ Pelicans",
+    "note_es": "Temporada regular de la NBA. Bulls de visita ante Pelicans."
   }
 ]

@@ -7,7 +7,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · United Center（Chicago）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Bulls",
+    "title_ja": "レイカーズ @ ブルズ",
+    "note_en": "NBA regular season. Lakers on the road at the Bulls. · United Center",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでブルズと対戦。 · United Center",
+    "title_tw": "湖人 @ 公牛",
+    "note_tw": "客場 · United Center（Chicago）",
+    "title_es": "Lakers @ Bulls",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Bulls."
   },
   {
     "id": "nba-lal-20270103-at-tor",
@@ -17,7 +25,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Scotiabank Arena（Toronto）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Raptors",
+    "title_ja": "レイカーズ @ ラプターズ",
+    "note_en": "NBA regular season. Lakers on the road at the Raptors. · Scotiabank Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでラプターズと対戦。 · Scotiabank Arena",
+    "title_tw": "湖人 @ 猛龍",
+    "note_tw": "客場 · Scotiabank Arena（Toronto）",
+    "title_es": "Lakers @ Raptors",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Raptors."
   },
   {
     "id": "nba-lal-20270105-at-wsh",
@@ -27,7 +43,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Capital One Arena（Washington）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Wizards",
+    "title_ja": "レイカーズ @ ウィザーズ",
+    "note_en": "NBA regular season. Lakers on the road at the Wizards. · Capital One Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでウィザーズと対戦。 · Capital One Arena",
+    "title_tw": "湖人 @ 奇才",
+    "note_tw": "客場 · Capital One Arena（Washington）",
+    "title_es": "Lakers @ Wizards",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Wizards."
   },
   {
     "id": "nba-lal-20270107-vs-bos",
@@ -37,7 +61,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Celtics",
+    "title_ja": "レイカーズ vs セルティックス",
+    "note_en": "NBA regular season. Lakers at home against the Celtics. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでセルティックスと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 凱爾特人",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Celtics",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Celtics."
   },
   {
     "id": "nba-lal-20270108-vs-det",
@@ -47,7 +79,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Pistons",
+    "title_ja": "レイカーズ vs ピストンズ",
+    "note_en": "NBA regular season. Lakers at home against the Pistons. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでピストンズと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 活塞",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Pistons",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Pistons."
   },
   {
     "id": "nba-lal-20270111-at-lac",
@@ -57,7 +97,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Intuit Dome（Inglewood）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Clippers",
+    "title_ja": "レイカーズ @ クリッパーズ",
+    "note_en": "NBA regular season. Lakers on the road at the Clippers. · Intuit Dome",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでクリッパーズと対戦。 · Intuit Dome",
+    "title_tw": "湖人 @ 快船",
+    "note_tw": "客場 · Intuit Dome（Inglewood）",
+    "title_es": "Lakers @ Clippers",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Clippers."
   },
   {
     "id": "nba-lal-20270113-at-por",
@@ -67,7 +115,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Moda Center（Portland）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Trail Blazers",
+    "title_ja": "レイカーズ @ トレイルブレイザーズ",
+    "note_en": "NBA regular season. Lakers on the road at the Trail Blazers. · Moda Center",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでトレイルブレイザーズと対戦。 · Moda Center",
+    "title_tw": "湖人 @ 開拓者",
+    "note_tw": "客場 · Moda Center（Portland）",
+    "title_es": "Lakers @ Trail Blazers",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Trail Blazers."
   },
   {
     "id": "nba-lal-20270114-vs-orl",
@@ -77,7 +133,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Magic",
+    "title_ja": "レイカーズ vs マジック",
+    "note_en": "NBA regular season. Lakers at home against the Magic. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでマジックと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 魔術",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Magic",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Magic."
   },
   {
     "id": "nba-lal-20270117-vs-mil",
@@ -87,7 +151,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Bucks",
+    "title_ja": "レイカーズ vs バックス",
+    "note_en": "NBA regular season. Lakers at home against the Bucks. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでバックスと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 雄鹿",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Bucks",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Bucks."
   },
   {
     "id": "nba-lal-20270119-at-sac",
@@ -97,7 +169,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Golden 1 Center（Sacramento）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Kings",
+    "title_ja": "レイカーズ @ キングス",
+    "note_en": "NBA regular season. Lakers on the road at the Kings. · Golden 1 Center",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでキングスと対戦。 · Golden 1 Center",
+    "title_tw": "湖人 @ 國王",
+    "note_tw": "客場 · Golden 1 Center（Sacramento）",
+    "title_es": "Lakers @ Kings",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Kings."
   },
   {
     "id": "nba-lal-20270121-at-gs",
@@ -107,7 +187,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Chase Center（San Francisco）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Warriors",
+    "title_ja": "レイカーズ @ ウォリアーズ",
+    "note_en": "NBA regular season. Lakers on the road at the Warriors. · Chase Center",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでウォリアーズと対戦。 · Chase Center",
+    "title_tw": "湖人 @ 勇士",
+    "note_tw": "客場 · Chase Center（San Francisco）",
+    "title_es": "Lakers @ Warriors",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Warriors."
   },
   {
     "id": "nba-lal-20270122-vs-sac",
@@ -117,7 +205,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Kings",
+    "title_ja": "レイカーズ vs キングス",
+    "note_en": "NBA regular season. Lakers at home against the Kings. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでキングスと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 國王",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Kings",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Kings."
   },
   {
     "id": "nba-lal-20270124-vs-wsh",
@@ -127,7 +223,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Wizards",
+    "title_ja": "レイカーズ vs ウィザーズ",
+    "note_en": "NBA regular season. Lakers at home against the Wizards. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでウィザーズと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 奇才",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Wizards",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Wizards."
   },
   {
     "id": "nba-lal-20270126-vs-okc",
@@ -137,7 +241,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Thunder",
+    "title_ja": "レイカーズ vs サンダー",
+    "note_en": "NBA regular season. Lakers at home against the Thunder. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでサンダーと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 雷霆",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Thunder",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Thunder."
   },
   {
     "id": "nba-lal-20270128-at-ind",
@@ -147,7 +259,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Gainbridge Fieldhouse（Indianapolis）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Pacers",
+    "title_ja": "レイカーズ @ ペイサーズ",
+    "note_en": "NBA regular season. Lakers on the road at the Pacers. · Gainbridge Fieldhouse",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでペイサーズと対戦。 · Gainbridge Fieldhouse",
+    "title_tw": "湖人 @ 步行者",
+    "note_tw": "客場 · Gainbridge Fieldhouse（Indianapolis）",
+    "title_es": "Lakers @ Pacers",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Pacers."
   },
   {
     "id": "nba-lal-20270130-at-ny",
@@ -157,7 +277,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Madison Square Garden（New York）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Knicks",
+    "title_ja": "レイカーズ @ ニックス",
+    "note_en": "NBA regular season. Lakers on the road at the Knicks. · Madison Square Garden",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでニックスと対戦。 · Madison Square Garden",
+    "title_tw": "湖人 @ 尼克斯",
+    "note_tw": "客場 · Madison Square Garden（New York）",
+    "title_es": "Lakers @ Knicks",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Knicks."
   },
   {
     "id": "nba-lal-20270131-at-cha",
@@ -167,7 +295,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Spectrum Center（Charlotte）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Hornets",
+    "title_ja": "レイカーズ @ ホーネッツ",
+    "note_en": "NBA regular season. Lakers on the road at the Hornets. · Spectrum Center",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでホーネッツと対戦。 · Spectrum Center",
+    "title_tw": "湖人 @ 黃蜂",
+    "note_tw": "客場 · Spectrum Center（Charlotte）",
+    "title_es": "Lakers @ Hornets",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Hornets."
   },
   {
     "id": "nba-lal-20270202-at-bos",
@@ -177,7 +313,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · TD Garden（Boston）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Celtics",
+    "title_ja": "レイカーズ @ セルティックス",
+    "note_en": "NBA regular season. Lakers on the road at the Celtics. · TD Garden",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでセルティックスと対戦。 · TD Garden",
+    "title_tw": "湖人 @ 凱爾特人",
+    "note_tw": "客場 · TD Garden（Boston）",
+    "title_es": "Lakers @ Celtics",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Celtics."
   },
   {
     "id": "nba-lal-20270204-at-bkn",
@@ -187,7 +331,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Barclays Center（Brooklyn）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Nets",
+    "title_ja": "レイカーズ @ ネッツ",
+    "note_en": "NBA regular season. Lakers on the road at the Nets. · Barclays Center",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでネッツと対戦。 · Barclays Center",
+    "title_tw": "湖人 @ 籃網",
+    "note_tw": "客場 · Barclays Center（Brooklyn）",
+    "title_es": "Lakers @ Nets",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Nets."
   },
   {
     "id": "nba-lal-20270206-at-sa",
@@ -197,7 +349,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Frost Bank Center（San Antonio）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Spurs",
+    "title_ja": "レイカーズ @ スパーズ",
+    "note_en": "NBA regular season. Lakers on the road at the Spurs. · Frost Bank Center",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでスパーズと対戦。 · Frost Bank Center",
+    "title_tw": "湖人 @ 馬刺",
+    "note_tw": "客場 · Frost Bank Center（San Antonio）",
+    "title_es": "Lakers @ Spurs",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Spurs."
   },
   {
     "id": "nba-lal-20270208-at-phx",
@@ -207,7 +367,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Mortgage Matchup Center（Phoenix）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Suns",
+    "title_ja": "レイカーズ @ サンズ",
+    "note_en": "NBA regular season. Lakers on the road at the Suns. · Mortgage Matchup Center",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでサンズと対戦。 · Mortgage Matchup Center",
+    "title_tw": "湖人 @ 太陽",
+    "note_tw": "客場 · Mortgage Matchup Center（Phoenix）",
+    "title_es": "Lakers @ Suns",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Suns."
   },
   {
     "id": "nba-lal-20270210-vs-lac",
@@ -217,7 +385,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Clippers",
+    "title_ja": "レイカーズ vs クリッパーズ",
+    "note_en": "NBA regular season. Lakers at home against the Clippers. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでクリッパーズと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 快船",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Clippers",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Clippers."
   },
   {
     "id": "nba-lal-20270212-vs-den",
@@ -227,7 +403,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Nuggets",
+    "title_ja": "レイカーズ vs ナゲッツ",
+    "note_en": "NBA regular season. Lakers at home against the Nuggets. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでナゲッツと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 掘金",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Nuggets",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Nuggets."
   },
   {
     "id": "nba-lal-20270216-vs-chi",
@@ -237,7 +421,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Bulls",
+    "title_ja": "レイカーズ vs ブルズ",
+    "note_en": "NBA regular season. Lakers at home against the Bulls. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでブルズと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 公牛",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Bulls",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Bulls."
   },
   {
     "id": "nba-lal-20270218-vs-hou",
@@ -247,7 +439,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Rockets",
+    "title_ja": "レイカーズ vs ロケッツ",
+    "note_en": "NBA regular season. Lakers at home against the Rockets. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでロケッツと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 火箭",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Rockets",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Rockets."
   },
   {
     "id": "nba-lal-20270226-at-den",
@@ -257,7 +457,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Ball Arena（Denver）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Nuggets",
+    "title_ja": "レイカーズ @ ナゲッツ",
+    "note_en": "NBA regular season. Lakers on the road at the Nuggets. · Ball Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでナゲッツと対戦。 · Ball Arena",
+    "title_tw": "湖人 @ 掘金",
+    "note_tw": "客場 · Ball Arena（Denver）",
+    "title_es": "Lakers @ Nuggets",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Nuggets."
   },
   {
     "id": "nba-lal-20270228-at-dal",
@@ -267,7 +475,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · American Airlines Center（Dallas）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Mavericks",
+    "title_ja": "レイカーズ @ マーベリックス",
+    "note_en": "NBA regular season. Lakers on the road at the Mavericks. · American Airlines Center",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでマーベリックスと対戦。 · American Airlines Center",
+    "title_tw": "湖人 @ 獨行俠",
+    "note_tw": "客場 · American Airlines Center（Dallas）",
+    "title_es": "Lakers @ Mavericks",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Mavericks."
   },
   {
     "id": "nba-lal-20270302-at-orl",
@@ -277,7 +493,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Kia Center（Orlando）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Magic",
+    "title_ja": "レイカーズ @ マジック",
+    "note_en": "NBA regular season. Lakers on the road at the Magic. · Kia Center",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでマジックと対戦。 · Kia Center",
+    "title_tw": "湖人 @ 魔術",
+    "note_tw": "客場 · Kia Center（Orlando）",
+    "title_es": "Lakers @ Magic",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Magic."
   },
   {
     "id": "nba-lal-20270304-at-phi",
@@ -287,7 +511,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Xfinity Mobile Arena（Philadelphia）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ 76ers",
+    "title_ja": "レイカーズ @ 76ers",
+    "note_en": "NBA regular season. Lakers on the road at the 76ers. · Xfinity Mobile Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイで76ersと対戦。 · Xfinity Mobile Arena",
+    "title_tw": "湖人 @ 76人",
+    "note_tw": "客場 · Xfinity Mobile Arena（Philadelphia）",
+    "title_es": "Lakers @ 76ers",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante 76ers."
   },
   {
     "id": "nba-lal-20270306-vs-okc",
@@ -297,7 +529,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Thunder",
+    "title_ja": "レイカーズ vs サンダー",
+    "note_en": "NBA regular season. Lakers at home against the Thunder. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでサンダーと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 雷霆",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Thunder",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Thunder."
   },
   {
     "id": "nba-lal-20270307-vs-bkn",
@@ -307,7 +547,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Nets",
+    "title_ja": "レイカーズ vs ネッツ",
+    "note_en": "NBA regular season. Lakers at home against the Nets. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでネッツと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 籃網",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Nets",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Nets."
   },
   {
     "id": "nba-lal-20270311-vs-ny",
@@ -317,7 +565,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Knicks",
+    "title_ja": "レイカーズ vs ニックス",
+    "note_en": "NBA regular season. Lakers at home against the Knicks. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでニックスと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 尼克斯",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Knicks",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Knicks."
   },
   {
     "id": "nba-lal-20270312-vs-cle",
@@ -327,7 +583,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Cavaliers",
+    "title_ja": "レイカーズ vs キャバリアーズ",
+    "note_en": "NBA regular season. Lakers at home against the Cavaliers. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでキャバリアーズと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 騎士",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Cavaliers",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Cavaliers."
   },
   {
     "id": "nba-lal-20270314-vs-gs",
@@ -337,7 +601,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Warriors",
+    "title_ja": "レイカーズ vs ウォリアーズ",
+    "note_en": "NBA regular season. Lakers at home against the Warriors. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでウォリアーズと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 勇士",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Warriors",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Warriors."
   },
   {
     "id": "nba-lal-20270316-at-por",
@@ -347,7 +619,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Moda Center（Portland）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Trail Blazers",
+    "title_ja": "レイカーズ @ トレイルブレイザーズ",
+    "note_en": "NBA regular season. Lakers on the road at the Trail Blazers. · Moda Center",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでトレイルブレイザーズと対戦。 · Moda Center",
+    "title_tw": "湖人 @ 開拓者",
+    "note_tw": "客場 · Moda Center（Portland）",
+    "title_es": "Lakers @ Trail Blazers",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Trail Blazers."
   },
   {
     "id": "nba-lal-20270317-vs-phx",
@@ -357,7 +637,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Suns",
+    "title_ja": "レイカーズ vs サンズ",
+    "note_en": "NBA regular season. Lakers at home against the Suns. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでサンズと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 太陽",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Suns",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Suns."
   },
   {
     "id": "nba-lal-20270319-vs-atl",
@@ -367,7 +655,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Hawks",
+    "title_ja": "レイカーズ vs ホークス",
+    "note_en": "NBA regular season. Lakers at home against the Hawks. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでホークスと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 老鷹",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Hawks",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Hawks."
   },
   {
     "id": "nba-lal-20270321-vs-dal",
@@ -377,7 +673,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Mavericks",
+    "title_ja": "レイカーズ vs マーベリックス",
+    "note_en": "NBA regular season. Lakers at home against the Mavericks. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでマーベリックスと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 獨行俠",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Mavericks",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Mavericks."
   },
   {
     "id": "nba-lal-20270323-at-mia",
@@ -387,7 +691,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Kaseya Center（Miami）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Heat",
+    "title_ja": "レイカーズ @ ヒート",
+    "note_en": "NBA regular season. Lakers on the road at the Heat. · Kaseya Center",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでヒートと対戦。 · Kaseya Center",
+    "title_tw": "湖人 @ 熱火",
+    "note_tw": "客場 · Kaseya Center（Miami）",
+    "title_es": "Lakers @ Heat",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Heat."
   },
   {
     "id": "nba-lal-20270325-at-cle",
@@ -397,7 +709,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Rocket Arena（Cleveland）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Cavaliers",
+    "title_ja": "レイカーズ @ キャバリアーズ",
+    "note_en": "NBA regular season. Lakers on the road at the Cavaliers. · Rocket Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでキャバリアーズと対戦。 · Rocket Arena",
+    "title_tw": "湖人 @ 騎士",
+    "note_tw": "客場 · Rocket Arena（Cleveland）",
+    "title_es": "Lakers @ Cavaliers",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Cavaliers."
   },
   {
     "id": "nba-lal-20270328-at-hou",
@@ -407,7 +727,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Toyota Center (Houston)（Houston）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Rockets",
+    "title_ja": "レイカーズ @ ロケッツ",
+    "note_en": "NBA regular season. Lakers on the road at the Rockets. · Toyota Center",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでロケッツと対戦。 · Toyota Center",
+    "title_tw": "湖人 @ 火箭",
+    "note_tw": "客場 · Toyota Center (Houston)（Houston）",
+    "title_es": "Lakers @ Rockets",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Rockets."
   },
   {
     "id": "nba-lal-20270330-at-mem",
@@ -417,7 +745,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · FedExForum（Memphis）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Grizzlies",
+    "title_ja": "レイカーズ @ グリズリーズ",
+    "note_en": "NBA regular season. Lakers on the road at the Grizzlies. · FedExForum",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでグリズリーズと対戦。 · FedExForum",
+    "title_tw": "湖人 @ 灰熊",
+    "note_tw": "客場 · FedExForum（Memphis）",
+    "title_es": "Lakers @ Grizzlies",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Grizzlies."
   },
   {
     "id": "nba-lal-20270401-at-okc",
@@ -427,7 +763,15 @@
     "end": null,
     "status": "confirmed",
     "note": "客场 · Paycom Center（Oklahoma City）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers @ Thunder",
+    "title_ja": "レイカーズ @ サンダー",
+    "note_en": "NBA regular season. Lakers on the road at the Thunder. · Paycom Center",
+    "note_ja": "NBAレギュラーシーズン。レイカーズアウェイでサンダーと対戦。 · Paycom Center",
+    "title_tw": "湖人 @ 雷霆",
+    "note_tw": "客場 · Paycom Center（Oklahoma City）",
+    "title_es": "Lakers @ Thunder",
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Thunder."
   },
   {
     "id": "nba-lal-20270404-vs-sa",
@@ -437,7 +781,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Spurs",
+    "title_ja": "レイカーズ vs スパーズ",
+    "note_en": "NBA regular season. Lakers at home against the Spurs. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでスパーズと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 馬刺",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Spurs",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Spurs."
   },
   {
     "id": "nba-lal-20270406-vs-dal",
@@ -447,7 +799,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Mavericks",
+    "title_ja": "レイカーズ vs マーベリックス",
+    "note_en": "NBA regular season. Lakers at home against the Mavericks. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでマーベリックスと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 獨行俠",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Mavericks",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Mavericks."
   },
   {
     "id": "nba-lal-20270407-vs-min",
@@ -457,7 +817,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Timberwolves",
+    "title_ja": "レイカーズ vs ティンバーウルブズ",
+    "note_en": "NBA regular season. Lakers at home against the Timberwolves. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでティンバーウルブズと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 森林狼",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Timberwolves",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Timberwolves."
   },
   {
     "id": "nba-lal-20270409-vs-min",
@@ -467,7 +835,15 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Timberwolves",
+    "title_ja": "レイカーズ vs ティンバーウルブズ",
+    "note_en": "NBA regular season. Lakers at home against the Timberwolves. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでティンバーウルブズと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 森林狼",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Timberwolves",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Timberwolves."
   },
   {
     "id": "nba-lal-20270411-vs-phx",
@@ -477,6 +853,14 @@
     "end": null,
     "status": "confirmed",
     "note": "主场 · crypto.com Arena（Los Angeles）",
-    "src": "https://www.espn.com/nba/team/schedule/_/name/lal"
+    "src": "https://www.espn.com/nba/team/schedule/_/name/lal",
+    "title_en": "Lakers vs Suns",
+    "title_ja": "レイカーズ vs サンズ",
+    "note_en": "NBA regular season. Lakers at home against the Suns. · crypto.com Arena",
+    "note_ja": "NBAレギュラーシーズン。レイカーズホームでサンズと対戦。 · crypto.com Arena",
+    "title_tw": "湖人 vs 太陽",
+    "note_tw": "主場 · crypto.com Arena（Los Angeles）",
+    "title_es": "Lakers vs Suns",
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Suns."
   }
 ]

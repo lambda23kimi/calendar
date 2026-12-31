@@ -11,7 +11,15 @@
     "note": "全球政商领袖年度聚会，看对增长与地缘的共识变化。WEF 已官宣日期。",
     "src": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting",
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "Davos Forum (Winter)",
+    "title_ja": "ダボス会議（冬）",
+    "note_en": "Annual gathering of global political and business leaders; watch for shifts in consensus on growth and geopolitics. Dates announced by the WEF.",
+    "note_ja": "世界の政財界リーダーが集う年次会合。成長と地政学を巡るコンセンサスの変化に注目。日程はWEFが公式発表済み。",
+    "title_tw": "冬季達沃斯論壇",
+    "note_tw": "全球政商領袖年度聚會，看對增長與地緣的共識變化。WEF 已官宣日期。",
+    "title_es": "Foro de Davos de invierno",
+    "note_es": "Encuentro anual de líderes políticos y empresariales; atención a los cambios de consenso sobre crecimiento y geopolítica. Fecha anunciada por el WEF."
   },
   {
     "id": "cn-933a663c",
@@ -25,7 +33,15 @@
     "note": "全年及四季度 GDP 等数据公布，是给 2026 年经济定调的一次发布。统计局 2027 发布日程已定（初步计划，可能调整）。",
     "src": "http://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "China 2026 full-year economic data",
+    "title_ja": "中国2026年通年経済データ発表",
+    "note_en": "Full-year and Q4 GDP and other data; this release sets the tone for how 2026 is judged. Per the NBS 2027 release schedule (preliminary, subject to change).",
+    "note_ja": "通年および第4四半期GDPなどが発表され、2026年経済の評価を方向づける。国家統計局の2027年発表日程に基づく（暫定、変更の可能性あり）。",
+    "title_tw": "中國 2026 年全年經濟資料釋出",
+    "note_tw": "全年及四季度 GDP 等資料公佈，是給 2026 年經濟定調的一次釋出。統計局 2027 釋出日程已定（初步計劃，可能調整）。",
+    "title_es": "Datos económicos de China 2026 (año completo)",
+    "note_es": "Datos del PIB anual y del 4T: la publicación que marca el balance de la economía de 2026. Calendario 2027 de la Oficina Nacional de Estadísticas (preliminar, puede cambiar)."
   },
   {
     "id": "boj-2027-01-22",
@@ -39,7 +55,15 @@
     "note": "决议无固定发布时间，通常在东京时间中午前後；影响日元与日债。本次含展望报告，更新增长与物价预测。",
     "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "BoJ rate decision + Outlook Report",
+    "title_ja": "日銀金融政策決定会合＋展望レポート",
+    "note_en": "No fixed release time; usually around midday Tokyo time. Affects the yen and JGBs. Includes the Outlook Report with updated growth and inflation forecasts.",
+    "note_ja": "発表時刻は固定されておらず、通常は東京時間の正午前後。円と日本国債に影響。今回は展望レポートを伴い、成長率と物価の見通しが更新される。",
+    "title_tw": "日本央行議息決議＋展望報告",
+    "note_tw": "決議無固定釋出時間，通常在東京時間中午前後；影響日元與日債。本次含展望報告，更新增長與物價預測。",
+    "title_es": "Decisión del Banco de Japón + informe de perspectivas",
+    "note_es": "Sin hora fija de publicación, normalmente hacia el mediodía de Tokio; afecta al yen y a la deuda japonesa. Incluye informe de perspectivas con previsiones actualizadas de crecimiento e inflación."
   },
   {
     "id": "fed-2027-01-27",
@@ -53,7 +77,19 @@
     "note": "利率决议与声明发布，半小时后主席记者会。看声明措辞与记者会对通胀、就业的表述变化。",
     "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "major": true,
-    "brief": "这是什么：2027 年第一次议息，决议北京时间凌晨 3 点公布，半小时后主席记者会。\n为什么重要：这是新一年政策路径的第一次定调。市场真正交易的不是这次动不动，而是声明和记者会里对通胀、就业的措辞有没有变——措辞变了，全年降息/加息次数的定价就跟着变。\n看什么信号：①声明里对通胀的定性词；②记者会被问到政治压力时怎么答；③决议后 Polymarket 与利率期货的概率变化。\n我们的预判：利率大概率维持不变，真正的变量是措辞；若声明对通胀的定性转松，就是偏鸽信号。预判留档，事后复盘对错。\n情景：措辞偏鹰→美元和美债收益率上行，黄金与新兴市场承压；措辞偏鸽→反之；无变化→市场转向等 3 月点阵图。\n事后解读（事件发生后更新）：实际结果是什么、与市场预期差在哪、影响往哪传导、下一步看什么——这一段才是解读的主体，事前只给观察框架。\n（样例，数据截至 2026-12-30。）"
+    "brief": "这是什么：2027 年第一次议息，决议北京时间凌晨 3 点公布，半小时后主席记者会。\n为什么重要：这是新一年政策路径的第一次定调。市场真正交易的不是这次动不动，而是声明和记者会里对通胀、就业的措辞有没有变——措辞变了，全年降息/加息次数的定价就跟着变。\n看什么信号：①声明里对通胀的定性词；②记者会被问到政治压力时怎么答；③决议后 Polymarket 与利率期货的概率变化。\n我们的预判：利率大概率维持不变，真正的变量是措辞；若声明对通胀的定性转松，就是偏鸽信号。预判留档，事后复盘对错。\n情景：措辞偏鹰→美元和美债收益率上行，黄金与新兴市场承压；措辞偏鸽→反之；无变化→市场转向等 3 月点阵图。\n事后解读（事件发生后更新）：实际结果是什么、与市场预期差在哪、影响往哪传导、下一步看什么——这一段才是解读的主体，事前只给观察框架。\n（样例，数据截至 2026-12-30。）",
+    "title_en": "Fed rate decision (FOMC)",
+    "title_ja": "FRB金融政策決定（FOMC）",
+    "note_en": "Rate decision and statement, followed 30 minutes later by the Chair's press conference. Watch for wording changes on inflation and employment.",
+    "note_ja": "政策金利の決定と声明が発表され、30分後に議長の記者会見。インフレと雇用に関する表現の変化に注目。",
+    "brief_en": "What it is: the first FOMC meeting of 2027. The decision lands at 3 a.m. Beijing time, with the Chair's press conference 30 minutes later.\nWhy it matters: this sets the tone for the year's policy path. What markets really trade is not whether rates move this time, but whether the wording on inflation and employment in the statement and press conference changes — if it does, pricing for the year's cuts/hikes moves with it.\nSignals to watch: ① the word used to characterise inflation in the statement; ② how the Chair answers questions about political pressure; ③ moves in Polymarket and rate futures odds after the decision.\nOur call: rates most likely stay on hold; the real variable is the wording. Softer inflation language would be a dovish signal. Call logged for post-event review.\nScenarios: hawkish wording → dollar and Treasury yields up, gold and emerging markets under pressure; dovish wording → the reverse; no change → markets look ahead to the March dot plot.\nPost-event take (updated after the event): what actually happened, how it differed from expectations, where the impact transmits, and what to watch next — that is the core of the interpretation; beforehand we only give the observation framework.\n(Sample; data as of Dec 30, 2026.)",
+    "brief_ja": "概要：2027年最初のFOMC。決定は北京時間午前3時に発表され、30分後に議長の記者会見。\nなぜ重要か：新年の政策経路の方向づけになる。市場が実際に取引するのは今回動くかどうかではなく、声明と記者会見でインフレと雇用に関する表現が変わるかどうか。表現が変われば、年内の利下げ・利上げ回数の織り込みも連動する。\n見るべきシグナル：①声明でインフレをどう形容するか；②政治的圧力に関する質問への議長の答え方；③決定後のPolymarketと金利先物のオッズ変化。\n私たちの見立て：金利は据え置きの可能性が高い。真の変数は表現。インフレの形容が和らげばハト派シグナル。見立ては記録し、事後に検証する。\nシナリオ：タカ派的な表現→ドルと米国債利回り上昇、金と新興国市場に圧力；ハト派的→その逆；変化なし→市場は3月のドット・プロット待ちへ。\n事後の読み解き（イベント後に更新）：実際に何が起きたか、市場予想との差、影響の波及先、次に見るべきもの。これが解釈の本体で、事前は観察の枠組みのみ提示する。\n（サンプル。データは2026年12月30日時点。）",
+    "title_tw": "美聯儲議息決議",
+    "note_tw": "利率決議與宣告發布，半小時後主席記者會。看宣告措辭與記者會對通脹、就業的表述變化。",
+    "brief_tw": "這是什麼：2027 年第一次議息，決議北京時間凌晨 3 點公佈，半小時後主席記者會。\n為什麼重要：這是新一年政策路徑的第一次定調。市場真正交易的不是這次動不動，而是宣告和記者會里對通脹、就業的措辭有沒有變——措辭變了，全年降息/加息次數的定價就跟著變。\n看什麼訊號：①宣告裡對通脹的定性詞；②記者會被問到政治壓力時怎麼答；③決議後 Polymarket 與利率期貨的機率變化。\n我們的預判：利率大機率維持不變，真正的變數是措辭；若宣告對通脹的定性轉松，就是偏鴿訊號。預判留檔，事後覆盤對錯。\n情景：措辭偏鷹→美元和美債收益率上行，黃金與新興市場承壓；措辭偏鴿→反之；無變化→市場轉向等 3 月點陣圖。\n事後解讀（事件發生後更新）：實際結果是什麼、與市場預期差在哪、影響往哪傳導、下一步看什麼——這一段才是解讀的主體，事前只給觀察框架。\n（樣例，資料截至 2026-12-30。）",
+    "title_es": "Decisión de la Fed",
+    "note_es": "Decisión y comunicado; rueda de prensa del presidente media hora después. Atención a los cambios de tono sobre inflación y empleo.",
+    "brief_es": "Qué es: la primera reunión de 2027; la decisión se anuncia a las 3:00 (hora de Pekín) y media hora después hay rueda de prensa del presidente.\nPor qué importa: marca el tono inicial de la senda de política del año. Lo que cotiza el mercado no es si hay movimiento esta vez, sino si cambian las palabras sobre inflación y empleo en el comunicado y la rueda de prensa: si cambia el tono, cambia el precio de las bajadas/subidas del año.\nSeñales a vigilar: ① el calificativo de la inflación en el comunicado; ② cómo responde a preguntas sobre presión política; ③ el movimiento de probabilidades en Polymarket y futuros de tipos tras la decisión.\nNuestra previsión: tipos sin cambios con alta probabilidad; la variable real es el tono. Si el comunicado suaviza la descripción de la inflación, señal dovish. Previsión registrada para revisarla después.\nEscenarios: tono hawkish → dólar y rendimientos al alza, presión sobre oro y emergentes; tono dovish → lo contrario; sin cambios → el mercado espera el diagrama de puntos de marzo.\nLectura posterior (se actualiza tras el evento): qué pasó, en qué difirió de lo esperado, hacia dónde se transmite el impacto y qué mirar después. Esa es la parte central de la interpretación; antes solo damos el marco de observación.\n(Ejemplo, datos a 30-12-2026.)"
   },
   {
     "id": "boe-2027-02-04",
@@ -67,7 +103,15 @@
     "note": "利率决议与投票分布发布。本次含货币政策报告，给出增长与通胀预测。",
     "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "BoE rate decision + Monetary Policy Report",
+    "title_ja": "英中銀政策金利決定＋金融政策報告書",
+    "note_en": "Rate decision and vote split. Includes the Monetary Policy Report with growth and inflation forecasts.",
+    "note_ja": "政策金利の決定と投票結果が発表される。今回は金融政策報告書を伴い、成長率とインフレの見通しが示される。",
+    "title_tw": "英國央行議息決議＋貨幣政策報告",
+    "note_tw": "利率決議與投票分佈釋出。本次含貨幣政策報告，給出增長與通脹預測。",
+    "title_es": "Decisión del Banco de Inglaterra + informe de política monetaria",
+    "note_es": "Decisión y reparto de votos. Incluye informe de política monetaria con previsiones de crecimiento e inflación."
   },
   {
     "id": "ecb-2027-02-04",
@@ -81,7 +125,15 @@
     "note": "利率决议发布，半小时后行长记者会；影响欧元与欧债收益率。",
     "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "ECB rate decision",
+    "title_ja": "ECB政策金利決定",
+    "note_en": "Rate decision, followed 30 minutes later by the President's press conference; affects the euro and euro-area bond yields.",
+    "note_ja": "政策金利の決定が発表され、30分後に総裁の記者会見。ユーロとユーロ圏国債利回りに影響。",
+    "title_tw": "歐央行議息決議",
+    "note_tw": "利率決議釋出，半小時後行長記者會；影響歐元與歐債收益率。",
+    "title_es": "Decisión del BCE",
+    "note_es": "Decisión de tipos; rueda de prensa de la presidenta media hora después. Afecta al euro y a la deuda europea."
   },
   {
     "id": "cn-04957176",
@@ -95,7 +147,15 @@
     "note": "两会前定调全年目标与政策基调的会议。窗口为按历年节奏预计。",
     "src": null,
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "Politburo meeting (Govt Work Report)",
+    "title_ja": "政治局会議（政府活動報告を議論）",
+    "note_en": "Sets the tone for the year's targets and policy stance ahead of the Two Sessions. Window estimated from past years' timing.",
+    "note_ja": "両会に先立ち、年間の目標と政策スタンスを方向づける会議。時期は例年のペースからの推定。",
+    "title_tw": "政治局會議（討論政府工作報告）",
+    "note_tw": "兩會前定調全年目標與政策基調的會議。視窗為按歷年節奏預計。",
+    "title_es": "Politburó: debate del informe de gobierno",
+    "note_es": "Reunión previa a las Dos Sesiones que fija objetivos y tono de política del año. Ventana estimada según años anteriores."
   },
   {
     "id": "cn-27890b1c",
@@ -109,7 +169,19 @@
     "note": "周年本身不是事件，是观察窗口：各方表态、停火与制裁安排、油价与赔率异动都集中在这前后。",
     "src": null,
     "major": true,
-    "brief": "这是什么：周年日本身不会发生什么，它是一个观察窗口——各方习惯借周年做表态、亮立场，停火与制裁安排也常以周年为节点复盘或到期。\n为什么重要：截至 2026 年底，Polymarket 伊朗停火赔率在 95% 上下，市场定价的是「停火维持」。周年窗口的价值在于验证这个定价：表态是降温还是升温，直接牵动油价、黄金和航运保险费率。\n看什么信号：①各方周年表态的措辞强度；②停火/制裁安排有没有到期或续期消息；③油价与停火赔率在窗口前后的异动。\n我们的预判：停火维持是大概率（与市场 95% 上下的定价一致），周年窗口以表态为主、实质动作概率低；若赔率或油价先异动，就是预判被挑战的信号。预判留档，事后复盘对错。\n情景：表态克制→风险溢价继续消退；言辞升级但无行动→油价短暂冲高；出现实质动作→重新定价，黄金与原油首当其冲。\n事后解读（窗口过后更新）：各方实际说了什么、做了什么，油价与赔率怎么反应的，停火定价被验证还是被推翻。\n（样例，数据截至 2026-12-30。）"
+    "brief": "这是什么：周年日本身不会发生什么，它是一个观察窗口——各方习惯借周年做表态、亮立场，停火与制裁安排也常以周年为节点复盘或到期。\n为什么重要：截至 2026 年底，Polymarket 伊朗停火赔率在 95% 上下，市场定价的是「停火维持」。周年窗口的价值在于验证这个定价：表态是降温还是升温，直接牵动油价、黄金和航运保险费率。\n看什么信号：①各方周年表态的措辞强度；②停火/制裁安排有没有到期或续期消息；③油价与停火赔率在窗口前后的异动。\n我们的预判：停火维持是大概率（与市场 95% 上下的定价一致），周年窗口以表态为主、实质动作概率低；若赔率或油价先异动，就是预判被挑战的信号。预判留档，事后复盘对错。\n情景：表态克制→风险溢价继续消退；言辞升级但无行动→油价短暂冲高；出现实质动作→重新定价，黄金与原油首当其冲。\n事后解读（窗口过后更新）：各方实际说了什么、做了什么，油价与赔率怎么反应的，停火定价被验证还是被推翻。\n（样例，数据截至 2026-12-30。）",
+    "title_en": "One year since US-Israel war on Iran began",
+    "title_ja": "米・イスラエルのイラン攻撃開始から1年",
+    "note_en": "The anniversary itself is not an event but a window to watch: statements from all sides, ceasefire and sanctions arrangements, and moves in oil prices and betting odds tend to cluster around it.",
+    "note_ja": "周年そのものはイベントではなく観察の窓口。各当事者の声明、停戦・制裁の取り決め、原油価格や賭けオッズの変動がこの前後に集中しやすい。",
+    "brief_en": "What it is: nothing necessarily happens on the anniversary itself; it is an observation window. Parties tend to use anniversaries to make statements and signal positions, and ceasefire/sanctions arrangements are often reviewed or expire around them.\nWhy it matters: as of end-2026, Polymarket odds on an Iran ceasefire sit around 95% — the market is pricing 'ceasefire holds'. The value of this window is testing that pricing: whether statements cool or heat things up directly moves oil, gold and shipping insurance rates.\nSignals to watch: ① strength of wording in anniversary statements; ② any expiry or renewal news on ceasefire/sanctions arrangements; ③ unusual moves in oil and ceasefire odds around the window.\nOur call: the ceasefire most likely holds (in line with the market's ~95% pricing); the window will be mostly statements, with substantive action unlikely. If odds or oil move first, that challenges the call. Call logged for post-event review.\nScenarios: restrained statements → risk premium keeps fading; heated rhetoric but no action → brief oil spike; substantive action → repricing, with gold and crude hit first.\nPost-event take (updated after the window): what each side actually said and did, how oil and odds reacted, and whether the ceasefire pricing was validated or overturned.\n(Sample; data as of Dec 30, 2026.)",
+    "brief_ja": "概要：周年その日に何かが起きるわけではなく、観察の窓口である。各当事者は周年を声明や立場表明の機会にしがちで、停戦・制裁の取り決めも周年を節目に見直しや期限を迎えることが多い。\nなぜ重要か：2026年末時点で、Polymarketのイラン停戦オッズは95%前後。市場は「停戦維持」を織り込んでいる。この窓口の価値はその織り込みの検証にある。声明が沈静化かエスカレーションかで、原油・金・海上保険料率が直接動く。\n見るべきシグナル：①周年声明の表現の強さ；②停戦・制裁の取り決めの期限・更新に関するニュース；③窓口前後の原油と停戦オッズの異変。\n私たちの見立て：停戦維持が大本命（市場の95%前後の織り込みと一致）。窓口は声明中心で、実質的な行動の可能性は低い。オッズや原油が先に動けば、見立てへの挑戦のシグナル。見立ては記録し、事後に検証する。\nシナリオ：抑制的な声明→リスクプレミアムはさらに後退；言辞は過激だが行動なし→原油は一時的に急騰；実質的な行動→再価格付け、金と原油が真っ先に影響。\n事後の読み解き（窓口後に更新）：各当事者が実際に何を言い何をしたか、原油とオッズの反応、停戦の織り込みが検証されたか覆されたか。\n（サンプル。データは2026年12月30日時点。）",
+    "title_tw": "美以對伊朗戰爭爆發一週年",
+    "note_tw": "週年本身不是事件，是觀察視窗：各方表態、停火與制裁安排、油價與賠率異動都集中在這前後。",
+    "brief_tw": "這是什麼：週年日本身不會發生什麼，它是一個觀察視窗——各方習慣借週年做表態、亮立場，停火與制裁安排也常以週年為節點覆盤或到期。\n為什麼重要：截至 2026 年底，Polymarket 伊朗停火賠率在 95% 上下，市場定價的是「停火維持」。週年視窗的價值在於驗證這個定價：表態是降溫還是升溫，直接牽動油價、黃金和航運保險費率。\n看什麼訊號：①各方週年表態的措辭強度；②停火/制裁安排有沒有到期或續期訊息；③油價與停火賠率在視窗前後的異動。\n我們的預判：停火維持是大機率（與市場 95% 上下的定價一致），週年視窗以表態為主、實質動作機率低；若賠率或油價先異動，就是預判被挑戰的訊號。預判留檔，事後覆盤對錯。\n情景：表態剋制→風險溢價繼續消退；言辭升級但無行動→油價短暫衝高；出現實質動作→重新定價，黃金與原油首當其衝。\n事後解讀（視窗過後更新）：各方實際說了什麼、做了什麼，油價與賠率怎麼反應的，停火定價被驗證還是被推翻。\n（樣例，資料截至 2026-12-30。）",
+    "title_es": "Primer aniversario de la guerra EE. UU.-Israel contra Irán",
+    "note_es": "El aniversario en sí no es el evento, sino una ventana de observación: declaraciones, alto el fuego y sanciones, y movimientos del petróleo y las cuotas se concentran en torno a esta fecha.",
+    "brief_es": "Qué es: el aniversario en sí no trae un hecho; es una ventana de observación. Las partes suelen aprovecharlo para declarar posiciones, y los acuerdos de alto el fuego y sanciones a menudo se revisan o vencen en torno a esta fecha.\nPor qué importa: a finales de 2026, las cuotas de alto el fuego en Irán en Polymarket rondaban el 95 %: el mercado cotiza que el alto el fuego se mantiene. El valor de la ventana es verificar ese precio: si el tono se enfría o se calienta, mueve petróleo, oro y seguros marítimos.\nSeñales a vigilar: ① intensidad de las declaraciones de aniversario; ② novedades sobre vencimiento o renovación del alto el fuego y las sanciones; ③ movimientos del petróleo y de las cuotas antes y después de la ventana.\nNuestra previsión: el alto el fuego se mantiene con alta probabilidad (en línea con el ~95 % del mercado); la ventana será sobre todo declarativa, con baja probabilidad de acciones sustantivas. Si las cuotas o el petróleo se mueven antes, es señal de que la previsión está en duda. Previsión registrada para revisarla después.\nEscenarios: declaraciones contenidas → la prima de riesgo sigue disipándose; retórica dura sin acciones → repunte breve del petróleo; acción sustantiva → recotización, con oro y crudo en primera línea.\nLectura posterior (se actualiza tras la ventana): qué dijeron e hicieron realmente las partes, cómo reaccionaron petróleo y cuotas, y si el precio del alto el fuego quedó validado o refutado.\n(Ejemplo, datos a 30-12-2026.)"
   },
   {
     "id": "cn-fc60ad43",
@@ -123,7 +195,19 @@
     "note": "政府工作报告公布全年增长目标、赤字率与重点任务。开幕日为预计，待官宣。",
     "src": null,
     "major": true,
-    "brief": "这是什么：政府工作报告公布全年增长目标、赤字率、专项债规模和重点任务。\n为什么重要：这是中国全年政策的总开关。目标定多高，决定后面财政和货币要出多少力；赤字率和专项债数字，直接对应基建、地方债和相关行业的订单预期。\n看什么信号：①增长目标是单值还是区间；②赤字率与专项债规模比上年多多少；③报告里新出现的提法和排在前面的任务。\n我们的预判：目标大概率以区间形式给出、赤字率温和扩张，重心在结构而非强刺激；若出现单值高目标或赤字大幅扩张，就是超预期信号。预判留档，事后复盘对错。\n情景：目标积极+赤字扩张→稳增长加码；目标务实+赤字平稳→重结构轻刺激；出现新提法→往往是未来一年的政策主线。\n事后解读（报告发布后更新）：目标与数字实际定了多少、与预期差在哪、哪些提法是新的、后续政策怎么跟。\n（样例，日期为预计。）"
+    "brief": "这是什么：政府工作报告公布全年增长目标、赤字率、专项债规模和重点任务。\n为什么重要：这是中国全年政策的总开关。目标定多高，决定后面财政和货币要出多少力；赤字率和专项债数字，直接对应基建、地方债和相关行业的订单预期。\n看什么信号：①增长目标是单值还是区间；②赤字率与专项债规模比上年多多少；③报告里新出现的提法和排在前面的任务。\n我们的预判：目标大概率以区间形式给出、赤字率温和扩张，重心在结构而非强刺激；若出现单值高目标或赤字大幅扩张，就是超预期信号。预判留档，事后复盘对错。\n情景：目标积极+赤字扩张→稳增长加码；目标务实+赤字平稳→重结构轻刺激；出现新提法→往往是未来一年的政策主线。\n事后解读（报告发布后更新）：目标与数字实际定了多少、与预期差在哪、哪些提法是新的、后续政策怎么跟。\n（样例，日期为预计。）",
+    "title_en": "China's Two Sessions",
+    "title_ja": "中国・両会（全人代・政協）",
+    "note_en": "The Government Work Report sets the annual growth target, deficit ratio and key tasks. Opening date estimated, pending official announcement.",
+    "note_ja": "政府活動報告で年間の成長目標、財政赤字率、重点課題が示される。開幕日は推定で、公式発表待ち。",
+    "brief_en": "What it is: the Government Work Report sets the annual growth target, deficit ratio, special-bond quota and key tasks.\nWhy it matters: this is the master switch for China's policy year. How high the target is set determines how much fiscal and monetary support must follow; the deficit ratio and special-bond numbers map directly onto infrastructure, local-government debt and order expectations for related sectors.\nSignals to watch: ① whether the growth target is a single number or a range; ② how much the deficit ratio and special-bond quota rise versus last year; ③ new phrases in the report and which tasks come first.\nOur call: the target will most likely be given as a range, with a mildly expansionary deficit ratio — emphasis on structure over strong stimulus. A high single-number target or a large deficit expansion would be an upside surprise. Call logged for post-event review.\nScenarios: ambitious target + wider deficit → more growth support; pragmatic target + steady deficit → structure over stimulus; a new phrase appears → often the policy thread for the year ahead.\nPost-event take (updated after the report): what the target and numbers actually are, how they differ from expectations, which phrases are new, and how follow-up policy lines up.\n(Sample; date estimated.)",
+    "brief_ja": "概要：政府活動報告で年間の成長目標、財政赤字率、特別債の規模、重点課題が示される。\nなぜ重要か：中国の年間政策の総スイッチである。目標を高く設定すれば、その分だけ財政・金融の支援が必要になる。赤字率と特別債の数字は、インフラ、地方政府債務、関連業界の受注期待に直接対応する。\n見るべきシグナル：①成長目標が単一の数値かレンジか；②赤字率と特別債規模が前年からどれだけ増えるか；③報告に新たに登場する表現と、前に置かれた課題。\n私たちの見立て：目標はレンジ形式、赤字率は緩やかな拡大が大本命。重点は強い刺激より構造。単一の高目標や赤字の大幅拡大が出ればサプライズのシグナル。見立ては記録し、事後に検証する。\nシナリオ：積極的な目標＋赤字拡大→成長下支え強化；現実的な目標＋赤字安定→刺激より構造；新しい表現の登場→往々にして今後1年の政策の主線。\n事後の読み解き（報告発表後に更新）：目標と数字が実際にどう決まったか、予想との差、新しい表現はどれか、後続政策の連動。\n（サンプル。日付は推定。）",
+    "title_tw": "全國兩會",
+    "note_tw": "政府工作報告公佈全年增長目標、赤字率與重點任務。開幕日為預計，待官宣。",
+    "brief_tw": "這是什麼：政府工作報告公佈全年增長目標、赤字率、專項債規模和重點任務。\n為什麼重要：這是中國全年政策的總開關。目標定多高，決定後面財政和貨幣要出多少力；赤字率和專項債數字，直接對應基建、地方債和相關行業的訂單預期。\n看什麼訊號：①增長目標是單值還是區間；②赤字率與專項債規模比上年多多少；③報告裡新出現的提法和排在前面的任務。\n我們的預判：目標大機率以區間形式給出、赤字率溫和擴張，重心在結構而非強刺激；若出現單值高目標或赤字大幅擴張，就是超預期訊號。預判留檔，事後覆盤對錯。\n情景：目標積極+赤字擴張→穩增長加碼；目標務實+赤字平穩→重結構輕刺激；出現新提法→往往是未來一年的政策主線。\n事後解讀（報告發布後更新）：目標與數字實際定了多少、與預期差在哪、哪些提法是新的、後續政策怎麼跟。\n（樣例，日期為預計。）",
+    "title_es": "Dos Sesiones (China)",
+    "note_es": "El informe de gobierno fija el objetivo de crecimiento, el déficit y las tareas prioritarias del año. Fecha de apertura estimada, pendiente de anuncio oficial.",
+    "brief_es": "Qué es: el informe de gobierno anuncia el objetivo de crecimiento anual, la tasa de déficit, el volumen de bonos especiales y las tareas prioritarias.\nPor qué importa: es el interruptor general de la política china del año. Cuanto más alto el objetivo, más esfuerzo fiscal y monetario hará falta; déficit y bonos especiales se traducen directamente en expectativas de pedidos para infraestructura, deuda local y sectores afines.\nSeñales a vigilar: ① si el objetivo de crecimiento es un valor único o un rango; ② cuánto suben déficit y bonos especiales frente al año anterior; ③ formulaciones nuevas y tareas que aparecen primero en el informe.\nNuestra previsión: objetivo probablemente en rango y expansión moderada del déficit, con foco en estructura más que en estímulo fuerte; un objetivo único alto o una expansión grande del déficit sería señal por encima de lo esperado. Previsión registrada para revisarla después.\nEscenarios: objetivo ambicioso + más déficit → más apoyo al crecimiento; objetivo pragmático + déficit estable → estructura antes que estímulo; formulación nueva → suele ser la línea de política del año siguiente.\nLectura posterior (se actualiza tras el informe): qué cifras se fijaron realmente, en qué difirieron de lo esperado, qué formulaciones son nuevas y cómo sigue la política.\n(Ejemplo, fecha estimada.)"
   },
   {
     "id": "fed-2027-03-17",
@@ -137,7 +221,15 @@
     "note": "利率决议与声明发布，半小时后主席记者会。本次含经济预测与点阵图，市场对年内路径的定价主要看它。",
     "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "Fed rate decision + dot plot",
+    "title_ja": "FRB金融政策決定＋ドット・プロット",
+    "note_en": "Rate decision and statement, followed 30 minutes later by the Chair's press conference. Includes economic projections and the dot plot — the main input for pricing the year's policy path.",
+    "note_ja": "政策金利の決定と声明が発表され、30分後に議長の記者会見。今回は経済見通しとドット・プロットを伴い、年内の政策経路の織り込みは主にこれで決まる。",
+    "title_tw": "美聯儲議息決議＋點陣圖",
+    "note_tw": "利率決議與宣告發布，半小時後主席記者會。本次含經濟預測與點陣圖，市場對年內路徑的定價主要看它。",
+    "title_es": "Decisión de la Fed + diagrama de puntos",
+    "note_es": "Decisión y comunicado; rueda de prensa del presidente media hora después. Incluye previsiones económicas y diagrama de puntos, clave para la senda de tipos del año."
   },
   {
     "id": "boj-2027-03-18",
@@ -151,7 +243,15 @@
     "note": "决议无固定发布时间，通常在东京时间中午前後；影响日元与日债。",
     "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "BoJ rate decision",
+    "title_ja": "日銀金融政策決定会合",
+    "note_en": "No fixed release time; usually around midday Tokyo time. Affects the yen and JGBs.",
+    "note_ja": "発表時刻は固定されておらず、通常は東京時間の正午前後。円と日本国債に影響。",
+    "title_tw": "日本央行議息決議",
+    "note_tw": "決議無固定釋出時間，通常在東京時間中午前後；影響日元與日債。",
+    "title_es": "Decisión del Banco de Japón",
+    "note_es": "Sin hora fija de publicación, normalmente hacia el mediodía de Tokio; afecta al yen y a la deuda japonesa."
   },
   {
     "id": "boe-2027-03-18",
@@ -165,7 +265,15 @@
     "note": "利率决议与投票分布发布。看投票比例变化判断下一步方向。",
     "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "BoE rate decision",
+    "title_ja": "英中銀政策金利決定",
+    "note_en": "Rate decision and vote split. Changes in the vote split signal the next move.",
+    "note_ja": "政策金利の決定と投票結果が発表される。投票比率の変化から次の一手の方向を読む。",
+    "title_tw": "英國央行議息決議",
+    "note_tw": "利率決議與投票分佈釋出。看投票比例變化判斷下一步方向。",
+    "title_es": "Decisión del Banco de Inglaterra",
+    "note_es": "Decisión y reparto de votos; el cambio en la votación orienta sobre el siguiente paso."
   },
   {
     "id": "ecb-2027-03-18",
@@ -179,7 +287,15 @@
     "note": "利率决议发布，半小时后行长记者会；影响欧元与欧债收益率。",
     "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "ECB rate decision",
+    "title_ja": "ECB政策金利決定",
+    "note_en": "Rate decision, followed 30 minutes later by the President's press conference; affects the euro and euro-area bond yields.",
+    "note_ja": "政策金利の決定が発表され、30分後に総裁の記者会見。ユーロとユーロ圏国債利回りに影響。",
+    "title_tw": "歐央行議息決議",
+    "note_tw": "利率決議釋出，半小時後行長記者會；影響歐元與歐債收益率。",
+    "title_es": "Decisión del BCE",
+    "note_es": "Decisión de tipos; rueda de prensa de la presidenta media hora después. Afecta al euro y a la deuda europea."
   },
   {
     "id": "cn-4a53e19d",
@@ -193,7 +309,15 @@
     "note": "看对货币政策取向与流动性的表述变化。窗口为预计。",
     "src": null,
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "PBOC Monetary Policy Committee Q1 meeting",
+    "title_ja": "中国人民銀行・金融政策委員会 第1四半期定例会",
+    "note_en": "Watch for changes in wording on the policy stance and liquidity. Window estimated.",
+    "note_ja": "金融政策スタンスと流動性に関する表現の変化に注目。時期は推定。",
+    "title_tw": "央行貨幣政策委員會一季度例會",
+    "note_tw": "看對貨幣政策取向與流動性的表述變化。視窗為預計。",
+    "title_es": "Comité de Política Monetaria del PBoC (1T)",
+    "note_es": "Atención a los cambios de tono sobre política monetaria y liquidez. Ventana estimada."
   },
   {
     "id": "cn-d26d61f8",
@@ -207,7 +331,15 @@
     "note": "华盛顿举行。IMF 发布《世界经济展望》，更新全球增长预测。日期已公布。",
     "src": "https://www.worldbank.org/en/meetings/about",
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "IMF–World Bank Spring Meetings",
+    "title_ja": "IMF・世界銀行 春季会合",
+    "note_en": "Held in Washington. The IMF releases its World Economic Outlook with updated global growth forecasts. Dates announced.",
+    "note_ja": "ワシントンで開催。IMFが「世界経済見通し」を発表し、世界成長率予測を更新。日程は発表済み。",
+    "title_tw": "IMF 與世界銀行春季會議",
+    "note_tw": "華盛頓舉行。IMF 釋出《世界經濟展望》，更新全球增長預測。日期已公佈。",
+    "title_es": "Reuniones de primavera del FMI y el Banco Mundial",
+    "note_es": "En Washington. El FMI publica Perspectivas de la economía mundial con previsiones actualizadas. Fecha anunciada."
   },
   {
     "id": "cn-3a079667",
@@ -221,7 +353,15 @@
     "note": "一季度 GDP 等数据公布，验证年初政策效果。统计局 2027 发布日程已定（初步计划，可能调整）。",
     "src": "http://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "China Q1 economic data",
+    "title_ja": "中国第1四半期経済データ発表",
+    "note_en": "Q1 GDP and other data; a check on whether early-year policies are working. Per the NBS 2027 release schedule (preliminary, subject to change).",
+    "note_ja": "第1四半期GDPなどが発表され、年初の政策効果を検証する材料になる。国家統計局の2027年発表日程に基づく（暫定、変更の可能性あり）。",
+    "title_tw": "中國一季度經濟資料釋出",
+    "note_tw": "一季度 GDP 等資料公佈，驗證年初政策效果。統計局 2027 釋出日程已定（初步計劃，可能調整）。",
+    "title_es": "Datos económicos de China (1T)",
+    "note_es": "Datos del PIB del 1T y otros indicadores; ponen a prueba el efecto de las políticas de inicio de año. Calendario 2027 de la Oficina Nacional de Estadísticas (preliminar, puede cambiar)."
   },
   {
     "id": "cn-6e29a203",
@@ -235,7 +375,15 @@
     "note": "年中政策微调的第一个观察点，看是否加码稳增长。窗口为预计。",
     "src": null,
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "April Politburo meeting (economy)",
+    "title_ja": "4月政治局会議（経済情勢）",
+    "note_en": "First checkpoint for mid-year policy fine-tuning; watch whether growth support is stepped up. Window estimated.",
+    "note_ja": "年央の政策微調整の最初の観察点。成長下支えが強化されるかに注目。時期は推定。",
+    "title_tw": "四月政治局會議（研究經濟形勢）",
+    "note_tw": "年中政策微調的第一個觀察點，看是否加碼穩增長。視窗為預計。",
+    "title_es": "Politburó de abril: situación económica",
+    "note_es": "Primer punto de observación para ajustes de política a mitad de año; atención a si se refuerza el apoyo al crecimiento. Ventana estimada."
   },
   {
     "id": "boj-2027-04-28",
@@ -249,7 +397,15 @@
     "note": "决议无固定发布时间，通常在东京时间中午前後；影响日元与日债。本次含展望报告，更新增长与物价预测。",
     "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "BoJ rate decision + Outlook Report",
+    "title_ja": "日銀金融政策決定会合＋展望レポート",
+    "note_en": "No fixed release time; usually around midday Tokyo time. Affects the yen and JGBs. Includes the Outlook Report with updated growth and inflation forecasts.",
+    "note_ja": "発表時刻は固定されておらず、通常は東京時間の正午前後。円と日本国債に影響。今回は展望レポートを伴い、成長率と物価の見通しが更新される。",
+    "title_tw": "日本央行議息決議＋展望報告",
+    "note_tw": "決議無固定釋出時間，通常在東京時間中午前後；影響日元與日債。本次含展望報告，更新增長與物價預測。",
+    "title_es": "Decisión del Banco de Japón + informe de perspectivas",
+    "note_es": "Sin hora fija de publicación, normalmente hacia el mediodía de Tokio; afecta al yen y a la deuda japonesa. Incluye informe de perspectivas con previsiones actualizadas de crecimiento e inflación."
   },
   {
     "id": "fed-2027-04-28",
@@ -263,7 +419,15 @@
     "note": "利率决议与声明发布，半小时后主席记者会。看声明措辞与记者会对通胀、就业的表述变化。",
     "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "Fed rate decision (FOMC)",
+    "title_ja": "FRB金融政策決定（FOMC）",
+    "note_en": "Rate decision and statement, followed 30 minutes later by the Chair's press conference. Watch for wording changes on inflation and employment.",
+    "note_ja": "政策金利の決定と声明が発表され、30分後に議長の記者会見。インフレと雇用に関する表現の変化に注目。",
+    "title_tw": "美聯儲議息決議",
+    "note_tw": "利率決議與宣告發布，半小時後主席記者會。看宣告措辭與記者會對通脹、就業的表述變化。",
+    "title_es": "Decisión de la Fed",
+    "note_es": "Decisión y comunicado; rueda de prensa del presidente media hora después. Atención a los cambios de tono sobre inflación y empleo."
   },
   {
     "id": "boe-2027-04-29",
@@ -277,7 +441,15 @@
     "note": "利率决议与投票分布发布。本次含货币政策报告，给出增长与通胀预测。",
     "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "BoE rate decision + Monetary Policy Report",
+    "title_ja": "英中銀政策金利決定＋金融政策報告書",
+    "note_en": "Rate decision and vote split. Includes the Monetary Policy Report with growth and inflation forecasts.",
+    "note_ja": "政策金利の決定と投票結果が発表される。今回は金融政策報告書を伴い、成長率とインフレの見通しが示される。",
+    "title_tw": "英國央行議息決議＋貨幣政策報告",
+    "note_tw": "利率決議與投票分佈釋出。本次含貨幣政策報告，給出增長與通脹預測。",
+    "title_es": "Decisión del Banco de Inglaterra + informe de política monetaria",
+    "note_es": "Decisión y reparto de votos. Incluye informe de política monetaria con previsiones de crecimiento e inflación."
   },
   {
     "id": "ecb-2027-04-29",
@@ -291,7 +463,15 @@
     "note": "利率决议发布，半小时后行长记者会；影响欧元与欧债收益率。",
     "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "ECB rate decision",
+    "title_ja": "ECB政策金利決定",
+    "note_en": "Rate decision, followed 30 minutes later by the President's press conference; affects the euro and euro-area bond yields.",
+    "note_ja": "政策金利の決定が発表され、30分後に総裁の記者会見。ユーロとユーロ圏国債利回りに影響。",
+    "title_tw": "歐央行議息決議",
+    "note_tw": "利率決議釋出，半小時後行長記者會；影響歐元與歐債收益率。",
+    "title_es": "Decisión del BCE",
+    "note_es": "Decisión de tipos; rueda de prensa de la presidenta media hora después. Afecta al euro y a la deuda europea."
   },
   {
     "id": "fed-2027-06-09",
@@ -305,7 +485,15 @@
     "note": "利率决议与声明发布，半小时后主席记者会。本次含经济预测与点阵图，市场对年内路径的定价主要看它。",
     "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "Fed rate decision + dot plot",
+    "title_ja": "FRB金融政策決定＋ドット・プロット",
+    "note_en": "Rate decision and statement, followed 30 minutes later by the Chair's press conference. Includes economic projections and the dot plot — the main input for pricing the year's policy path.",
+    "note_ja": "政策金利の決定と声明が発表され、30分後に議長の記者会見。今回は経済見通しとドット・プロットを伴い、年内の政策経路の織り込みは主にこれで決まる。",
+    "title_tw": "美聯儲議息決議＋點陣圖",
+    "note_tw": "利率決議與宣告發布，半小時後主席記者會。本次含經濟預測與點陣圖，市場對年內路徑的定價主要看它。",
+    "title_es": "Decisión de la Fed + diagrama de puntos",
+    "note_es": "Decisión y comunicado; rueda de prensa del presidente media hora después. Incluye previsiones económicas y diagrama de puntos, clave para la senda de tipos del año."
   },
   {
     "id": "ecb-2027-06-10",
@@ -319,7 +507,15 @@
     "note": "利率决议发布，半小时后行长记者会；影响欧元与欧债收益率。",
     "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "ECB rate decision",
+    "title_ja": "ECB政策金利決定",
+    "note_en": "Rate decision, followed 30 minutes later by the President's press conference; affects the euro and euro-area bond yields.",
+    "note_ja": "政策金利の決定が発表され、30分後に総裁の記者会見。ユーロとユーロ圏国債利回りに影響。",
+    "title_tw": "歐央行議息決議",
+    "note_tw": "利率決議釋出，半小時後行長記者會；影響歐元與歐債收益率。",
+    "title_es": "Decisión del BCE",
+    "note_es": "Decisión de tipos; rueda de prensa de la presidenta media hora después. Afecta al euro y a la deuda europea."
   },
   {
     "id": "boj-2027-06-11",
@@ -333,7 +529,15 @@
     "note": "决议无固定发布时间，通常在东京时间中午前後；影响日元与日债。",
     "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "BoJ rate decision",
+    "title_ja": "日銀金融政策決定会合",
+    "note_en": "No fixed release time; usually around midday Tokyo time. Affects the yen and JGBs.",
+    "note_ja": "発表時刻は固定されておらず、通常は東京時間の正午前後。円と日本国債に影響。",
+    "title_tw": "日本央行議息決議",
+    "note_tw": "決議無固定釋出時間，通常在東京時間中午前後；影響日元與日債。",
+    "title_es": "Decisión del Banco de Japón",
+    "note_es": "Sin hora fija de publicación, normalmente hacia el mediodía de Tokio; afecta al yen y a la deuda japonesa."
   },
   {
     "id": "cn-97c895b3",
@@ -347,7 +551,15 @@
     "note": "金融监管层集中发声的场合，常有资本市场政策信号。日期为预计。",
     "src": null,
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "Lujiazui Forum",
+    "title_ja": "陸家嘴フォーラム",
+    "note_en": "Financial regulators speak in one place; often a source of capital-market policy signals. Date estimated.",
+    "note_ja": "金融当局が集中的に発信する場で、資本市場政策のシグナルが出ることが多い。日付は推定。",
+    "title_tw": "陸家嘴論壇",
+    "note_tw": "金融監管層集中發聲的場合，常有資本市場政策訊號。日期為預計。",
+    "title_es": "Foro de Lujiazui",
+    "note_es": "Los reguladores financieros hablan en bloque; suele haber señales de política para los mercados de capitales. Fecha estimada."
   },
   {
     "id": "boe-2027-06-17",
@@ -361,7 +573,15 @@
     "note": "利率决议与投票分布发布。看投票比例变化判断下一步方向。",
     "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "BoE rate decision",
+    "title_ja": "英中銀政策金利決定",
+    "note_en": "Rate decision and vote split. Changes in the vote split signal the next move.",
+    "note_ja": "政策金利の決定と投票結果が発表される。投票比率の変化から次の一手の方向を読む。",
+    "title_tw": "英國央行議息決議",
+    "note_tw": "利率決議與投票分佈釋出。看投票比例變化判斷下一步方向。",
+    "title_es": "Decisión del Banco de Inglaterra",
+    "note_es": "Decisión y reparto de votos; el cambio en la votación orienta sobre el siguiente paso."
   },
   {
     "id": "cn-d63da89f",
@@ -375,7 +595,15 @@
     "note": "看下半年货币政策取向。窗口为预计。",
     "src": null,
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "PBOC Monetary Policy Committee Q2 meeting",
+    "title_ja": "中国人民銀行・金融政策委員会 第2四半期定例会",
+    "note_en": "Signals the monetary policy stance for the second half. Window estimated.",
+    "note_ja": "下半期の金融政策スタンスを示す。時期は推定。",
+    "title_tw": "央行貨幣政策委員會二季度例會",
+    "note_tw": "看下半年貨幣政策取向。視窗為預計。",
+    "title_es": "Comité de Política Monetaria del PBoC (2T)",
+    "note_es": "Atención a la orientación de la política monetaria para el segundo semestre. Ventana estimada."
   },
   {
     "id": "cn-693fddff",
@@ -389,7 +617,15 @@
     "note": "上半年及二季度 GDP 等数据公布。统计局 2027 发布日程已定（初步计划，可能调整）。",
     "src": "http://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "China H1 economic data",
+    "title_ja": "中国上半期経済データ発表",
+    "note_en": "H1 and Q2 GDP and other data. Per the NBS 2027 release schedule (preliminary, subject to change).",
+    "note_ja": "上半期および第2四半期GDPなどが発表される。国家統計局の2027年発表日程に基づく（暫定、変更の可能性あり）。",
+    "title_tw": "中國上半年經濟資料釋出",
+    "note_tw": "上半年及二季度 GDP 等資料公佈。統計局 2027 釋出日程已定（初步計劃，可能調整）。",
+    "title_es": "Datos económicos de China (1S)",
+    "note_es": "Datos del PIB del primer semestre y del 2T. Calendario 2027 de la Oficina Nacional de Estadísticas (preliminar, puede cambiar)."
   },
   {
     "id": "boj-2027-07-22",
@@ -403,7 +639,15 @@
     "note": "决议无固定发布时间，通常在东京时间中午前後；影响日元与日债。本次含展望报告，更新增长与物价预测。",
     "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "BoJ rate decision + Outlook Report",
+    "title_ja": "日銀金融政策決定会合＋展望レポート",
+    "note_en": "No fixed release time; usually around midday Tokyo time. Affects the yen and JGBs. Includes the Outlook Report with updated growth and inflation forecasts.",
+    "note_ja": "発表時刻は固定されておらず、通常は東京時間の正午前後。円と日本国債に影響。今回は展望レポートを伴い、成長率と物価の見通しが更新される。",
+    "title_tw": "日本央行議息決議＋展望報告",
+    "note_tw": "決議無固定釋出時間，通常在東京時間中午前後；影響日元與日債。本次含展望報告，更新增長與物價預測。",
+    "title_es": "Decisión del Banco de Japón + informe de perspectivas",
+    "note_es": "Sin hora fija de publicación, normalmente hacia el mediodía de Tokio; afecta al yen y a la deuda japonesa. Incluye informe de perspectivas con previsiones actualizadas de crecimiento e inflación."
   },
   {
     "id": "ecb-2027-07-22",
@@ -417,7 +661,15 @@
     "note": "利率决议发布，半小时后行长记者会；影响欧元与欧债收益率。",
     "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "ECB rate decision",
+    "title_ja": "ECB政策金利決定",
+    "note_en": "Rate decision, followed 30 minutes later by the President's press conference; affects the euro and euro-area bond yields.",
+    "note_ja": "政策金利の決定が発表され、30分後に総裁の記者会見。ユーロとユーロ圏国債利回りに影響。",
+    "title_tw": "歐央行議息決議",
+    "note_tw": "利率決議釋出，半小時後行長記者會；影響歐元與歐債收益率。",
+    "title_es": "Decisión del BCE",
+    "note_es": "Decisión de tipos; rueda de prensa de la presidenta media hora después. Afecta al euro y a la deuda europea."
   },
   {
     "id": "cn-4514e207",
@@ -431,7 +683,15 @@
     "note": "下半年经济工作定调，全年最重要的政策窗口之一。窗口为预计。",
     "src": null,
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "July Politburo meeting (economy)",
+    "title_ja": "7月政治局会議（経済情勢）",
+    "note_en": "Sets the tone for second-half economic work; one of the year's most important policy windows. Window estimated.",
+    "note_ja": "下半期の経済政策を方向づける、年間で最も重要な政策の窓口の一つ。時期は推定。",
+    "title_tw": "七月政治局會議（研究經濟形勢）",
+    "note_tw": "下半年經濟工作定調，全年最重要的政策視窗之一。視窗為預計。",
+    "title_es": "Politburó de julio: situación económica",
+    "note_es": "Define la agenda económica del segundo semestre; una de las ventanas de política más importantes del año. Ventana estimada."
   },
   {
     "id": "fed-2027-07-28",
@@ -445,7 +705,15 @@
     "note": "利率决议与声明发布，半小时后主席记者会。看声明措辞与记者会对通胀、就业的表述变化。",
     "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "Fed rate decision (FOMC)",
+    "title_ja": "FRB金融政策決定（FOMC）",
+    "note_en": "Rate decision and statement, followed 30 minutes later by the Chair's press conference. Watch for wording changes on inflation and employment.",
+    "note_ja": "政策金利の決定と声明が発表され、30分後に議長の記者会見。インフレと雇用に関する表現の変化に注目。",
+    "title_tw": "美聯儲議息決議",
+    "note_tw": "利率決議與宣告發布，半小時後主席記者會。看宣告措辭與記者會對通脹、就業的表述變化。",
+    "title_es": "Decisión de la Fed",
+    "note_es": "Decisión y comunicado; rueda de prensa del presidente media hora después. Atención a los cambios de tono sobre inflación y empleo."
   },
   {
     "id": "boe-2027-07-29",
@@ -459,7 +727,15 @@
     "note": "利率决议与投票分布发布。本次含货币政策报告，给出增长与通胀预测。",
     "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "BoE rate decision + Monetary Policy Report",
+    "title_ja": "英中銀政策金利決定＋金融政策報告書",
+    "note_en": "Rate decision and vote split. Includes the Monetary Policy Report with growth and inflation forecasts.",
+    "note_ja": "政策金利の決定と投票結果が発表される。今回は金融政策報告書を伴い、成長率とインフレの見通しが示される。",
+    "title_tw": "英國央行議息決議＋貨幣政策報告",
+    "note_tw": "利率決議與投票分佈釋出。本次含貨幣政策報告，給出增長與通脹預測。",
+    "title_es": "Decisión del Banco de Inglaterra + informe de política monetaria",
+    "note_es": "Decisión y reparto de votos. Incluye informe de política monetaria con previsiones de crecimiento e inflación."
   },
   {
     "id": "cn-fed2e7b9",
@@ -473,7 +749,15 @@
     "note": "美联储主席等主要央行行长讲话，常释放政策转向信号。日期为预计。",
     "src": null,
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "Jackson Hole symposium",
+    "title_ja": "ジャクソンホール会議",
+    "note_en": "Speeches by the Fed Chair and other major central bankers; often a source of policy-turn signals. Date estimated.",
+    "note_ja": "FRB議長など主要中銀総裁が講演し、政策転換のシグナルが出ることが多い。日付は推定。",
+    "title_tw": "傑克遜霍爾全球央行年會",
+    "note_tw": "美聯儲主席等主要央行行長講話，常釋放政策轉向訊號。日期為預計。",
+    "title_es": "Simposio de Jackson Hole",
+    "note_es": "Discursos del presidente de la Fed y otros gobernadores; suelen anticipar giros de política. Fecha estimada."
   },
   {
     "id": "ecb-2027-09-09",
@@ -487,7 +771,15 @@
     "note": "利率决议发布，半小时后行长记者会；影响欧元与欧债收益率。",
     "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "ECB rate decision",
+    "title_ja": "ECB政策金利決定",
+    "note_en": "Rate decision, followed 30 minutes later by the President's press conference; affects the euro and euro-area bond yields.",
+    "note_ja": "政策金利の決定が発表され、30分後に総裁の記者会見。ユーロとユーロ圏国債利回りに影響。",
+    "title_tw": "歐央行議息決議",
+    "note_tw": "利率決議釋出，半小時後行長記者會；影響歐元與歐債收益率。",
+    "title_es": "Decisión del BCE",
+    "note_es": "Decisión de tipos; rueda de prensa de la presidenta media hora después. Afecta al euro y a la deuda europea."
   },
   {
     "id": "fed-2027-09-15",
@@ -501,7 +793,15 @@
     "note": "利率决议与声明发布，半小时后主席记者会。本次含经济预测与点阵图，市场对年内路径的定价主要看它。",
     "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "Fed rate decision + dot plot",
+    "title_ja": "FRB金融政策決定＋ドット・プロット",
+    "note_en": "Rate decision and statement, followed 30 minutes later by the Chair's press conference. Includes economic projections and the dot plot — the main input for pricing the year's policy path.",
+    "note_ja": "政策金利の決定と声明が発表され、30分後に議長の記者会見。今回は経済見通しとドット・プロットを伴い、年内の政策経路の織り込みは主にこれで決まる。",
+    "title_tw": "美聯儲議息決議＋點陣圖",
+    "note_tw": "利率決議與宣告發布，半小時後主席記者會。本次含經濟預測與點陣圖，市場對年內路徑的定價主要看它。",
+    "title_es": "Decisión de la Fed + diagrama de puntos",
+    "note_es": "Decisión y comunicado; rueda de prensa del presidente media hora después. Incluye previsiones económicas y diagrama de puntos, clave para la senda de tipos del año."
   },
   {
     "id": "boe-2027-09-16",
@@ -515,7 +815,15 @@
     "note": "利率决议与投票分布发布。看投票比例变化判断下一步方向。",
     "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "BoE rate decision",
+    "title_ja": "英中銀政策金利決定",
+    "note_en": "Rate decision and vote split. Changes in the vote split signal the next move.",
+    "note_ja": "政策金利の決定と投票結果が発表される。投票比率の変化から次の一手の方向を読む。",
+    "title_tw": "英國央行議息決議",
+    "note_tw": "利率決議與投票分佈釋出。看投票比例變化判斷下一步方向。",
+    "title_es": "Decisión del Banco de Inglaterra",
+    "note_es": "Decisión y reparto de votos; el cambio en la votación orienta sobre el siguiente paso."
   },
   {
     "id": "cn-6e555408",
@@ -529,7 +837,15 @@
     "note": "看四季度货币政策取向。窗口为预计。",
     "src": null,
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "PBOC Monetary Policy Committee Q3 meeting",
+    "title_ja": "中国人民銀行・金融政策委員会 第3四半期定例会",
+    "note_en": "Signals the monetary policy stance for Q4. Window estimated.",
+    "note_ja": "第4四半期の金融政策スタンスを示す。時期は推定。",
+    "title_tw": "央行貨幣政策委員會三季度例會",
+    "note_tw": "看四季度貨幣政策取向。視窗為預計。",
+    "title_es": "Comité de Política Monetaria del PBoC (3T)",
+    "note_es": "Atención a la orientación de la política monetaria para el 4T. Ventana estimada."
   },
   {
     "id": "boj-2027-09-22",
@@ -543,7 +859,15 @@
     "note": "决议无固定发布时间，通常在东京时间中午前後；影响日元与日债。",
     "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "BoJ rate decision",
+    "title_ja": "日銀金融政策決定会合",
+    "note_en": "No fixed release time; usually around midday Tokyo time. Affects the yen and JGBs.",
+    "note_ja": "発表時刻は固定されておらず、通常は東京時間の正午前後。円と日本国債に影響。",
+    "title_tw": "日本央行議息決議",
+    "note_tw": "決議無固定釋出時間，通常在東京時間中午前後；影響日元與日債。",
+    "title_es": "Decisión del Banco de Japón",
+    "note_es": "Sin hora fija de publicación, normalmente hacia el mediodía de Tokio; afecta al yen y a la deuda japonesa."
   },
   {
     "id": "cn-7c7269d5",
@@ -557,7 +881,15 @@
     "note": "华盛顿举行。IMF 发布秋季《世界经济展望》，各国财长与央行行长集中会面。日期已公布。",
     "src": "https://www.worldbank.org/en/meetings/about",
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "IMF–World Bank Annual Meetings",
+    "title_ja": "IMF・世界銀行 年次総会",
+    "note_en": "Held in Washington. The IMF releases its autumn World Economic Outlook; finance ministers and central bank governors meet. Dates announced.",
+    "note_ja": "ワシントンで開催。IMFが秋季「世界経済見通し」を発表し、各国財務相・中銀総裁が一堂に会する。日程は発表済み。",
+    "title_tw": "IMF 與世界銀行年會",
+    "note_tw": "華盛頓舉行。IMF 釋出秋季《世界經濟展望》，各國財長與央行行長集中會面。日期已公佈。",
+    "title_es": "Reuniones anuales del FMI y el Banco Mundial",
+    "note_es": "En Washington. El FMI publica la edición de otoño de Perspectivas de la economía mundial; reunión de ministros de Finanzas y gobernadores. Fecha anunciada."
   },
   {
     "id": "cn-929b0302",
@@ -571,7 +903,15 @@
     "note": "五年一次的党代会，定未来五年方向与人事。官方只定 2027 年下半年，月份未定，窗口为预计，官宣后更新。",
     "src": null,
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "21st CPC National Congress",
+    "title_ja": "中国共産党第21回全国代表大会",
+    "note_en": "Held every five years; sets direction and personnel for the next five years. Officially only set for H2 2027, month undecided; window estimated, to be updated on announcement.",
+    "note_ja": "5年に一度の党大会で、今後5年の方向性と人事を決める。公式には2027年下半期のみ決定、月は未定。時期は推定で、公式発表後に更新。",
+    "title_tw": "黨的二十一大",
+    "note_tw": "五年一次的黨代會，定未來五年方向與人事。官方只定 2027 年下半年，月份未定，視窗為預計，官宣後更新。",
+    "title_es": "21.º Congreso del Partido Comunista de China",
+    "note_es": "Congreso quinquenal del Partido: fija rumbo y nombramientos para cinco años. Solo consta el segundo semestre de 2027; mes por confirmar, ventana estimada."
   },
   {
     "id": "cn-851bad41",
@@ -585,7 +925,15 @@
     "note": "三季度 GDP 等数据公布。统计局 2027 发布日程已定（初步计划，可能调整）。",
     "src": "http://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "China Q3 economic data",
+    "title_ja": "中国第3四半期経済データ発表",
+    "note_en": "Q3 GDP and other data. Per the NBS 2027 release schedule (preliminary, subject to change).",
+    "note_ja": "第3四半期GDPなどが発表される。国家統計局の2027年発表日程に基づく（暫定、変更の可能性あり）。",
+    "title_tw": "中國三季度經濟資料釋出",
+    "note_tw": "三季度 GDP 等資料公佈。統計局 2027 釋出日程已定（初步計劃，可能調整）。",
+    "title_es": "Datos económicos de China (3T)",
+    "note_es": "Datos del PIB del 3T y otros indicadores. Calendario 2027 de la Oficina Nacional de Estadísticas (preliminar, puede cambiar)."
   },
   {
     "id": "fed-2027-10-27",
@@ -599,7 +947,15 @@
     "note": "2027 年特设的货币政策策略讨论会（10/26-27），不投票、不发声明，具体时间官方未公布；看会后关于政策框架的表态。",
     "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "Fed strategy meeting (no rate decision)",
+    "title_ja": "FRB戦略会議（金利決定なし）",
+    "note_en": "A special 2027 meeting on monetary policy strategy (Oct 26–27); no vote and no statement, exact timing not yet announced. Watch post-meeting remarks on the policy framework.",
+    "note_ja": "2027年に特設される金融政策戦略の討議会合（10月26〜27日）。投票も声明もなく、具体的な時刻は未発表。会合後の政策枠組みに関する発言に注目。",
+    "title_tw": "美聯儲策略會議（無利率決議）",
+    "note_tw": "2027 年特設的貨幣政策策略討論會（10/26-27），不投票、不發宣告，具體時間官方未公佈；看會後關於政策框架的表態。",
+    "title_es": "Reunión estratégica de la Fed (sin decisión de tipos)",
+    "note_es": "Reunión especial de estrategia de política monetaria de 2027 (26-27 oct.): sin votación ni comunicado, hora oficial por anunciar; atención a las declaraciones posteriores sobre el marco de política."
   },
   {
     "id": "ecb-2027-10-28",
@@ -613,7 +969,15 @@
     "note": "利率决议发布，半小时后行长记者会；影响欧元与欧债收益率。",
     "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "ECB rate decision",
+    "title_ja": "ECB政策金利決定",
+    "note_en": "Rate decision, followed 30 minutes later by the President's press conference; affects the euro and euro-area bond yields.",
+    "note_ja": "政策金利の決定が発表され、30分後に総裁の記者会見。ユーロとユーロ圏国債利回りに影響。",
+    "title_tw": "歐央行議息決議",
+    "note_tw": "利率決議釋出，半小時後行長記者會；影響歐元與歐債收益率。",
+    "title_es": "Decisión del BCE",
+    "note_es": "Decisión de tipos; rueda de prensa de la presidenta media hora después. Afecta al euro y a la deuda europea."
   },
   {
     "id": "boj-2027-10-29",
@@ -627,7 +991,15 @@
     "note": "决议无固定发布时间，通常在东京时间中午前後；影响日元与日债。本次含展望报告，更新增长与物价预测。",
     "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "BoJ rate decision + Outlook Report",
+    "title_ja": "日銀金融政策決定会合＋展望レポート",
+    "note_en": "No fixed release time; usually around midday Tokyo time. Affects the yen and JGBs. Includes the Outlook Report with updated growth and inflation forecasts.",
+    "note_ja": "発表時刻は固定されておらず、通常は東京時間の正午前後。円と日本国債に影響。今回は展望レポートを伴い、成長率と物価の見通しが更新される。",
+    "title_tw": "日本央行議息決議＋展望報告",
+    "note_tw": "決議無固定釋出時間，通常在東京時間中午前後；影響日元與日債。本次含展望報告，更新增長與物價預測。",
+    "title_es": "Decisión del Banco de Japón + informe de perspectivas",
+    "note_es": "Sin hora fija de publicación, normalmente hacia el mediodía de Tokio; afecta al yen y a la deuda japonesa. Incluye informe de perspectivas con previsiones actualizadas de crecimiento e inflación."
   },
   {
     "id": "boe-2027-11-04",
@@ -641,7 +1013,15 @@
     "note": "利率决议与投票分布发布。本次含货币政策报告，给出增长与通胀预测。",
     "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "BoE rate decision + Monetary Policy Report",
+    "title_ja": "英中銀政策金利決定＋金融政策報告書",
+    "note_en": "Rate decision and vote split. Includes the Monetary Policy Report with growth and inflation forecasts.",
+    "note_ja": "政策金利の決定と投票結果が発表される。今回は金融政策報告書を伴い、成長率とインフレの見通しが示される。",
+    "title_tw": "英國央行議息決議＋貨幣政策報告",
+    "note_tw": "利率決議與投票分佈釋出。本次含貨幣政策報告，給出增長與通脹預測。",
+    "title_es": "Decisión del Banco de Inglaterra + informe de política monetaria",
+    "note_es": "Decisión y reparto de votos. Incluye informe de política monetaria con previsiones de crecimiento e inflación."
   },
   {
     "id": "cn-6e901f4d",
@@ -655,7 +1035,15 @@
     "note": "亚太经合组织领导人会议，中美高层互动的观察窗口。日期为预计。",
     "src": null,
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "APEC Leaders' Week",
+    "title_ja": "APEC首脳週間",
+    "note_en": "APEC leaders' meeting; a window for watching high-level US–China interaction. Date estimated.",
+    "note_ja": "APEC首脳会議。米中ハイレベル交流を観察する窓口。日付は推定。",
+    "title_tw": "APEC 領導人會議周",
+    "note_tw": "亞太經合組織領導人會議，中美高層互動的觀察視窗。日期為預計。",
+    "title_es": "Semana de líderes de APEC",
+    "note_es": "Reunión de líderes de APEC; ventana para observar la interacción de alto nivel entre China y EE. UU. Fecha estimada."
   },
   {
     "id": "fed-2027-11-17",
@@ -669,7 +1057,15 @@
     "note": "利率决议与声明发布，半小时后主席记者会。本次含经济预测与点阵图，市场对年内路径的定价主要看它。",
     "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "Fed rate decision + dot plot",
+    "title_ja": "FRB金融政策決定＋ドット・プロット",
+    "note_en": "Rate decision and statement, followed 30 minutes later by the Chair's press conference. Includes economic projections and the dot plot — the main input for pricing the year's policy path.",
+    "note_ja": "政策金利の決定と声明が発表され、30分後に議長の記者会見。今回は経済見通しとドット・プロットを伴い、年内の政策経路の織り込みは主にこれで決まる。",
+    "title_tw": "美聯儲議息決議＋點陣圖",
+    "note_tw": "利率決議與宣告發布，半小時後主席記者會。本次含經濟預測與點陣圖，市場對年內路徑的定價主要看它。",
+    "title_es": "Decisión de la Fed + diagrama de puntos",
+    "note_es": "Decisión y comunicado; rueda de prensa del presidente media hora después. Incluye previsiones económicas y diagrama de puntos, clave para la senda de tipos del año."
   },
   {
     "id": "cn-5c1ab785",
@@ -683,7 +1079,15 @@
     "note": "二十国集团领导人峰会，看全球政策协调表态。日期为预计。",
     "src": null,
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "G20 Leaders' Summit",
+    "title_ja": "G20首脳サミット",
+    "note_en": "G20 leaders' summit; watch statements on global policy coordination. Date estimated.",
+    "note_ja": "G20首脳サミット。世界的な政策協調に関する声明に注目。日付は推定。",
+    "title_tw": "G20 領導人峰會",
+    "note_tw": "二十國集團領導人峰會，看全球政策協調錶態。日期為預計。",
+    "title_es": "Cumbre de líderes del G20",
+    "note_es": "Cumbre de líderes del G20; atención a las señales de coordinación de políticas globales. Fecha estimada."
   },
   {
     "id": "cn-558317c5",
@@ -697,7 +1101,15 @@
     "note": "中央经济工作会议前定调来年政策基调。窗口为预计。",
     "src": null,
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "December Politburo meeting (next year's economy)",
+    "title_ja": "12月政治局会議（来年の経済政策）",
+    "note_en": "Sets next year's policy tone ahead of the Central Economic Work Conference. Window estimated.",
+    "note_ja": "中央経済工作会議に先立ち、来年の政策スタンスを方向づける。時期は推定。",
+    "title_tw": "十二月政治局會議（研究來年經濟工作）",
+    "note_tw": "中央經濟工作會議前定調來年政策基調。視窗為預計。",
+    "title_es": "Politburó de diciembre: economía del próximo año",
+    "note_es": "Fija el tono de política del próximo año antes de la Conferencia Central de Trabajo Económico. Ventana estimada."
   },
   {
     "id": "cn-ad03ba8b",
@@ -711,7 +1123,15 @@
     "note": "定 2028 年经济工作总基调与重点任务。窗口为预计（2026 年为 12/9-10）。",
     "src": null,
     "major": true,
-    "brief": null
+    "brief": null,
+    "title_en": "Central Economic Work Conference",
+    "title_ja": "中央経済工作会議",
+    "note_en": "Sets the overall tone and key tasks for 2028 economic work. Window estimated (Dec 9–10 in 2026).",
+    "note_ja": "2028年の経済政策の全体方針と重点課題を決める。時期は推定（2026年は12月9〜10日）。",
+    "title_tw": "中央經濟工作會議",
+    "note_tw": "定 2028 年經濟工作總基調與重點任務。視窗為預計（2026 年為 12/9-10）。",
+    "title_es": "Conferencia Central de Trabajo Económico",
+    "note_es": "Fija el tono general y las tareas prioritarias de la economía para 2028. Ventana estimada (en 2026 fue el 9-10 dic.)."
   },
   {
     "id": "boe-2027-12-16",
@@ -725,7 +1145,15 @@
     "note": "利率决议与投票分布发布。看投票比例变化判断下一步方向。",
     "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "BoE rate decision",
+    "title_ja": "英中銀政策金利決定",
+    "note_en": "Rate decision and vote split. Changes in the vote split signal the next move.",
+    "note_ja": "政策金利の決定と投票結果が発表される。投票比率の変化から次の一手の方向を読む。",
+    "title_tw": "英國央行議息決議",
+    "note_tw": "利率決議與投票分佈釋出。看投票比例變化判斷下一步方向。",
+    "title_es": "Decisión del Banco de Inglaterra",
+    "note_es": "Decisión y reparto de votos; el cambio en la votación orienta sobre el siguiente paso."
   },
   {
     "id": "ecb-2027-12-16",
@@ -739,7 +1167,15 @@
     "note": "利率决议发布，半小时后行长记者会；影响欧元与欧债收益率。",
     "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "ECB rate decision",
+    "title_ja": "ECB政策金利決定",
+    "note_en": "Rate decision, followed 30 minutes later by the President's press conference; affects the euro and euro-area bond yields.",
+    "note_ja": "政策金利の決定が発表され、30分後に総裁の記者会見。ユーロとユーロ圏国債利回りに影響。",
+    "title_tw": "歐央行議息決議",
+    "note_tw": "利率決議釋出，半小時後行長記者會；影響歐元與歐債收益率。",
+    "title_es": "Decisión del BCE",
+    "note_es": "Decisión de tipos; rueda de prensa de la presidenta media hora después. Afecta al euro y a la deuda europea."
   },
   {
     "id": "boj-2027-12-17",
@@ -753,7 +1189,15 @@
     "note": "决议无固定发布时间，通常在东京时间中午前後；影响日元与日债。",
     "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "BoJ rate decision",
+    "title_ja": "日銀金融政策決定会合",
+    "note_en": "No fixed release time; usually around midday Tokyo time. Affects the yen and JGBs.",
+    "note_ja": "発表時刻は固定されておらず、通常は東京時間の正午前後。円と日本国債に影響。",
+    "title_tw": "日本央行議息決議",
+    "note_tw": "決議無固定釋出時間，通常在東京時間中午前後；影響日元與日債。",
+    "title_es": "Decisión del Banco de Japón",
+    "note_es": "Sin hora fija de publicación, normalmente hacia el mediodía de Tokio; afecta al yen y a la deuda japonesa."
   },
   {
     "id": "cn-96e02f49",
@@ -767,6 +1211,14 @@
     "note": "看跨年流动性与来年货币政策取向。窗口为预计。",
     "src": null,
     "major": false,
-    "brief": null
+    "brief": null,
+    "title_en": "PBOC Monetary Policy Committee Q4 meeting",
+    "title_ja": "中国人民銀行・金融政策委員会 第4四半期定例会",
+    "note_en": "Signals year-end liquidity conditions and next year's policy stance. Window estimated.",
+    "note_ja": "年末年始の流動性と来年の金融政策スタンスを示す。時期は推定。",
+    "title_tw": "央行貨幣政策委員會四季度例會",
+    "note_tw": "看跨年流動性與來年貨幣政策取向。視窗為預計。",
+    "title_es": "Comité de Política Monetaria del PBoC (4T)",
+    "note_es": "Atención a la liquidez de fin de año y a la orientación monetaria del próximo año. Ventana estimada."
   }
 ]
