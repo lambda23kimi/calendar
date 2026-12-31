@@ -37,9 +37,9 @@ def make_ics(events, cal_name, slug="", color="#1d4ed8"):
              f"COLOR:{color}", f"SOURCE:{BASE}/{slug}.ics",
              "REFRESH-INTERVAL;VALUE=DURATION:P1D", "X-PUBLISHED-TTL:P1D"]
     for e in events:
-        stamp = "20261231T000000Z"  # 内容不变则不变，避免订阅端每日全量同步
+        stamp = "20261231T030000Z"  # 每次数据变更递增 SEQUENCE 并更新 DTSTAMP，订阅端才会刷新
         lines += ["BEGIN:VEVENT", f"UID:{e['id']}@calendar.lambda23",
-                  f"DTSTAMP:{stamp}", "SEQUENCE:0"]
+                  f"DTSTAMP:{stamp}", "SEQUENCE:1"]
         if e.get("dt"):
             start = datetime.fromisoformat(e["dt"]).astimezone(timezone.utc)
             lines.append("DTSTART:" + start.strftime("%Y%m%dT%H%M%SZ"))
@@ -47,6 +47,8 @@ def make_ics(events, cal_name, slug="", color="#1d4ed8"):
         else:
             d = date.fromisoformat(e["date"])
             end = date.fromisoformat(e["end"]) if e.get("end") else d
+            if (end - d).days > 31:
+                end = d  # 长窗口预计事件只占起始日，避免订阅端整段刷屏
             lines.append(f"DTSTART;VALUE=DATE:{d:%Y%m%d}")
             lines.append(f"DTEND;VALUE=DATE:{end + timedelta(days=1):%Y%m%d}")
         tag = "【预计】" if e["status"] == "expected" else ""
@@ -87,18 +89,29 @@ def load_channel(c):
     return sorted(raw, key=lambda x: (x["date"], x.get("dt") or ""))
 
 _registry = json.loads((ROOT / "channels.json").read_text(encoding="utf-8"))["channels"]
-channels = [(c["slug"], c["name"], c["desc"], load_channel(c), c.get("cat","")) for c in _registry]
+channels = [(c["slug"], c["name"], c["desc"], load_channel(c), c.get("cat",""), c) for c in _registry]
 
 payload = []
-for idx, (slug, name, desc, evs, cat) in enumerate(channels):
+for idx, (slug, name, desc, evs, cat, _c) in enumerate(channels):
     (DIST / f"{slug}.ics").write_text(make_ics(evs, f"Lambda23 Calendar · {name}", slug, COLORS[idx % len(COLORS)]),
                                       encoding="utf-8", newline="")
     conf = sum(1 for e in evs if e["status"] == "confirmed")
     print(slug, len(evs), "confirmed", conf)
-    payload.append({"slug": slug, "name": name, "desc": desc, "cat": cat, "events": [
-        {"title": e["title"], "date": e["date"], "end": e.get("end"),
+    payload.append({"slug": slug, "name": name, "desc": desc, "cat": cat,
+        "name_en": _c.get("name_en", name), "name_ja": _c.get("name_ja", name),
+        "desc_en": _c.get("desc_en", desc), "desc_ja": _c.get("desc_ja", desc),
+        "name_tw": _c.get("name_tw", name), "desc_tw": _c.get("desc_tw", desc),
+        "name_es": _c.get("name_es", name), "desc_es": _c.get("desc_es", desc),
+        "group": _c.get("group"), "events": [
+        {"title": e["title"], "title_en": e.get("title_en"), "title_ja": e.get("title_ja"),
+         "title_tw": e.get("title_tw"), "title_es": e.get("title_es"),
+         "date": e["date"], "end": e.get("end"),
          "dt": e.get("dt"), "status": e["status"], "note": e["note"],
-         "src": e.get("src"), "brief": e.get("brief")} for e in evs]})
+         "note_en": e.get("note_en"), "note_ja": e.get("note_ja"),
+         "note_tw": e.get("note_tw"), "note_es": e.get("note_es"),
+         "src": e.get("src"), "brief": e.get("brief"),
+         "brief_en": e.get("brief_en"), "brief_ja": e.get("brief_ja"),
+         "brief_tw": e.get("brief_tw"), "brief_es": e.get("brief_es")} for e in evs]})
 _by_slug = {c[0]: c for c in channels}
 def _merge(slugs):
     seen, out = set(), []
