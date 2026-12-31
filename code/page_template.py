@@ -1,6 +1,6 @@
 PAGE_TEMPLATE = r"""<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lambda23 Calendar · 主题订阅日历</title>
 <meta name="description" content="Lambda23 Calendar: free subscription calendars for finance, sports and entertainment — NBA, F1, Champions League, central bank decisions and economic data. English / 繁體中文 / 简体中文 / 日本語 / Español.">
 <link rel="icon" href="avatar.png"><link rel="canonical" href="https://lambda23kimi.github.io/calendar/">
@@ -51,6 +51,8 @@ aside{width:264px;flex:none;background:var(--side);padding:20px 12px;position:st
 main{flex:1;padding:24px 32px 40px;min-width:0}
 .bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
 #sideBtn{color:var(--mut2);font-size:17px;padding:4px 6px}
+#backdrop,#drawerClose{display:none}
+body.drawer-lock{overflow:hidden}
 .bar h2{font-size:30px;font-weight:700;letter-spacing:-.02em;margin:0}
 .nav{display:flex;align-items:center;gap:2px}
 .nav button{color:var(--acc);font-size:16px;padding:4px 8px}
@@ -110,11 +112,18 @@ main{flex:1;padding:24px 32px 40px;min-width:0}
 #toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,16px);background:#14181f;color:#fff;padding:12px 22px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:0 12px 32px rgba(0,0,0,.25);max-width:90vw;text-align:center}
 #toast.show{opacity:1;transform:translate(-50%,0)}
 @keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
-@media(hover:none){.cathead button,.ch .acts button,.grp .acts button{opacity:1}}
+@media(hover:none),(pointer:coarse){.cathead button,.ch .acts button,.grp .acts button{opacity:1}}
 @media(max-width:860px){
 .layout{flex-direction:column}
-aside{width:auto;height:auto;position:static;padding:16px 12px 12px}
-#channels{display:none;margin-top:8px}.layout.chan-open #channels{display:block}.langrow{display:none}.layout.chan-open .langrow{display:flex}.layout.side-off aside{margin-left:0;opacity:1;pointer-events:auto}
+aside{position:fixed;left:0;top:0;bottom:0;width:min(320px,85vw);height:100dvh;z-index:120;transform:translateX(-105%);transition:transform .28s ease;box-shadow:0 0 40px rgba(0,0,0,.25);padding:16px 12px calc(12px + env(safe-area-inset-bottom));overflow:hidden}
+.layout.chan-open aside{transform:none}
+.layout.side-off aside{margin-left:0;opacity:1;pointer-events:auto}
+.brandrow{padding-right:56px}
+#channels{display:block;flex:1;min-height:0;overflow-y:auto;margin-top:8px;-webkit-overflow-scrolling:touch}
+.langrow{display:flex;margin-top:12px;flex:none}
+#backdrop{display:block;position:fixed;inset:0;background:rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:opacity .28s ease;z-index:110}
+.layout.chan-open #backdrop{opacity:1;pointer-events:auto}
+#drawerClose{display:flex;position:absolute;top:10px;right:10px;width:44px;height:44px;align-items:center;justify-content:center;font-size:17px;color:var(--mut);border-radius:50%;background:var(--track);z-index:1}
 main{padding:18px 12px 44px}
 .bar{gap:10px}.bar h2{font-size:24px}
 .segs{margin-left:0}
@@ -128,17 +137,50 @@ main{padding:18px 12px 44px}
 .ym{padding:13px}
 .detail{padding:18px}
 .tlday{gap:14px}.tlday .dn{font-size:28px;width:44px}.tlday .dw{width:58px}
+/* UI/UX Pro Max mobile pass: touch targets >=44, spacing >=8, safe-area, 16px input */
+:root{--mut2:#6e6e73}
+@media(prefers-color-scheme:dark){:root{--mut2:#a1a1a6}}
+body{overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button,a,input,label,.cathead,.ym{touch-action:manipulation}
+.layout{min-height:100dvh}
+main{padding-bottom:calc(44px + env(safe-area-inset-bottom))}
+aside{padding-top:calc(16px + env(safe-area-inset-top));padding-left:calc(12px + env(safe-area-inset-left))}
+#drawerClose{top:calc(10px + env(safe-area-inset-top))}
+.cathead{min-height:44px;padding-top:10px;padding-bottom:10px}
+.ch,.grp{min-height:44px;padding-top:8px;padding-bottom:8px}
+.ch .pick{min-height:44px;margin:-8px 0;padding:8px 0}
+.grp .tog{min-height:44px;margin:-8px 0;padding:8px 0}
+.cathead button,.ch .acts button,.grp .acts button{min-height:44px;min-width:44px;padding:10px 8px;margin-top:-10px;margin-bottom:-10px}
+.langrow button{min-height:44px;padding:10px 2px}
+#sideBtn{min-width:44px;min-height:44px;margin:-8px 0}
+.nav{gap:8px}.nav button{min-width:44px;min-height:44px}
+.views button,.mode button{min-height:44px;padding-top:10px;padding-bottom:10px}
+#search{font-size:16px;min-height:48px}
+#sres button{min-height:48px;padding-top:12px;padding-bottom:12px}
+.submenu{max-height:calc(100dvh - 16px - env(safe-area-inset-bottom))}
+.submenu a,.submenu button{min-height:48px;padding-top:13px;padding-bottom:13px}
+.ev{font-size:11px;padding-top:5px;padding-bottom:5px;margin:2px 0}
+.more{font-size:12px;min-height:32px;padding-top:7px;padding-bottom:7px;width:100%}
+.tlday .ev{font-size:15px;min-height:44px;display:flex;align-items:center;padding-top:10px;padding-bottom:10px}
+.detail.show{bottom:calc(16px + env(safe-area-inset-bottom))}
+#toast{bottom:calc(34px + env(safe-area-inset-bottom))}
+button:active,.cathead:active,.ch:active,.grp:active,.ym:active{background:var(--hover)}
+.views button:active,.mode button:active,.langrow button:active{background:var(--segon)}
+.ev:active{background:var(--hover)}
+.cathead button,.ch .acts button,.grp .acts button{opacity:1}
 }
 </style></head><body>
 <div class="layout">
-<aside>
+<div id="backdrop" aria-hidden="true"></div>
+<aside id="sidebar">
+<button id="drawerClose" aria-label="关闭">✕</button>
 <a class="brandrow" href="https://github.com/lambda23kimi/calendar" title="GitHub 仓库"><img src="__AVATAR__" alt="Lambda23"><span>Lambda23 Calendar</span></a>
 <div id="channels"></div>
 <div class="langrow" role="group" aria-label="Language"><button data-lang="zh">简体</button><button data-lang="tw">繁體</button><button data-lang="en">EN</button><button data-lang="ja">日本語</button><button data-lang="es">ES</button></div>
 
 </aside>
 <main>
-<div class="bar"><button id="sideBtn" aria-label="收起侧边栏" title="收起/展开侧边栏">☰</button>
+<div class="bar"><button id="sideBtn" aria-label="主题" aria-expanded="false" aria-controls="sidebar">☰</button>
 <h2 id="title"></h2>
 <div class="nav"><button id="prev" aria-label="上一个">‹</button> <button id="todayBtn">今天</button> <button id="next" aria-label="下一个">›</button></div>
 <div class="segs"><div class="mode" role="tablist" aria-label="Mode"><button data-m="cal" class="on">日历</button><button data-m="tl">时间线</button></div><div class="views" role="tablist" aria-label="视图"><button data-v="week">周</button><button data-v="month" class="on">月</button><button data-v="year">年</button></div></div>
@@ -2455,10 +2497,10 @@ const vv=localStorage.getItem("l23-view");if(["week","month","year"].includes(vv
 const mv=localStorage.getItem("l23-mode");if(["cal","tl"].includes(mv))mode=mv;
 const cv=JSON.parse(localStorage.getItem("l23-cats"));if(cv&&typeof cv==="object")catOpen=cv}catch(e){}
 const STR={
-zh:{scan:"扫码在手机上订阅",search:"搜索事件…",tagline:"免费主题日历",legend:"灰字 = 预计日期，官宣后自动修正",allSub:"全部主题",empty:"没有选中任何主题，勾选左侧主题即可预览",tlEmpty:"接下来没有事件了，换个主题看看",cal:"日历",tl:"时间线",today:"今天",week:"周",month:"月",year:"年",sub:"订阅",apple:"Apple 日历订阅",google:"Google 日历订阅",outlook:"Outlook 订阅",copy:"复制订阅链接",copied:"订阅链接已复制，去粘贴到你的日历里面去",prompt:"复制这个订阅链接，粘贴到你的日历里：",allday:"全天",local:"（你的本地时间）",expected:"预计 · ",more:n=>"还有 "+n+" 条",events:n=>n+" 条事件",expTag:"预计窗口",confTag:"日期已定",source:"官方来源",cats:{"财经":"财经","体育":"体育","娱乐":"娱乐"},nbaAll:"NBA 全集",title:"Lambda23 Calendar · 主题订阅日历",locale:"zh-CN"},
-en:{scan:"Scan to subscribe on your phone",search:"Search events…",tagline:"Free topic calendars",legend:"Gray = expected date, corrected when announced",allSub:"All Topics",empty:"No topics selected — tick topics on the left to preview",tlEmpty:"No upcoming events — try another topic",cal:"Calendar",tl:"Timeline",today:"Today",week:"Week",month:"Month",year:"Year",sub:"Subscribe",apple:"Subscribe in Apple Calendar",google:"Subscribe in Google Calendar",outlook:"Subscribe in Outlook",copy:"Copy subscription link",copied:"Link copied — paste it into your calendar app",prompt:"Copy this subscription link into your calendar:",allday:"All day",local:" (your local time)",expected:"Expected · ",more:n=>"+"+n+" more",events:n=>n+" events",expTag:"Expected window",confTag:"Confirmed",source:"Official source",cats:{"财经":"Finance","体育":"Sports","娱乐":"Entertainment"},nbaAll:"NBA All",title:"Lambda23 Calendar · Topic Calendars",locale:"en-US"},
-ja:{scan:"スマホでスキャンして購読",search:"イベント検索…",tagline:"無料テーマカレンダー",legend:"グレー = 予定日、正式発表後に自動修正",allSub:"全テーマ",empty:"テーマが選択されていません。左で選んでください",tlEmpty:"今後のイベントはありません。別のテーマをお試しください",cal:"カレンダー",tl:"タイムライン",today:"今日",week:"週",month:"月",year:"年",sub:"購読",apple:"Appleカレンダーで購読",google:"Googleカレンダーで購読",outlook:"Outlookで購読",copy:"購読リンクをコピー",copied:"リンクをコピーしました。カレンダーに貼り付けてください",prompt:"この購読リンクをカレンダーに貼り付けてください：",allday:"終日",local:"（あなたの現地時間）",expected:"予定 · ",more:n=>"他 "+n+" 件",events:n=>n+" 件",expTag:"予定",confTag:"確定",source:"公式ソース",cats:{"财经":"金融","体育":"スポーツ","娱乐":"エンタメ"},nbaAll:"NBA 全試合",title:"Lambda23 Calendar · テーマ別カレンダー",locale:"ja-JP"},
-tw:{scan:"掃碼在手機上訂閱",search:"搜尋事件…",tagline:"免費主題日曆",legend:"灰字 = 預計日期，官宣後自動修正",allSub:"全部主題",empty:"沒有選中任何主題，勾選左側主題即可預覽",tlEmpty:"接下來沒有事件了，換個主題看看",cal:"日曆",tl:"時間線",today:"今天",week:"週",month:"月",year:"年",sub:"訂閱",apple:"Apple 行事曆訂閱",google:"Google 日曆訂閱",outlook:"Outlook 訂閱",copy:"複製訂閱連結",copied:"訂閱連結已複製，去貼到你的行事曆裡面去",prompt:"複製這個訂閱連結，貼到你的行事曆裡：",allday:"全天",local:"（你的本地時間）",expected:"預計 · ",more:n=>"還有 "+n+" 條",events:n=>n+" 條事件",expTag:"預計窗口",confTag:"日期已定",source:"官方來源",cats:{"财经":"財經","体育":"體育","娱乐":"娛樂"},nbaAll:"NBA 全集",title:"Lambda23 Calendar · 主題訂閱日曆",locale:"zh-TW"},es:{scan:"Escanea para suscribirte en el móvil",search:"Buscar eventos…",tagline:"Calendarios temáticos gratuitos",legend:"Gris = fecha prevista, se corrige al anunciarse",allSub:"Todos los temas",empty:"Sin temas seleccionados: marca temas a la izquierda",tlEmpty:"Sin eventos próximos: prueba otro tema",cal:"Calendario",tl:"Cronología",today:"Hoy",week:"Semana",month:"Mes",year:"Año",sub:"Suscribirse",apple:"Suscribirse en Apple Calendar",google:"Suscribirse en Google Calendar",outlook:"Suscribirse en Outlook",copy:"Copiar enlace de suscripción",copied:"Enlace copiado: pégalo en tu calendario",prompt:"Copia este enlace de suscripción en tu calendario:",allday:"Todo el día",local:" (tu hora local)",expected:"Previsto · ",more:n=>"+"+n+" más",events:n=>n+" eventos",expTag:"Fecha prevista",confTag:"Confirmado",source:"Fuente oficial",cats:{"财经":"Finanzas","体育":"Deportes","娱乐":"Entretenimiento"},nbaAll:"NBA Todo",title:"Lambda23 Calendar · Calendarios por tema",locale:"es-ES"}};
+zh:{side:"主题",close:"关闭",scan:"扫码在手机上订阅",search:"搜索事件…",tagline:"免费主题日历",legend:"灰字 = 预计日期，官宣后自动修正",allSub:"全部主题",empty:"没有选中任何主题，勾选左侧主题即可预览",tlEmpty:"接下来没有事件了，换个主题看看",cal:"日历",tl:"时间线",today:"今天",week:"周",month:"月",year:"年",sub:"订阅",apple:"Apple 日历订阅",google:"Google 日历订阅",outlook:"Outlook 订阅",copy:"复制订阅链接",copied:"订阅链接已复制，去粘贴到你的日历里面去",prompt:"复制这个订阅链接，粘贴到你的日历里：",allday:"全天",local:"（你的本地时间）",expected:"预计 · ",more:n=>"还有 "+n+" 条",events:n=>n+" 条事件",expTag:"预计窗口",confTag:"日期已定",source:"官方来源",cats:{"财经":"财经","体育":"体育","娱乐":"娱乐"},nbaAll:"NBA 全集",title:"Lambda23 Calendar · 主题订阅日历",locale:"zh-CN"},
+en:{side:"Topics",close:"Close",scan:"Scan to subscribe on your phone",search:"Search events…",tagline:"Free topic calendars",legend:"Gray = expected date, corrected when announced",allSub:"All Topics",empty:"No topics selected — tick topics on the left to preview",tlEmpty:"No upcoming events — try another topic",cal:"Calendar",tl:"Timeline",today:"Today",week:"Week",month:"Month",year:"Year",sub:"Subscribe",apple:"Subscribe in Apple Calendar",google:"Subscribe in Google Calendar",outlook:"Subscribe in Outlook",copy:"Copy subscription link",copied:"Link copied — paste it into your calendar app",prompt:"Copy this subscription link into your calendar:",allday:"All day",local:" (your local time)",expected:"Expected · ",more:n=>"+"+n+" more",events:n=>n+" events",expTag:"Expected window",confTag:"Confirmed",source:"Official source",cats:{"财经":"Finance","体育":"Sports","娱乐":"Entertainment"},nbaAll:"NBA All",title:"Lambda23 Calendar · Topic Calendars",locale:"en-US"},
+ja:{side:"テーマ",close:"閉じる",scan:"スマホでスキャンして購読",search:"イベント検索…",tagline:"無料テーマカレンダー",legend:"グレー = 予定日、正式発表後に自動修正",allSub:"全テーマ",empty:"テーマが選択されていません。左で選んでください",tlEmpty:"今後のイベントはありません。別のテーマをお試しください",cal:"カレンダー",tl:"タイムライン",today:"今日",week:"週",month:"月",year:"年",sub:"購読",apple:"Appleカレンダーで購読",google:"Googleカレンダーで購読",outlook:"Outlookで購読",copy:"購読リンクをコピー",copied:"リンクをコピーしました。カレンダーに貼り付けてください",prompt:"この購読リンクをカレンダーに貼り付けてください：",allday:"終日",local:"（あなたの現地時間）",expected:"予定 · ",more:n=>"他 "+n+" 件",events:n=>n+" 件",expTag:"予定",confTag:"確定",source:"公式ソース",cats:{"财经":"金融","体育":"スポーツ","娱乐":"エンタメ"},nbaAll:"NBA 全試合",title:"Lambda23 Calendar · テーマ別カレンダー",locale:"ja-JP"},
+tw:{side:"主題",close:"關閉",scan:"掃碼在手機上訂閱",search:"搜尋事件…",tagline:"免費主題日曆",legend:"灰字 = 預計日期，官宣後自動修正",allSub:"全部主題",empty:"沒有選中任何主題，勾選左側主題即可預覽",tlEmpty:"接下來沒有事件了，換個主題看看",cal:"日曆",tl:"時間線",today:"今天",week:"週",month:"月",year:"年",sub:"訂閱",apple:"Apple 行事曆訂閱",google:"Google 日曆訂閱",outlook:"Outlook 訂閱",copy:"複製訂閱連結",copied:"訂閱連結已複製，去貼到你的行事曆裡面去",prompt:"複製這個訂閱連結，貼到你的行事曆裡：",allday:"全天",local:"（你的本地時間）",expected:"預計 · ",more:n=>"還有 "+n+" 條",events:n=>n+" 條事件",expTag:"預計窗口",confTag:"日期已定",source:"官方來源",cats:{"财经":"財經","体育":"體育","娱乐":"娛樂"},nbaAll:"NBA 全集",title:"Lambda23 Calendar · 主題訂閱日曆",locale:"zh-TW"},es:{side:"Temas",close:"Cerrar",scan:"Escanea para suscribirte en el móvil",search:"Buscar eventos…",tagline:"Calendarios temáticos gratuitos",legend:"Gris = fecha prevista, se corrige al anunciarse",allSub:"Todos los temas",empty:"Sin temas seleccionados: marca temas a la izquierda",tlEmpty:"Sin eventos próximos: prueba otro tema",cal:"Calendario",tl:"Cronología",today:"Hoy",week:"Semana",month:"Mes",year:"Año",sub:"Suscribirse",apple:"Suscribirse en Apple Calendar",google:"Suscribirse en Google Calendar",outlook:"Suscribirse en Outlook",copy:"Copiar enlace de suscripción",copied:"Enlace copiado: pégalo en tu calendario",prompt:"Copia este enlace de suscripción en tu calendario:",allday:"Todo el día",local:" (tu hora local)",expected:"Previsto · ",more:n=>"+"+n+" más",events:n=>n+" eventos",expTag:"Fecha prevista",confTag:"Confirmado",source:"Fuente oficial",cats:{"财经":"Finanzas","体育":"Deportes","娱乐":"Entretenimiento"},nbaAll:"NBA Todo",title:"Lambda23 Calendar · Calendarios por tema",locale:"es-ES"}};
 let LANG=(()=>{try{const v=localStorage.getItem("l23-lang");return["zh","tw","en","ja","es"].includes(v)?v:null}catch(e){return null}})()||(()=>{const l=(navigator.language||"en").toLowerCase();if(l.startsWith("zh-tw")||l.startsWith("zh-hk")||l.startsWith("zh-mo")||l.includes("hant"))return"tw";if(l.startsWith("zh"))return"zh";if(l.startsWith("ja"))return"ja";if(l.startsWith("es"))return"es";return"en"})();
 const T=()=>STR[LANG];
 const cName=c=>LANG==="zh"?c.name:(c["name_"+LANG]||c.name);
@@ -2472,7 +2514,7 @@ function applyLang(){
  document.querySelectorAll(".mode button").forEach(b=>{b.textContent=T()[b.dataset.m];b.classList.toggle("on",b.dataset.m===mode)});
  document.querySelector(".views").style.display=mode==="tl"?"none":"";document.querySelector(".nav").style.display=mode==="tl"?"none":"";
  document.querySelectorAll(".langrow button").forEach(b=>b.classList.toggle("on",b.dataset.lang===LANG));
- $("#search").placeholder=T().search;renderChannels();render();if(lastDetail)showDetail(lastDetail);
+ $("#search").placeholder=T().search;$("#sideBtn").setAttribute("aria-label",T().side);$("#sideBtn").title=T().side;$("#drawerClose").setAttribute("aria-label",T().close);$("#sidebar").setAttribute("aria-label",T().side);syncDrawerAria();renderChannels();render();if(lastDetail)showDetail(lastDetail);
 }
 document.querySelectorAll(".langrow button").forEach(b=>b.onclick=()=>{LANG=b.dataset.lang;try{localStorage.setItem("l23-lang",LANG)}catch(e){}applyLang()});
 const $=s=>document.querySelector(s), pad=n=>String(n).padStart(2,"0");
@@ -2609,7 +2651,18 @@ function render(){
  cal.innerHTML+=`<p class="legend">${T().legend}</p>`;
  bindEv();
 }
-$("#sideBtn").onclick=()=>{const L=document.querySelector(".layout");if(innerWidth<=860)L.classList.toggle("chan-open");else L.classList.toggle("side-off")};
+const layoutEl=()=>document.querySelector(".layout");
+function syncDrawerAria(){const open=layoutEl().classList.contains("chan-open"),sb=$("#sidebar");
+ if(innerWidth<=860){$("#sideBtn").setAttribute("aria-expanded",String(open));sb.setAttribute("aria-hidden",String(!open));sb.inert=!open}
+ else{$("#sideBtn").setAttribute("aria-expanded",String(!layoutEl().classList.contains("side-off")));sb.removeAttribute("aria-hidden");sb.inert=false}}
+function setDrawer(open,focusBack){layoutEl().classList.toggle("chan-open",open);
+ document.body.classList.toggle("drawer-lock",open&&innerWidth<=860);syncDrawerAria();
+ if(open)$("#drawerClose").focus();else if(focusBack)$("#sideBtn").focus()}
+$("#sideBtn").onclick=()=>{if(innerWidth<=860)setDrawer(!layoutEl().classList.contains("chan-open"));
+ else{layoutEl().classList.toggle("side-off");syncDrawerAria()}};
+$("#backdrop").onclick=()=>setDrawer(false,true);
+$("#drawerClose").onclick=()=>setDrawer(false,true);
+addEventListener("resize",()=>{if(innerWidth>860&&layoutEl().classList.contains("chan-open"))setDrawer(false);else syncDrawerAria()});
 $("#search").addEventListener("input",ev=>{
  const q=ev.target.value.trim().toLowerCase(),box=$("#sres");
  if(q.length<1){box.style.display="none";return}
@@ -2630,7 +2683,7 @@ $("#search").addEventListener("input",ev=>{
 });
 document.addEventListener("click",ev=>{if(!ev.target.closest(".searchbox"))$("#sres").style.display="none";
  if(!ev.target.closest(".submenu")&&!ev.target.closest("[data-sub]"))document.querySelectorAll(".submenu").forEach(m=>m.remove())});
-document.addEventListener("keydown",ev=>{if(ev.key==="Escape"){document.querySelectorAll(".submenu").forEach(m=>m.remove());$("#sres").style.display="none"}});
+document.addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(layoutEl().classList.contains("chan-open")){setDrawer(false,true);return}document.querySelectorAll(".submenu").forEach(m=>m.remove());$("#sres").style.display="none"}});
 applyLang();
 </script></body></html>
 """
