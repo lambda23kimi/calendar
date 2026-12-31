@@ -1,0 +1,33 @@
+name: Data health check
+on:
+  schedule:
+    - cron: "23 1 * * *"
+  workflow_dispatch:
+permissions:
+  issues: write
+  contents: read
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check stale expected events
+        id: check
+        run: |
+          if python3 code/check_stale.py > stale.txt; then
+            echo "stale=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "stale=true" >> "$GITHUB_OUTPUT"
+            cat stale.txt
+          fi
+      - name: Open issue if stale
+        if: steps.check.outputs.stale == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          existing=$(gh issue list --search "预计事件待复核 in:title" --state open --json number --jq '.[0].number // empty')
+          if [ -z "$existing" ]; then
+            gh issue create --title "预计事件待复核" --body-file stale.txt
+          else
+            gh issue comment "$existing" --body-file stale.txt
+          fi
