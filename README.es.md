@@ -2,6 +2,11 @@
 
 [English](README.md) | [简体中文](README.zh.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | **Español**
 
+**[Abrir la versión web →](https://lambda23kimi.github.io/calendar/)**
+
+![Lambda23 Calendar](assets/preview.png)
+
+
 Pon en tu calendario, con antelación, las cosas que te importan.
 
 Un enlace de suscripción por tema. Añádelo a tu aplicación de calendario (Apple Calendar / Google Calendar / Outlook y más) y los eventos importantes estarán siempre a la vista; los cambios de fecha se sincronizan automáticamente. Cada fecha se contrasta con los calendarios oficiales, y las fechas previstas se marcan claramente y se actualizan cuando se anuncian oficialmente.
