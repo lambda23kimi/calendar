@@ -207,8 +207,9 @@
     "note_tw": "官方只確認 2027 年 6 月；按季後賽長度預計 G1 在 6 月 2–3 日，搶七最晚約 6 月 20 日。",
     "title_es": "NBA Finals (inicio previsto a principios de junio)",
     "note_es": "Oficialmente solo se confirma junio de 2027; según la duración de los playoffs, el primer partido sería el 2-3 de junio y un séptimo, hacia el 20 de junio como máximo.",
-    "rev": 1,
-    "review_by": "2027-05-03"
+    "rev": 2,
+    "review_by": "2027-05-03",
+    "updated_at": "20261231T035000Z"
   },
   {
     "id": "nba-draft-2027",
