@@ -16,7 +16,7 @@ PAGE_TEMPLATE = r"""<!DOCTYPE html>
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"SF Pro Text","PingFang SC",sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--acc);text-decoration:none}button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
 .layout{display:flex;min-height:100vh;max-width:1440px;margin:0 auto}
-aside{width:264px;flex:none;background:var(--side);padding:20px 12px;position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column;transition:margin-left .25s ease,opacity .2s ease}
+aside{width:284px;flex:none;background:var(--side);padding:20px 12px;position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column;transition:margin-left .25s ease,opacity .2s ease}
 .layout.side-off aside{margin-left:-264px;opacity:0;pointer-events:none}
 .brandrow{display:flex;color:var(--ink);align-items:center;gap:9px;font-size:15px;font-weight:600;padding:2px 10px 16px}
 .brandrow img{width:28px;height:28px;border-radius:50%}
@@ -223,6 +223,27 @@ main{padding:20px 16px calc(48px + env(safe-area-inset-bottom))}
 .ev::before{left:2px}
 .dow{padding:8px 5px}
 }
+
+/* sidebar hierarchy: category cards on gray, selected pill */
+:root{--card:#fff;--selpill:#e8e8ed}
+@media(prefers-color-scheme:dark){:root{--card:#2c2c2e;--selpill:#3a3a3c}aside{background:#1c1c1e}}
+aside{padding:28px 16px 20px}
+.brandrow{font-size:17px;font-weight:700;letter-spacing:-.02em;gap:11px;padding:2px 6px 24px}
+.brandrow img{width:34px;height:34px;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.catcard{background:var(--card);border-radius:14px;padding:8px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.03)}
+.catcard .cathead{margin:0;padding:6px 8px 8px;font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mut2)}
+.catcard .cathead:hover{background:transparent}
+.catcard .cathead .chev{margin-right:5px}
+.catcard .ch,.catcard .grp{padding:6px 8px;border-radius:8px}
+.catcard .kids .ch{padding-left:28px}
+.ch:not(.off){background:var(--selpill)}
+.ch:not(.off) b{font-weight:600}
+.ch:hover{background:var(--selpill)}
+.allcard .cathead{font-size:13.5px;letter-spacing:0;text-transform:none;color:var(--ink);padding:8px}
+.ghrow{margin-top:8px;padding:14px 10px 4px;border-top:0}
+.langrow{background:var(--card);border-radius:12px;padding:3px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.langrow button.on{background:var(--selpill);box-shadow:none}
+@media(max-width:860px){.catcard{margin-bottom:12px}.brandrow{padding-bottom:20px}}
 </style></head><body>
 <div class="layout">
 <div id="backdrop" aria-hidden="true"></div>
@@ -2606,7 +2627,7 @@ function renderChannels(){
   const c=DATA[i],cat=c.cat||"";
   const cs={"财经":"finance-all","体育":"sports-all","娱乐":"entertainment-all"}[cat];
   const open=catOpen[cat]!==false;
-  html+=`<div class="cathead ${open?'':'closed'}" data-cat="${cat}" tabindex="0" role="button" aria-expanded="${open}"><span><span class="chev">▼</span>${T().cats[cat]||cat}</span><button data-sub="${cs}" data-name="${T().cats[cat]||cat}">${T().sub}</button></div>`;
+  html+=`<div class="catcard"><div class="cathead ${open?'':'closed'}" data-cat="${cat}" tabindex="0" role="button" aria-expanded="${open}"><span><span class="chev">▼</span>${T().cats[cat]||cat}</span><button data-sub="${cs}" data-name="${T().cats[cat]||cat}">${T().sub}</button></div>`;
   let j=i;const rows=[];
   while(j<DATA.length&&(DATA[j].cat||"")===cat){
    if(DATA[j].group){
@@ -2617,10 +2638,10 @@ function renderChannels(){
    }
    rows.push(chRow(DATA[j],j));j++;
   }
-  if(open)html+=rows.join("");
+  if(open)html+=rows.join("");html+="</div>";
   i=j;
  }
- html+=`<div class="cathead all"><span>${T().allSub}</span><button data-sub="all" data-name="${T().allSub}">${T().sub}</button></div>`;
+ html+=`<div class="catcard"><div class="cathead all"><span>${T().allSub}</span><button data-sub="all" data-name="${T().allSub}">${T().sub}</button></div></div>`;
  $("#channels").innerHTML=html;
  document.querySelectorAll(".cathead[data-cat]").forEach(el=>{const tog=()=>{const c=el.dataset.cat;catOpen[c]=catOpen[c]===false?true:false;try{localStorage.setItem("l23-cats",JSON.stringify(catOpen))}catch(e){}renderChannels();const n=document.querySelector(`.cathead[data-cat="${c}"]`);if(n)n.focus()};
  el.onclick=ev=>{if(ev.target.closest("[data-sub]"))return;tog()};
