@@ -15,7 +15,8 @@
     "title_tw": "歐冠淘汰賽附加賽抽籤",
     "note_tw": "聯賽階段第 9–24 名球隊抽籤決定附加賽對陣。",
     "title_es": "Champions League: sorteo de playoffs",
-    "note_es": "Los equipos clasificados del 9.º al 24.º en la fase liga conocen sus cruces de playoffs."
+    "note_es": "Los equipos clasificados del 9.º al 24.º en la fase liga conocen sus cruces de playoffs.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-ko-playoff-1leg-1",
@@ -33,7 +34,8 @@
     "title_tw": "歐冠淘汰賽附加賽首回合",
     "note_tw": "聯賽階段第 9–24 名球隊兩回合爭奪 16 強席位，對陣抽籤後確定。",
     "title_es": "Champions League: playoffs, ida",
-    "note_es": "Los clasificados del 9.º al 24.º en la fase liga se juegan a doble partido un puesto en octavos; cruces tras el sorteo."
+    "note_es": "Los clasificados del 9.º al 24.º en la fase liga se juegan a doble partido un puesto en octavos; cruces tras el sorteo.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-ko-playoff-1leg-2",
@@ -51,7 +53,8 @@
     "title_tw": "歐冠淘汰賽附加賽首回合",
     "note_tw": "聯賽階段第 9–24 名球隊兩回合爭奪 16 強席位，對陣抽籤後確定。",
     "title_es": "Champions League: playoffs, ida",
-    "note_es": "Los clasificados del 9.º al 24.º en la fase liga se juegan a doble partido un puesto en octavos; cruces tras el sorteo."
+    "note_es": "Los clasificados del 9.º al 24.º en la fase liga se juegan a doble partido un puesto en octavos; cruces tras el sorteo.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-ko-playoff-2leg-1",
@@ -69,7 +72,8 @@
     "title_tw": "歐冠淘汰賽附加賽次回合",
     "note_tw": "附加賽次回合，勝者晉級 16 強。",
     "title_es": "Champions League: playoffs, vuelta",
-    "note_es": "Vuelta de los playoffs; los ganadores pasan a octavos de final."
+    "note_es": "Vuelta de los playoffs; los ganadores pasan a octavos de final.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-ko-playoff-2leg-2",
@@ -87,7 +91,8 @@
     "title_tw": "歐冠淘汰賽附加賽次回合",
     "note_tw": "附加賽次回合，勝者晉級 16 強。",
     "title_es": "Champions League: playoffs, vuelta",
-    "note_es": "Vuelta de los playoffs; los ganadores pasan a octavos de final."
+    "note_es": "Vuelta de los playoffs; los ganadores pasan a octavos de final.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-r16-draw",
@@ -105,7 +110,8 @@
     "title_tw": "歐冠 16 強抽籤",
     "note_tw": "16 強、8 強、半決賽對陣路徑一併抽籤確定。",
     "title_es": "Champions League: sorteo de octavos",
-    "note_es": "Se sortean a la vez los cruces de octavos, cuartos y semifinales."
+    "note_es": "Se sortean a la vez los cruces de octavos, cuartos y semifinales.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-r16-1leg-1",
@@ -123,7 +129,8 @@
     "title_tw": "歐冠 16 強首回合",
     "note_tw": "16 強兩回合淘汰賽首回合，對陣抽籤後確定。",
     "title_es": "Champions League: octavos, ida",
-    "note_es": "Ida de los octavos de final a doble partido; cruces tras el sorteo."
+    "note_es": "Ida de los octavos de final a doble partido; cruces tras el sorteo.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-r16-1leg-2",
@@ -141,7 +148,8 @@
     "title_tw": "歐冠 16 強首回合",
     "note_tw": "16 強兩回合淘汰賽首回合，對陣抽籤後確定。",
     "title_es": "Champions League: octavos, ida",
-    "note_es": "Ida de los octavos de final a doble partido; cruces tras el sorteo."
+    "note_es": "Ida de los octavos de final a doble partido; cruces tras el sorteo.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-r16-2leg-1",
@@ -159,7 +167,8 @@
     "title_tw": "歐冠 16 強次回合",
     "note_tw": "16 強次回合，勝者晉級 8 強。",
     "title_es": "Champions League: octavos, vuelta",
-    "note_es": "Vuelta de octavos; los ganadores pasan a cuartos de final."
+    "note_es": "Vuelta de octavos; los ganadores pasan a cuartos de final.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-r16-2leg-2",
@@ -177,7 +186,8 @@
     "title_tw": "歐冠 16 強次回合",
     "note_tw": "16 強次回合，勝者晉級 8 強。",
     "title_es": "Champions League: octavos, vuelta",
-    "note_es": "Vuelta de octavos; los ganadores pasan a cuartos de final."
+    "note_es": "Vuelta de octavos; los ganadores pasan a cuartos de final.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-qf-1leg-1",
@@ -195,7 +205,8 @@
     "title_tw": "歐冠 8 強首回合",
     "note_tw": "8 強兩回合淘汰賽首回合。",
     "title_es": "Champions League: cuartos, ida",
-    "note_es": "Ida de los cuartos de final a doble partido."
+    "note_es": "Ida de los cuartos de final a doble partido.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-qf-1leg-2",
@@ -213,7 +224,8 @@
     "title_tw": "歐冠 8 強首回合",
     "note_tw": "8 強兩回合淘汰賽首回合。",
     "title_es": "Champions League: cuartos, ida",
-    "note_es": "Ida de los cuartos de final a doble partido."
+    "note_es": "Ida de los cuartos de final a doble partido.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-qf-2leg-1",
@@ -231,7 +243,8 @@
     "title_tw": "歐冠 8 強次回合",
     "note_tw": "8 強次回合，勝者晉級半決賽。",
     "title_es": "Champions League: cuartos, vuelta",
-    "note_es": "Vuelta de cuartos; los ganadores pasan a semifinales."
+    "note_es": "Vuelta de cuartos; los ganadores pasan a semifinales.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-qf-2leg-2",
@@ -249,7 +262,8 @@
     "title_tw": "歐冠 8 強次回合",
     "note_tw": "8 強次回合，勝者晉級半決賽。",
     "title_es": "Champions League: cuartos, vuelta",
-    "note_es": "Vuelta de cuartos; los ganadores pasan a semifinales."
+    "note_es": "Vuelta de cuartos; los ganadores pasan a semifinales.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-sf-1leg-1",
@@ -267,7 +281,8 @@
     "title_tw": "歐冠半決賽首回合",
     "note_tw": "半決賽兩回合淘汰賽首回合。",
     "title_es": "Champions League: semifinales, ida",
-    "note_es": "Ida de las semifinales a doble partido."
+    "note_es": "Ida de las semifinales a doble partido.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-sf-1leg-2",
@@ -285,7 +300,8 @@
     "title_tw": "歐冠半決賽首回合",
     "note_tw": "半決賽兩回合淘汰賽首回合。",
     "title_es": "Champions League: semifinales, ida",
-    "note_es": "Ida de las semifinales a doble partido."
+    "note_es": "Ida de las semifinales a doble partido.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-sf-2leg-1",
@@ -303,7 +319,8 @@
     "title_tw": "歐冠半決賽次回合",
     "note_tw": "半決賽次回合，勝者晉級馬德里決賽。",
     "title_es": "Champions League: semifinales, vuelta",
-    "note_es": "Vuelta de semifinales; los ganadores pasan a la final de Madrid."
+    "note_es": "Vuelta de semifinales; los ganadores pasan a la final de Madrid.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-sf-2leg-2",
@@ -321,7 +338,8 @@
     "title_tw": "歐冠半決賽次回合",
     "note_tw": "半決賽次回合，勝者晉級馬德里決賽。",
     "title_es": "Champions League: semifinales, vuelta",
-    "note_es": "Vuelta de semifinales; los ganadores pasan a la final de Madrid."
+    "note_es": "Vuelta de semifinales; los ganadores pasan a la final de Madrid.",
+    "rev": 1
   },
   {
     "id": "ucl-2627-final",
@@ -339,6 +357,7 @@
     "title_tw": "歐冠決賽",
     "note_tw": "決賽在馬德里大都會球場舉行，開球時間待 UEFA 公佈。",
     "title_es": "Champions League: final",
-    "note_es": "Final en el Estadio Metropolitano de Madrid; hora de inicio pendiente de la UEFA."
+    "note_es": "Final en el Estadio Metropolitano de Madrid; hora de inicio pendiente de la UEFA.",
+    "rev": 1
   }
 ]
