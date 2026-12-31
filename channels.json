@@ -21,7 +21,7 @@
     {
       "slug": "central-banks",
       "name": "全球央行",
-      "desc": "美联储、欧央行、英国央行、日本央行全年议息决议，含点阵图与报告场次。",
+      "desc": "美联储、欧央行、英国、日本、加拿大、澳洲、新西兰央行全年议息决议，含点阵图与报告场次。",
       "file": "data/events.json",
       "filter": {
         "cat": "central-bank"
@@ -29,12 +29,12 @@
       "cat": "财经",
       "name_en": "Central Banks",
       "name_ja": "中央銀行",
-      "desc_en": "Fed, ECB, BoE and BoJ rate decisions for the year.",
-      "desc_ja": "FRB・ECB・英中銀・日銀の年間政策決定会合。",
+      "desc_en": "Fed, ECB, BoE, BoJ, Bank of Canada, RBA and RBNZ rate decisions for the year.",
+      "desc_ja": "FRB・ECB・英中銀・日銀・カナダ中銀・RBA・RBNZの年間政策決定会合。",
       "name_es": "Bancos centrales",
-      "desc_es": "Decisiones de tipos de la Fed, el BCE, el Banco de Inglaterra y el Banco de Japón.",
+      "desc_es": "Decisiones de tipos de la Fed, el BCE, el Banco de Inglaterra, el Banco de Japón, el Banco de Canadá, el RBA y el RBNZ.",
       "name_tw": "全球央行",
-      "desc_tw": "美聯儲、歐央行、英國央行、日本央行全年議息決議，含點陣圖與報告場次。"
+      "desc_tw": "美聯儲、歐央行、英國、日本、加拿大、澳洲、紐西蘭央行全年議息決議，含點陣圖與報告場次。"
     },
     {
       "slug": "china-data",
@@ -69,6 +69,21 @@
       "desc_es": "Nóminas no agrícolas, IPC, PCE, PIB, ventas minoristas, ISM PMI (BLS y BEA).",
       "name_tw": "美國資料",
       "desc_tw": "非農、CPI、PCE、GDP、零售、ISM PMI，按 BLS 與 BEA 官方日程。"
+    },
+    {
+      "slug": "tech-earnings",
+      "name": "科技财报",
+      "desc": "台积电、英伟达、苹果、微软等全球科技巨头财报日，已官宣与预计窗口分开标注。",
+      "file": "data/tech-earnings.json",
+      "cat": "财经",
+      "name_en": "Tech Earnings",
+      "name_ja": "テック決算",
+      "desc_en": "Earnings dates for TSMC, NVIDIA, Apple, Microsoft and other tech giants, confirmed vs expected.",
+      "desc_ja": "TSMC・NVIDIA・Apple・Microsoftなどテック大手の決算日（確定／予定を区別）。",
+      "name_es": "Resultados tech",
+      "desc_es": "Fechas de resultados de TSMC, NVIDIA, Apple, Microsoft y otros gigantes tech, confirmado vs previsto.",
+      "name_tw": "科技財報",
+      "desc_tw": "台積電、輝達、蘋果、微軟等全球科技巨頭財報日，已官宣與預計視窗分開標註。"
     },
     {
       "slug": "nba-lakers",
