@@ -4,7 +4,7 @@
 
 **[開啟網頁版 →](https://lambda23kimi.github.io/calendar/)**
 
-![Lambda23 Calendar](assets/preview.png)
+![Lambda23 Calendar](assets/preview-tw.png)
 
 
 
