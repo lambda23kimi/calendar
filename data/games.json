@@ -7,7 +7,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PC/PS5/Xbox/Switch/Switch 2，Spike Chunsoft",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://www.danganronpa.com/pages/2x2/en/",
     "title_en": "Danganronpa 2x2 launches",
     "title_ja": "ダンガンロンパ2×2 発売",
     "note_en": "PC/PS5/Xbox/Switch/Switch 2, Spike Chunsoft",
@@ -16,7 +16,8 @@
     "note_tw": "PC/PS5/Xbox/Switch/Switch 2，Spike Chunsoft",
     "title_es": "Lanzamiento: Danganronpa 2x2",
     "note_es": "PC/PS5/Xbox/Switch/Switch 2, Spike Chunsoft",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-stranger-than-heaven",
@@ -26,7 +27,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PS5/Xbox/PC，如龙工作室新作",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://www.sega.com/news/final-stranger-than-heaven-story-trailer",
     "title_en": "Stranger Than Heaven launches",
     "title_ja": "Stranger Than Heaven 発売",
     "note_en": "PS5/Xbox/PC, new title from Ryu Ga Gotoku Studio",
@@ -35,7 +36,8 @@
     "note_tw": "PS5/Xbox/PC，如龍工作室新作",
     "title_es": "Lanzamiento: Stranger Than Heaven",
     "note_es": "PS5/Xbox/PC, nuevo título de Ryu Ga Gotoku Studio",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-ananta",
@@ -45,7 +47,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PC/PS5/移动端，网易开放世界",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://www.anantagame.com/",
     "title_en": "Ananta launches",
     "title_ja": "無限大 Ananta 発売",
     "note_en": "PC/PS5/mobile, NetEase open-world game",
@@ -54,7 +56,8 @@
     "note_tw": "PC/PS5/移動端，網易開放世界",
     "title_es": "Lanzamiento: Ananta",
     "note_es": "PC/PS5/móvil, mundo abierto de NetEase",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-titan-quest-2",
@@ -64,7 +67,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PC/PS5/Xbox，THQ Nordic",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://thqnordic.com/news/the-road-to-1-0-titan-quest-ii-unveils-its-final-campaign-chapter-endgame-systems-and-more",
     "title_en": "Titan Quest II full release",
     "title_ja": "Titan Quest II 正式版発売",
     "note_en": "PC/PS5/Xbox, THQ Nordic",
@@ -73,7 +76,8 @@
     "note_tw": "PC/PS5/Xbox，THQ Nordic",
     "title_es": "Lanzamiento: Titan Quest II (versión completa)",
     "note_es": "PC/PS5/Xbox, THQ Nordic",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-forza-horizon-6-ps5",
@@ -83,7 +87,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PS5 版登陆",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://forza.net/en-GB/forzahorizon6",
     "title_en": "Forza Horizon 6 PS5 version launches",
     "title_ja": "Forza Horizon 6 PS5版発売",
     "note_en": "PS5 version release",
@@ -92,7 +96,8 @@
     "note_tw": "PS5 版登陸",
     "title_es": "Lanzamiento: Forza Horizon 6 en PS5",
     "note_es": "Llega la versión de PS5",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-metroid-ravenous",
@@ -102,7 +107,7 @@
     "end": null,
     "status": "confirmed",
     "note": "Switch 2 独占，任天堂",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://www.nintendo.com/us/store/products/metroid-ravenous-switch-2/",
     "title_en": "Metroid Ravenous launches",
     "title_ja": "Metroid Ravenous 発売",
     "note_en": "Switch 2 exclusive, Nintendo",
@@ -111,7 +116,8 @@
     "note_tw": "Switch 2 獨佔，任天堂",
     "title_es": "Lanzamiento: Metroid Ravenous",
     "note_es": "Exclusivo de Switch 2, Nintendo",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-until-dawn-2",
@@ -121,7 +127,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PS5 独占",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://blog.playstation.com/2026/09/03/20260904-ud",
     "title_en": "Until Dawn 2 launches",
     "title_ja": "Until Dawn 2 発売",
     "note_en": "PS5 exclusive",
@@ -130,7 +136,8 @@
     "note_tw": "PS5 獨佔",
     "title_es": "Lanzamiento: Until Dawn 2",
     "note_es": "Exclusivo de PS5",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-witchbrook",
@@ -140,7 +147,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PC/PS5/Xbox/Switch/Switch 2，Chucklefish",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://store.steampowered.com/news/app/1846700/view/716793726963293218",
     "title_en": "Witchbrook launches",
     "title_ja": "Witchbrook 発売",
     "note_en": "PC/PS5/Xbox/Switch/Switch 2, Chucklefish",
@@ -149,7 +156,8 @@
     "note_tw": "PC/PS5/Xbox/Switch/Switch 2，Chucklefish",
     "title_es": "Lanzamiento: Witchbrook",
     "note_es": "PC/PS5/Xbox/Switch/Switch 2, Chucklefish",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-tropico-7",
@@ -159,7 +167,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PC/PS5/Xbox/Switch 2",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://store.steampowered.com/app/1853440",
     "title_en": "Tropico 7 launches",
     "title_ja": "トロピコ7 発売",
     "note_en": "PC/PS5/Xbox/Switch 2",
@@ -168,7 +176,8 @@
     "note_tw": "PC/PS5/Xbox/Switch 2",
     "title_es": "Lanzamiento: Tropico 7",
     "note_es": "PC/PS5/Xbox/Switch 2",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-metro-2039",
@@ -178,7 +187,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PC/PS5/Xbox，4A Games",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://www.deepsilver.com/games/metro2039",
     "title_en": "Metro 2039 launches",
     "title_ja": "Metro 2039 発売",
     "note_en": "PC/PS5/Xbox, 4A Games",
@@ -187,7 +196,8 @@
     "note_tw": "PC/PS5/Xbox，4A Games",
     "title_es": "Lanzamiento: Metro 2039",
     "note_es": "PC/PS5/Xbox, 4A Games",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-tomb-raider-atlantis",
@@ -197,7 +207,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PC/PS5/Xbox/Switch 2，Crystal Dynamics",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://www.tombraider.com/news/video-games/pre-orders-are-open-for-tomb-raider-legacy-of-atlantis",
     "title_en": "Tomb Raider: Legacy of Atlantis launches",
     "title_ja": "Tomb Raider: Legacy of Atlantis 発売",
     "note_en": "PC/PS5/Xbox/Switch 2, Crystal Dynamics",
@@ -206,7 +216,8 @@
     "note_tw": "PC/PS5/Xbox/Switch 2，Crystal Dynamics",
     "title_es": "Lanzamiento: Tomb Raider: Legacy of Atlantis",
     "note_es": "PC/PS5/Xbox/Switch 2, Crystal Dynamics",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-persona-4-revival",
@@ -216,7 +227,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PC/PS5/Xbox，Atlus 重制（Switch 2 版 5 月）",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://www.xbox.com/en-IE/games/store/persona-4-revival/9N0D1SHFFK31",
     "title_en": "Persona 4 Revival launches",
     "title_ja": "ペルソナ4 Revival 発売",
     "note_en": "PC/PS5/Xbox, Atlus remake (Switch 2 version in May)",
@@ -225,7 +236,8 @@
     "note_tw": "PC/PS5/Xbox，Atlus 重製（Switch 2 版 5 月）",
     "title_es": "Lanzamiento: Persona 4 Revival",
     "note_es": "PC/PS5/Xbox, remake de Atlus (versión de Switch 2 en mayo)",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-fable",
@@ -235,7 +247,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PC/PS5/Xbox，Playground 重启作",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://www.xbox.com/en-US/games/fable",
     "title_en": "Fable launches",
     "title_ja": "Fable 発売",
     "note_en": "PC/PS5/Xbox, Playground reboot",
@@ -244,7 +256,8 @@
     "note_tw": "PC/PS5/Xbox，Playground 重啟作",
     "title_es": "Lanzamiento: Fable",
     "note_es": "PC/PS5/Xbox, reinicio de Playground",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-warhammer-dark-heresy",
@@ -254,7 +267,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PC/PS5/Xbox，Owlcat",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://store.steampowered.com/news/app/3710600/view/448834719639932116",
     "title_en": "Warhammer 40,000: Dark Heresy launches",
     "title_ja": "Warhammer 40,000: Dark Heresy 発売",
     "note_en": "PC/PS5/Xbox, Owlcat",
@@ -263,7 +276,8 @@
     "note_tw": "PC/PS5/Xbox，Owlcat",
     "title_es": "Lanzamiento: Warhammer 40,000: Dark Heresy",
     "note_es": "PC/PS5/Xbox, Owlcat",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-kirby-world-beyond",
@@ -273,7 +287,7 @@
     "end": null,
     "status": "confirmed",
     "note": "Switch 2，任天堂",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-125703/",
     "title_en": "Kirby and the World Beyond launches",
     "title_ja": "Kirby and the World Beyond 発売",
     "note_en": "Switch 2, Nintendo",
@@ -282,7 +296,8 @@
     "note_tw": "Switch 2，任天堂",
     "title_es": "Lanzamiento: Kirby and the World Beyond",
     "note_es": "Switch 2, Nintendo",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-gundam-rogue-orbit",
@@ -292,7 +307,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PC/PS5/Xbox",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://www.bandainamcoent.com/games/gundam-rogue-orbit",
     "title_en": "Gundam Rogue Orbit launches",
     "title_ja": "Gundam Rogue Orbit 発売",
     "note_en": "PC/PS5/Xbox",
@@ -301,7 +316,8 @@
     "note_tw": "PC/PS5/Xbox",
     "title_es": "Lanzamiento: Gundam Rogue Orbit",
     "note_es": "PC/PS5/Xbox",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-duskbloods",
@@ -311,7 +327,7 @@
     "end": null,
     "status": "confirmed",
     "note": "Switch 2 独占，FromSoftware",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://www.fromsoftware.jp/ww/pressrelease/20261211_theduskbloods_releasedate.html",
     "title_en": "The Duskbloods launches",
     "title_ja": "The Duskbloods 発売",
     "note_en": "Switch 2 exclusive, FromSoftware",
@@ -320,7 +336,8 @@
     "note_tw": "Switch 2 獨佔，FromSoftware",
     "title_es": "Lanzamiento: The Duskbloods",
     "note_es": "Exclusivo de Switch 2, FromSoftware",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-spyro-realm-beyond",
@@ -330,7 +347,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PC/PS5/Xbox/Switch 2",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://blog.activision.com/spyro/2026/12/spyro-a-realm-beyond-launch-announcement",
     "title_en": "Spyro: A Realm Beyond launches",
     "title_ja": "Spyro: A Realm Beyond 発売",
     "note_en": "PC/PS5/Xbox/Switch 2",
@@ -339,7 +356,8 @@
     "note_tw": "PC/PS5/Xbox/Switch 2",
     "title_es": "Lanzamiento: Spyro: A Realm Beyond",
     "note_es": "PC/PS5/Xbox/Switch 2",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-exodus",
@@ -349,7 +367,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PC/PS5/Xbox，Archetype 科幻 RPG",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://www.exodusgame.com/en-US/news/exodus-launches-april-7-2027-official-release-date-trailer",
     "title_en": "Exodus launches",
     "title_ja": "Exodus 発売",
     "note_en": "PC/PS5/Xbox, Archetype sci-fi RPG",
@@ -358,7 +376,8 @@
     "note_tw": "PC/PS5/Xbox，Archetype 科幻 RPG",
     "title_es": "Lanzamiento: Exodus",
     "note_es": "PC/PS5/Xbox, RPG de ciencia ficción de Archetype",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-ff7-revelation",
@@ -368,7 +387,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PC/PS5/Xbox/Switch 2，重制三部曲终章",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://na.finalfantasy.com/en/news/1002840/",
     "title_en": "Final Fantasy VII Revelation launches",
     "title_ja": "ファイナルファンタジーVII Revelation 発売",
     "note_en": "PC/PS5/Xbox/Switch 2, finale of the remake trilogy",
@@ -377,7 +396,8 @@
     "note_tw": "PC/PS5/Xbox/Switch 2，重製三部曲終章",
     "title_es": "Lanzamiento: Final Fantasy VII Revelation",
     "note_es": "PC/PS5/Xbox/Switch 2, cierre de la trilogía remake",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-injustice-3",
@@ -387,7 +407,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PC/PS5/Xbox/Switch 2",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://warnerbrosgames.com/article/warner-bros-games-announces-injustice-3",
     "title_en": "Injustice 3 launches",
     "title_ja": "インジャスティス3 発売",
     "note_en": "PC/PS5/Xbox/Switch 2",
@@ -396,7 +416,8 @@
     "note_tw": "PC/PS5/Xbox/Switch 2",
     "title_es": "Lanzamiento: Injustice 3",
     "note_es": "PC/PS5/Xbox/Switch 2",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-lords-fallen-2",
@@ -406,7 +427,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PC/PS5/Xbox",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://press.plaion.com/Lords-of-the-Fallen-II-Rocks-The-Game-Awards-with-Hard-Hitting-New-Tra",
     "title_en": "Lords of the Fallen 2 launches",
     "title_ja": "Lords of the Fallen 2 発売",
     "note_en": "PC/PS5/Xbox",
@@ -415,7 +436,8 @@
     "note_tw": "PC/PS5/Xbox",
     "title_es": "Lanzamiento: Lords of the Fallen 2",
     "note_es": "PC/PS5/Xbox",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-god-of-war-laufey",
@@ -425,7 +447,7 @@
     "end": null,
     "status": "confirmed",
     "note": "PS5 独占，Santa Monica",
-    "src": "https://outsidergaming.com/video-games-2027-release-dates/",
+    "src": "https://www.playstation.com/en-pl/games/god-of-war-laufey/",
     "title_en": "God of War Laufey launches",
     "title_ja": "ゴッド・オブ・ウォー Laufey 発売",
     "note_en": "PS5 exclusive, Santa Monica Studio",
@@ -434,7 +456,8 @@
     "note_tw": "PS5 獨佔，Santa Monica",
     "title_es": "Lanzamiento: God of War Laufey",
     "note_es": "Exclusivo de PS5, Santa Monica",
-    "rev": 1
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "game-simpsons-hit-run",
