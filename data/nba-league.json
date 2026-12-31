@@ -15,7 +15,8 @@
     "title_tw": "NBA 巴黎賽：鵜鶘 vs 馬刺",
     "note_tw": "巴黎 Accor Arena 常規賽，歐洲兩連戰第一場。",
     "title_es": "NBA París: Pelicans vs Spurs",
-    "note_es": "Partido de temporada regular en el Accor Arena de París, primero de los dos en Europa."
+    "note_es": "Partido de temporada regular en el Accor Arena de París, primero de los dos en Europa.",
+    "rev": 1
   },
   {
     "id": "nba-manchester-2027",
@@ -33,7 +34,8 @@
     "title_tw": "NBA 曼徹斯特賽：鵜鶘 vs 馬刺",
     "note_tw": "曼徹斯特 Co-op Live 常規賽，歐洲兩連戰第二場。",
     "title_es": "NBA Mánchester: Pelicans vs Spurs",
-    "note_es": "Partido de temporada regular en el Co-op Live de Mánchester, segundo de los dos en Europa."
+    "note_es": "Partido de temporada regular en el Co-op Live de Mánchester, segundo de los dos en Europa.",
+    "rev": 1
   },
   {
     "id": "nba-mlk-2027",
@@ -51,7 +53,8 @@
     "title_tw": "NBA 馬丁·路德·金日焦點戰",
     "note_tw": "MLK Day 四場全美直播焦點戰。",
     "title_es": "NBA: partidos del Día de Martin Luther King",
-    "note_es": "Cuatro partidos destacados televisados a nivel nacional en el MLK Day."
+    "note_es": "Cuatro partidos destacados televisados a nivel nacional en el MLK Day.",
+    "rev": 1
   },
   {
     "id": "nba-rivals-week-2027",
@@ -69,7 +72,8 @@
     "title_tw": "NBA 宿敵周",
     "note_tw": "AWS NBA Rivals Week，五晚 12 場宿敵對決。",
     "title_es": "NBA Rivals Week",
-    "note_es": "AWS NBA Rivals Week: 12 duelos de rivalidad en cinco noches."
+    "note_es": "AWS NBA Rivals Week: 12 duelos de rivalidad en cinco noches.",
+    "rev": 1
   },
   {
     "id": "nba-trade-deadline-2027",
@@ -87,7 +91,8 @@
     "title_tw": "NBA 交易截止日",
     "note_tw": "美東下午 3 點截止，季後賽衝刺前最後補強視窗。",
     "title_es": "NBA: cierre del mercado de traspasos",
-    "note_es": "Cierre a las 15:00 (hora del Este); última ventana para reforzarse antes de los playoffs."
+    "note_es": "Cierre a las 15:00 (hora del Este); última ventana para reforzarse antes de los playoffs.",
+    "rev": 1
   },
   {
     "id": "nba-allstar-2027",
@@ -105,7 +110,8 @@
     "title_tw": "NBA 全明星週末（鳳凰城）",
     "note_tw": "第 76 屆全明星，鳳凰城；週五新秀賽、週六單項賽、週日正賽。",
     "title_es": "NBA All-Star Weekend (Phoenix)",
-    "note_es": "76.º All-Star en Phoenix: Rising Stars el viernes, concursos el sábado y partido principal el domingo."
+    "note_es": "76.º All-Star en Phoenix: Rising Stars el viernes, concursos el sábado y partido principal el domingo.",
+    "rev": 1
   },
   {
     "id": "nba-regular-end-2027",
@@ -123,7 +129,8 @@
     "title_tw": "NBA 常規賽收官日",
     "note_tw": "30 隊全部出戰，季後賽與附加賽席位落定。",
     "title_es": "NBA: último día de la temporada regular",
-    "note_es": "Juegan los 30 equipos; se deciden los puestos de playoffs y play-in."
+    "note_es": "Juegan los 30 equipos; se deciden los puestos de playoffs y play-in.",
+    "rev": 1
   },
   {
     "id": "nba-playin-2027",
@@ -141,7 +148,8 @@
     "title_tw": "NBA 附加賽",
     "note_tw": "東西部 7–10 名爭奪最後兩個季後賽席位。",
     "title_es": "NBA Play-In",
-    "note_es": "Los clasificados del 7.º al 10.º de cada conferencia se juegan los dos últimos puestos de playoffs."
+    "note_es": "Los clasificados del 7.º al 10.º de cada conferencia se juegan los dos últimos puestos de playoffs.",
+    "rev": 1
   },
   {
     "id": "nba-playoffs-2027",
@@ -159,7 +167,8 @@
     "title_tw": "NBA 季後賽開打",
     "note_tw": "首輪開打，四輪七場四勝制。",
     "title_es": "NBA: comienzan los playoffs",
-    "note_es": "Arranca la primera ronda; cuatro rondas al mejor de siete."
+    "note_es": "Arranca la primera ronda; cuatro rondas al mejor de siete.",
+    "rev": 1
   },
   {
     "id": "nba-lottery-2027",
@@ -177,7 +186,9 @@
     "title_tw": "NBA 選秀抽籤（預計）",
     "note_tw": "預計 5 月中旬芝加哥舉行，官方未公佈具體日期，按往年視窗預計。",
     "title_es": "NBA: lotería del draft (prevista)",
-    "note_es": "Prevista para mediados de mayo en Chicago; fecha oficial sin anunciar, estimada por años anteriores."
+    "note_es": "Prevista para mediados de mayo en Chicago; fecha oficial sin anunciar, estimada por años anteriores.",
+    "rev": 1,
+    "review_by": "2027-04-17"
   },
   {
     "id": "nba-finals-2027",
@@ -195,7 +206,9 @@
     "title_tw": "NBA 總決賽（預計 6 月上旬開打）",
     "note_tw": "官方只確認 2027 年 6 月；按季後賽長度預計 G1 在 6 月 2–3 日，搶七最晚約 6 月 20 日。",
     "title_es": "NBA Finals (inicio previsto a principios de junio)",
-    "note_es": "Oficialmente solo se confirma junio de 2027; según la duración de los playoffs, el primer partido sería el 2-3 de junio y un séptimo, hacia el 20 de junio como máximo."
+    "note_es": "Oficialmente solo se confirma junio de 2027; según la duración de los playoffs, el primer partido sería el 2-3 de junio y un séptimo, hacia el 20 de junio como máximo.",
+    "rev": 1,
+    "review_by": "2027-05-03"
   },
   {
     "id": "nba-draft-2027",
@@ -213,7 +226,9 @@
     "title_tw": "NBA 選秀大會（預計）",
     "note_tw": "官方未公佈日期，預計 6 月下旬兩晚、紐約布魯克林 Barclays Center，按往年視窗預計。",
     "title_es": "NBA Draft (previsto)",
-    "note_es": "Fecha oficial sin anunciar; previsto en dos noches a finales de junio en el Barclays Center de Brooklyn, Nueva York, según años anteriores."
+    "note_es": "Fecha oficial sin anunciar; previsto en dos noches a finales de junio en el Barclays Center de Brooklyn, Nueva York, según años anteriores.",
+    "rev": 1,
+    "review_by": "2027-05-24"
   },
   {
     "id": "nba-freeagency-2027",
@@ -231,7 +246,9 @@
     "title_tw": "NBA 自由市場開啟（預計）",
     "note_tw": "按聯盟慣例預計 7 月 1 日美東傍晚 6 點開啟談判。",
     "title_es": "NBA: apertura de la agencia libre (prevista)",
-    "note_es": "Según la costumbre de la liga, las negociaciones se abrirían el 1 de julio a las 18:00 (hora del Este)."
+    "note_es": "Según la costumbre de la liga, las negociaciones se abrirían el 1 de julio a las 18:00 (hora del Este).",
+    "rev": 1,
+    "review_by": "2027-06-01"
   },
   {
     "id": "nba-summerleague-2027",
@@ -249,7 +266,9 @@
     "title_tw": "NBA 拉斯維加斯夏季聯賽（預計）",
     "note_tw": "預計 7 月中旬約 11 天，UNLV 托馬斯-馬克中心，官方未公佈日期。",
     "title_es": "NBA Summer League de Las Vegas (prevista)",
-    "note_es": "Prevista para mediados de julio, unos 11 días, en el Thomas & Mack Center de la UNLV; fecha oficial sin anunciar."
+    "note_es": "Prevista para mediados de julio, unos 11 días, en el Thomas & Mack Center de la UNLV; fecha oficial sin anunciar.",
+    "rev": 1,
+    "review_by": "2027-06-08"
   },
   {
     "id": "nba-opening-2027",
@@ -267,7 +286,9 @@
     "title_tw": "NBA 2027-28 賽季揭幕夜（預計）",
     "note_tw": "賽程預計 2027 年 8 月中旬公佈；按往年慣例揭幕夜在 10 月第三個週二。",
     "title_es": "NBA: noche inaugural 2027-28 (prevista)",
-    "note_es": "El calendario se publicaría a mediados de agosto de 2027; la noche inaugural suele ser el tercer martes de octubre."
+    "note_es": "El calendario se publicaría a mediados de agosto de 2027; la noche inaugural suele ser el tercer martes de octubre.",
+    "rev": 1,
+    "review_by": "2027-09-19"
   },
   {
     "id": "nba-christmas-2027",
@@ -285,6 +306,8 @@
     "title_tw": "NBA 聖誕大戰",
     "note_tw": "每年固定聖誕節五場全美直播，對陣待 2027-28 賽程公佈。",
     "title_es": "NBA: partidos de Navidad",
-    "note_es": "Cinco partidos televisados a nivel nacional cada Navidad; cruces pendientes del calendario 2027-28."
+    "note_es": "Cinco partidos televisados a nivel nacional cada Navidad; cruces pendientes del calendario 2027-28.",
+    "rev": 1,
+    "review_by": "2027-11-25"
   }
 ]
