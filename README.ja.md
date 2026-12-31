@@ -2,6 +2,11 @@
 
 [English](README.md) | [简体中文](README.zh.md) | [繁體中文](README.zh-TW.md) | **日本語** | [Español](README.es.md)
 
+**[ウェブ版を開く →](https://lambda23kimi.github.io/calendar/)**
+
+![Lambda23 Calendar](assets/preview.png)
+
+
 
 気になる予定を、先にカレンダーへ。
 
