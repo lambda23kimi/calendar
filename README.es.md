@@ -4,7 +4,7 @@
 
 **[Abrir la versión web →](https://lambda23kimi.github.io/calendar/)**
 
-![Lambda23 Calendar](assets/preview.png)
+![Lambda23 Calendar](assets/preview-es.png)
 
 
 Pon en tu calendario, con antelación, las cosas que te importan.
