@@ -15,7 +15,8 @@
     "title_tw": "湖人 @ 公牛",
     "note_tw": "客場 · United Center（Chicago）",
     "title_es": "Lakers @ Bulls",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Bulls."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Bulls.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270103-at-tor",
@@ -33,7 +34,8 @@
     "title_tw": "湖人 @ 猛龍",
     "note_tw": "客場 · Scotiabank Arena（Toronto）",
     "title_es": "Lakers @ Raptors",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Raptors."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Raptors.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270105-at-wsh",
@@ -51,7 +53,8 @@
     "title_tw": "湖人 @ 奇才",
     "note_tw": "客場 · Capital One Arena（Washington）",
     "title_es": "Lakers @ Wizards",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Wizards."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Wizards.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270107-vs-bos",
@@ -69,7 +72,8 @@
     "title_tw": "湖人 vs 凱爾特人",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Celtics",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Celtics."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Celtics.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270108-vs-det",
@@ -87,7 +91,8 @@
     "title_tw": "湖人 vs 活塞",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Pistons",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Pistons."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Pistons.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270111-at-lac",
@@ -105,7 +110,8 @@
     "title_tw": "湖人 @ 快船",
     "note_tw": "客場 · Intuit Dome（Inglewood）",
     "title_es": "Lakers @ Clippers",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Clippers."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Clippers.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270113-at-por",
@@ -123,7 +129,8 @@
     "title_tw": "湖人 @ 開拓者",
     "note_tw": "客場 · Moda Center（Portland）",
     "title_es": "Lakers @ Trail Blazers",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Trail Blazers."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Trail Blazers.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270114-vs-orl",
@@ -141,7 +148,8 @@
     "title_tw": "湖人 vs 魔術",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Magic",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Magic."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Magic.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270117-vs-mil",
@@ -159,7 +167,8 @@
     "title_tw": "湖人 vs 雄鹿",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Bucks",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Bucks."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Bucks.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270119-at-sac",
@@ -177,7 +186,8 @@
     "title_tw": "湖人 @ 國王",
     "note_tw": "客場 · Golden 1 Center（Sacramento）",
     "title_es": "Lakers @ Kings",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Kings."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Kings.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270121-at-gs",
@@ -195,7 +205,8 @@
     "title_tw": "湖人 @ 勇士",
     "note_tw": "客場 · Chase Center（San Francisco）",
     "title_es": "Lakers @ Warriors",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Warriors."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Warriors.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270122-vs-sac",
@@ -213,7 +224,8 @@
     "title_tw": "湖人 vs 國王",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Kings",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Kings."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Kings.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270124-vs-wsh",
@@ -231,7 +243,8 @@
     "title_tw": "湖人 vs 奇才",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Wizards",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Wizards."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Wizards.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270126-vs-okc",
@@ -249,7 +262,8 @@
     "title_tw": "湖人 vs 雷霆",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Thunder",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Thunder."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Thunder.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270128-at-ind",
@@ -267,7 +281,8 @@
     "title_tw": "湖人 @ 步行者",
     "note_tw": "客場 · Gainbridge Fieldhouse（Indianapolis）",
     "title_es": "Lakers @ Pacers",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Pacers."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Pacers.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270130-at-ny",
@@ -285,7 +300,8 @@
     "title_tw": "湖人 @ 尼克斯",
     "note_tw": "客場 · Madison Square Garden（New York）",
     "title_es": "Lakers @ Knicks",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Knicks."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Knicks.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270131-at-cha",
@@ -303,7 +319,8 @@
     "title_tw": "湖人 @ 黃蜂",
     "note_tw": "客場 · Spectrum Center（Charlotte）",
     "title_es": "Lakers @ Hornets",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Hornets."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Hornets.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270202-at-bos",
@@ -321,7 +338,8 @@
     "title_tw": "湖人 @ 凱爾特人",
     "note_tw": "客場 · TD Garden（Boston）",
     "title_es": "Lakers @ Celtics",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Celtics."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Celtics.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270204-at-bkn",
@@ -339,7 +357,8 @@
     "title_tw": "湖人 @ 籃網",
     "note_tw": "客場 · Barclays Center（Brooklyn）",
     "title_es": "Lakers @ Nets",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Nets."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Nets.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270206-at-sa",
@@ -357,7 +376,8 @@
     "title_tw": "湖人 @ 馬刺",
     "note_tw": "客場 · Frost Bank Center（San Antonio）",
     "title_es": "Lakers @ Spurs",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Spurs."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Spurs.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270208-at-phx",
@@ -375,7 +395,8 @@
     "title_tw": "湖人 @ 太陽",
     "note_tw": "客場 · Mortgage Matchup Center（Phoenix）",
     "title_es": "Lakers @ Suns",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Suns."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Suns.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270210-vs-lac",
@@ -393,7 +414,8 @@
     "title_tw": "湖人 vs 快船",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Clippers",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Clippers."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Clippers.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270212-vs-den",
@@ -411,7 +433,8 @@
     "title_tw": "湖人 vs 掘金",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Nuggets",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Nuggets."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Nuggets.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270216-vs-chi",
@@ -429,7 +452,8 @@
     "title_tw": "湖人 vs 公牛",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Bulls",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Bulls."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Bulls.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270218-vs-hou",
@@ -447,7 +471,8 @@
     "title_tw": "湖人 vs 火箭",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Rockets",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Rockets."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Rockets.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270226-at-den",
@@ -465,7 +490,8 @@
     "title_tw": "湖人 @ 掘金",
     "note_tw": "客場 · Ball Arena（Denver）",
     "title_es": "Lakers @ Nuggets",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Nuggets."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Nuggets.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270228-at-dal",
@@ -483,7 +509,8 @@
     "title_tw": "湖人 @ 獨行俠",
     "note_tw": "客場 · American Airlines Center（Dallas）",
     "title_es": "Lakers @ Mavericks",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Mavericks."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Mavericks.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270302-at-orl",
@@ -501,7 +528,8 @@
     "title_tw": "湖人 @ 魔術",
     "note_tw": "客場 · Kia Center（Orlando）",
     "title_es": "Lakers @ Magic",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Magic."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Magic.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270304-at-phi",
@@ -519,7 +547,8 @@
     "title_tw": "湖人 @ 76人",
     "note_tw": "客場 · Xfinity Mobile Arena（Philadelphia）",
     "title_es": "Lakers @ 76ers",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante 76ers."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante 76ers.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270306-vs-okc",
@@ -537,7 +566,8 @@
     "title_tw": "湖人 vs 雷霆",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Thunder",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Thunder."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Thunder.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270307-vs-bkn",
@@ -555,7 +585,8 @@
     "title_tw": "湖人 vs 籃網",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Nets",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Nets."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Nets.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270311-vs-ny",
@@ -573,7 +604,8 @@
     "title_tw": "湖人 vs 尼克斯",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Knicks",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Knicks."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Knicks.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270312-vs-cle",
@@ -591,7 +623,8 @@
     "title_tw": "湖人 vs 騎士",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Cavaliers",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Cavaliers."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Cavaliers.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270314-vs-gs",
@@ -609,7 +642,8 @@
     "title_tw": "湖人 vs 勇士",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Warriors",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Warriors."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Warriors.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270316-at-por",
@@ -627,7 +661,8 @@
     "title_tw": "湖人 @ 開拓者",
     "note_tw": "客場 · Moda Center（Portland）",
     "title_es": "Lakers @ Trail Blazers",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Trail Blazers."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Trail Blazers.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270317-vs-phx",
@@ -645,7 +680,8 @@
     "title_tw": "湖人 vs 太陽",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Suns",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Suns."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Suns.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270319-vs-atl",
@@ -663,7 +699,8 @@
     "title_tw": "湖人 vs 老鷹",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Hawks",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Hawks."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Hawks.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270321-vs-dal",
@@ -681,7 +718,8 @@
     "title_tw": "湖人 vs 獨行俠",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Mavericks",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Mavericks."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Mavericks.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270323-at-mia",
@@ -699,7 +737,8 @@
     "title_tw": "湖人 @ 熱火",
     "note_tw": "客場 · Kaseya Center（Miami）",
     "title_es": "Lakers @ Heat",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Heat."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Heat.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270325-at-cle",
@@ -717,7 +756,8 @@
     "title_tw": "湖人 @ 騎士",
     "note_tw": "客場 · Rocket Arena（Cleveland）",
     "title_es": "Lakers @ Cavaliers",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Cavaliers."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Cavaliers.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270328-at-hou",
@@ -735,7 +775,8 @@
     "title_tw": "湖人 @ 火箭",
     "note_tw": "客場 · Toyota Center (Houston)（Houston）",
     "title_es": "Lakers @ Rockets",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Rockets."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Rockets.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270330-at-mem",
@@ -753,7 +794,8 @@
     "title_tw": "湖人 @ 灰熊",
     "note_tw": "客場 · FedExForum（Memphis）",
     "title_es": "Lakers @ Grizzlies",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Grizzlies."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Grizzlies.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270401-at-okc",
@@ -771,7 +813,8 @@
     "title_tw": "湖人 @ 雷霆",
     "note_tw": "客場 · Paycom Center（Oklahoma City）",
     "title_es": "Lakers @ Thunder",
-    "note_es": "Temporada regular de la NBA. Lakers de visita ante Thunder."
+    "note_es": "Temporada regular de la NBA. Lakers de visita ante Thunder.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270404-vs-sa",
@@ -789,7 +832,8 @@
     "title_tw": "湖人 vs 馬刺",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Spurs",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Spurs."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Spurs.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270406-vs-dal",
@@ -807,7 +851,8 @@
     "title_tw": "湖人 vs 獨行俠",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Mavericks",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Mavericks."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Mavericks.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270407-vs-min",
@@ -825,7 +870,8 @@
     "title_tw": "湖人 vs 森林狼",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Timberwolves",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Timberwolves."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Timberwolves.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270409-vs-min",
@@ -843,7 +889,8 @@
     "title_tw": "湖人 vs 森林狼",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Timberwolves",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Timberwolves."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Timberwolves.",
+    "rev": 1
   },
   {
     "id": "nba-lal-20270411-vs-phx",
@@ -861,6 +908,7 @@
     "title_tw": "湖人 vs 太陽",
     "note_tw": "主場 · crypto.com Arena（Los Angeles）",
     "title_es": "Lakers vs Suns",
-    "note_es": "Temporada regular de la NBA. Lakers en casa contra Suns."
+    "note_es": "Temporada regular de la NBA. Lakers en casa contra Suns.",
+    "rev": 1
   }
 ]
