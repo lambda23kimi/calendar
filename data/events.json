@@ -151,7 +151,7 @@
     "bank": null,
     "status": "expected",
     "note": "两会前定调全年目标与政策基调的会议。窗口为按历年节奏预计。",
-    "src": null,
+    "src": "https://www.miit.gov.cn/xwfb/szyw/art/2025/art_b998b5407ab84d6ea96be6eab3f67872.html",
     "major": true,
     "brief": null,
     "title_en": "Politburo meeting (Govt Work Report)",
@@ -162,8 +162,9 @@
     "note_tw": "兩會前定調全年目標與政策基調的會議。視窗為按歷年節奏預計。",
     "title_es": "Politburó: debate del informe de gobierno",
     "note_es": "Reunión previa a las Dos Sesiones que fija objetivos y tono de política del año. Ventana estimada según años anteriores.",
-    "rev": 1,
-    "review_by": "2027-01-23"
+    "rev": 2,
+    "review_by": "2027-01-23",
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "cn-27890b1c",
@@ -175,7 +176,7 @@
     "bank": null,
     "status": "expected",
     "note": "周年本身不是事件，是观察窗口：各方表态、停火与制裁安排、油价与赔率异动都集中在这前后。",
-    "src": null,
+    "src": "https://english.news.cn/20260301/b6ca336809e546918074949c54f49068/c.html",
     "major": true,
     "brief": "这是什么：周年日本身不会发生什么，它是一个观察窗口——各方习惯借周年做表态、亮立场，停火与制裁安排也常以周年为节点复盘或到期。\n为什么重要：截至 2026 年底，Polymarket 伊朗停火赔率在 95% 上下，市场定价的是「停火维持」。周年窗口的价值在于验证这个定价：表态是降温还是升温，直接牵动油价、黄金和航运保险费率。\n看什么信号：①各方周年表态的措辞强度；②停火/制裁安排有没有到期或续期消息；③油价与停火赔率在窗口前后的异动。\n我们的预判：停火维持是大概率（与市场 95% 上下的定价一致），周年窗口以表态为主、实质动作概率低；若赔率或油价先异动，就是预判被挑战的信号。预判留档，事后复盘对错。\n情景：表态克制→风险溢价继续消退；言辞升级但无行动→油价短暂冲高；出现实质动作→重新定价，黄金与原油首当其冲。\n事后解读（窗口过后更新）：各方实际说了什么、做了什么，油价与赔率怎么反应的，停火定价被验证还是被推翻。\n（样例，数据截至 2026-12-30。）",
     "title_en": "One year since US-Israel war on Iran began",
@@ -190,8 +191,9 @@
     "title_es": "Primer aniversario de la guerra EE. UU.-Israel contra Irán",
     "note_es": "El aniversario en sí no es el evento, sino una ventana de observación: declaraciones, alto el fuego y sanciones, y movimientos del petróleo y las cuotas se concentran en torno a esta fecha.",
     "brief_es": "Qué es: el aniversario en sí no trae un hecho; es una ventana de observación. Las partes suelen aprovecharlo para declarar posiciones, y los acuerdos de alto el fuego y sanciones a menudo se revisan o vencen en torno a esta fecha.\nPor qué importa: a finales de 2026, las cuotas de alto el fuego en Irán en Polymarket rondaban el 95 %: el mercado cotiza que el alto el fuego se mantiene. El valor de la ventana es verificar ese precio: si el tono se enfría o se calienta, mueve petróleo, oro y seguros marítimos.\nSeñales a vigilar: ① intensidad de las declaraciones de aniversario; ② novedades sobre vencimiento o renovación del alto el fuego y las sanciones; ③ movimientos del petróleo y de las cuotas antes y después de la ventana.\nNuestra previsión: el alto el fuego se mantiene con alta probabilidad (en línea con el ~95 % del mercado); la ventana será sobre todo declarativa, con baja probabilidad de acciones sustantivas. Si las cuotas o el petróleo se mueven antes, es señal de que la previsión está en duda. Previsión registrada para revisarla después.\nEscenarios: declaraciones contenidas → la prima de riesgo sigue disipándose; retórica dura sin acciones → repunte breve del petróleo; acción sustantiva → recotización, con oro y crudo en primera línea.\nLectura posterior (se actualiza tras la ventana): qué dijeron e hicieron realmente las partes, cómo reaccionaron petróleo y cuotas, y si el precio del alto el fuego quedó validado o refutado.\n(Ejemplo, datos a 30-12-2026.)",
-    "rev": 1,
-    "review_by": "2027-01-29"
+    "rev": 2,
+    "review_by": "2027-01-29",
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "cn-fc60ad43",
@@ -203,7 +205,7 @@
     "bank": null,
     "status": "expected",
     "note": "政府工作报告公布全年增长目标、赤字率与重点任务。开幕日为预计，待官宣。",
-    "src": null,
+    "src": "https://www.gov.cn/yaowen/liebiao/202512/content_7052899.htm",
     "major": true,
     "brief": "这是什么：政府工作报告公布全年增长目标、赤字率、专项债规模和重点任务。\n为什么重要：这是中国全年政策的总开关。目标定多高，决定后面财政和货币要出多少力；赤字率和专项债数字，直接对应基建、地方债和相关行业的订单预期。\n看什么信号：①增长目标是单值还是区间；②赤字率与专项债规模比上年多多少；③报告里新出现的提法和排在前面的任务。\n我们的预判：目标大概率以区间形式给出、赤字率温和扩张，重心在结构而非强刺激；若出现单值高目标或赤字大幅扩张，就是超预期信号。预判留档，事后复盘对错。\n情景：目标积极+赤字扩张→稳增长加码；目标务实+赤字平稳→重结构轻刺激；出现新提法→往往是未来一年的政策主线。\n事后解读（报告发布后更新）：目标与数字实际定了多少、与预期差在哪、哪些提法是新的、后续政策怎么跟。\n（样例，日期为预计。）",
     "title_en": "China's Two Sessions",
@@ -218,8 +220,9 @@
     "title_es": "Dos Sesiones (China)",
     "note_es": "El informe de gobierno fija el objetivo de crecimiento, el déficit y las tareas prioritarias del año. Fecha de apertura estimada, pendiente de anuncio oficial.",
     "brief_es": "Qué es: el informe de gobierno anuncia el objetivo de crecimiento anual, la tasa de déficit, el volumen de bonos especiales y las tareas prioritarias.\nPor qué importa: es el interruptor general de la política china del año. Cuanto más alto el objetivo, más esfuerzo fiscal y monetario hará falta; déficit y bonos especiales se traducen directamente en expectativas de pedidos para infraestructura, deuda local y sectores afines.\nSeñales a vigilar: ① si el objetivo de crecimiento es un valor único o un rango; ② cuánto suben déficit y bonos especiales frente al año anterior; ③ formulaciones nuevas y tareas que aparecen primero en el informe.\nNuestra previsión: objetivo probablemente en rango y expansión moderada del déficit, con foco en estructura más que en estímulo fuerte; un objetivo único alto o una expansión grande del déficit sería señal por encima de lo esperado. Previsión registrada para revisarla después.\nEscenarios: objetivo ambicioso + más déficit → más apoyo al crecimiento; objetivo pragmático + déficit estable → estructura antes que estímulo; formulación nueva → suele ser la línea de política del año siguiente.\nLectura posterior (se actualiza tras el informe): qué cifras se fijaron realmente, en qué difirieron de lo esperado, qué formulaciones son nuevas y cómo sigue la política.\n(Ejemplo, fecha estimada.)",
-    "rev": 1,
-    "review_by": "2027-02-02"
+    "rev": 2,
+    "review_by": "2027-02-02",
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "fed-2027-03-17",
@@ -323,7 +326,7 @@
     "bank": null,
     "status": "expected",
     "note": "看对货币政策取向与流动性的表述变化。窗口为预计。",
-    "src": null,
+    "src": "https://www.pbc.gov.cn/en/3688229/3688311/3688329/2026040313532678421/index.html",
     "major": false,
     "brief": null,
     "title_en": "PBOC Monetary Policy Committee Q1 meeting",
@@ -334,8 +337,9 @@
     "note_tw": "看對貨幣政策取向與流動性的表述變化。視窗為預計。",
     "title_es": "Comité de Política Monetaria del PBoC (1T)",
     "note_es": "Atención a los cambios de tono sobre política monetaria y liquidez. Ventana estimada.",
-    "rev": 1,
-    "review_by": "2027-02-20"
+    "rev": 2,
+    "review_by": "2027-02-20",
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "cn-d26d61f8",
@@ -393,7 +397,7 @@
     "bank": null,
     "status": "expected",
     "note": "年中政策微调的第一个观察点，看是否加码稳增长。窗口为预计。",
-    "src": null,
+    "src": "https://www.court.gov.cn/zixun/xiangqing/498591.html",
     "major": true,
     "brief": null,
     "title_en": "April Politburo meeting (economy)",
@@ -404,8 +408,9 @@
     "note_tw": "年中政策微調的第一個觀察點，看是否加碼穩增長。視窗為預計。",
     "title_es": "Politburó de abril: situación económica",
     "note_es": "Primer punto de observación para ajustes de política a mitad de año; atención a si se refuerza el apoyo al crecimiento. Ventana estimada.",
-    "rev": 1,
-    "review_by": "2027-03-27"
+    "rev": 2,
+    "review_by": "2027-03-27",
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "boj-2027-04-28",
@@ -578,7 +583,7 @@
     "bank": null,
     "status": "expected",
     "note": "金融监管层集中发声的场合，常有资本市场政策信号。日期为预计。",
-    "src": null,
+    "src": "https://jrj.sh.gov.cn/ZXYW178/20260617/0123b5367eca4f6a9096157fcdfdbf7e.html",
     "major": false,
     "brief": null,
     "title_en": "Lujiazui Forum",
@@ -589,8 +594,9 @@
     "note_tw": "金融監管層集中發聲的場合，常有資本市場政策訊號。日期為預計。",
     "title_es": "Foro de Lujiazui",
     "note_es": "Los reguladores financieros hablan en bloque; suele haber señales de política para los mercados de capitales. Fecha estimada.",
-    "rev": 1,
-    "review_by": "2027-05-17"
+    "rev": 2,
+    "review_by": "2027-05-17",
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "boe-2027-06-17",
@@ -625,7 +631,7 @@
     "bank": null,
     "status": "expected",
     "note": "看下半年货币政策取向。窗口为预计。",
-    "src": null,
+    "src": "https://www.pbc.gov.cn/en/3688229/3688311/3688329/2026071316444312029/index.html",
     "major": false,
     "brief": null,
     "title_en": "PBOC Monetary Policy Committee Q2 meeting",
@@ -636,8 +642,9 @@
     "note_tw": "看下半年貨幣政策取向。視窗為預計。",
     "title_es": "Comité de Política Monetaria del PBoC (2T)",
     "note_es": "Atención a la orientación de la política monetaria para el segundo semestre. Ventana estimada.",
-    "rev": 1,
-    "review_by": "2027-05-22"
+    "rev": 2,
+    "review_by": "2027-05-22",
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "cn-693fddff",
@@ -718,7 +725,7 @@
     "bank": null,
     "status": "expected",
     "note": "下半年经济工作定调，全年最重要的政策窗口之一。窗口为预计。",
-    "src": null,
+    "src": "https://www.cac.gov.cn/2026-07/30/c_1787160542430981.htm",
     "major": true,
     "brief": null,
     "title_en": "July Politburo meeting (economy)",
@@ -729,8 +736,9 @@
     "note_tw": "下半年經濟工作定調，全年最重要的政策視窗之一。視窗為預計。",
     "title_es": "Politburó de julio: situación económica",
     "note_es": "Define la agenda económica del segundo semestre; una de las ventanas de política más importantes del año. Ventana estimada.",
-    "rev": 1,
-    "review_by": "2027-06-26"
+    "rev": 2,
+    "review_by": "2027-06-26",
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "fed-2027-07-28",
@@ -788,7 +796,7 @@
     "bank": null,
     "status": "expected",
     "note": "美联储主席等主要央行行长讲话，常释放政策转向信号。日期为预计。",
-    "src": null,
+    "src": "https://www.kansascityfed.org/newsroom/2026-news-releases/kansas-city-fed-to-host-annual-jackson-hole-economic-policy-symposium-2026/",
     "major": true,
     "brief": null,
     "title_en": "Jackson Hole symposium",
@@ -799,8 +807,9 @@
     "note_tw": "美聯儲主席等主要央行行長講話，常釋放政策轉向訊號。日期為預計。",
     "title_es": "Simposio de Jackson Hole",
     "note_es": "Discursos del presidente de la Fed y otros gobernadores; suelen anticipar giros de política. Fecha estimada.",
-    "rev": 1,
-    "review_by": "2027-07-27"
+    "rev": 2,
+    "review_by": "2027-07-27",
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "ecb-2027-09-09",
@@ -881,7 +890,7 @@
     "bank": null,
     "status": "expected",
     "note": "看四季度货币政策取向。窗口为预计。",
-    "src": null,
+    "src": "https://www.pbc.gov.cn/en/3688229/3688311/3688329/2026100816024681318/index.html",
     "major": false,
     "brief": null,
     "title_en": "PBOC Monetary Policy Committee Q3 meeting",
@@ -892,8 +901,9 @@
     "note_tw": "看四季度貨幣政策取向。視窗為預計。",
     "title_es": "Comité de Política Monetaria del PBoC (3T)",
     "note_es": "Atención a la orientación de la política monetaria para el 4T. Ventana estimada.",
-    "rev": 1,
-    "review_by": "2027-08-21"
+    "rev": 2,
+    "review_by": "2027-08-21",
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "boj-2027-09-22",
@@ -951,7 +961,7 @@
     "bank": null,
     "status": "expected",
     "note": "五年一次的党代会，定未来五年方向与人事。官方只定 2027 年下半年，月份未定，窗口为预计，官宣后更新。",
-    "src": null,
+    "src": "http://big5.www.gov.cn/gate/big5/www.gov.cn/yaowen/liebiao/202610/content_7084479.htm",
     "major": true,
     "brief": null,
     "title_en": "21st CPC National Congress",
@@ -962,8 +972,9 @@
     "note_tw": "五年一次的黨代會，定未來五年方向與人事。官方只定 2027 年下半年，月份未定，視窗為預計，官宣後更新。",
     "title_es": "21.º Congreso del Partido Comunista de China",
     "note_es": "Congreso quinquenal del Partido: fija rumbo y nombramientos para cinco años. Solo consta el segundo semestre de 2027; mes por confirmar, ventana estimada.",
-    "rev": 1,
-    "review_by": "2027-09-15"
+    "rev": 2,
+    "review_by": "2027-09-15",
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "cn-851bad41",
@@ -1090,7 +1101,7 @@
     "bank": null,
     "status": "expected",
     "note": "亚太经合组织领导人会议，中美高层互动的观察窗口。日期为预计。",
-    "src": null,
+    "src": "https://www.apec.org/press/news-releases/2026/1121_AELM",
     "major": false,
     "brief": null,
     "title_en": "APEC Leaders' Week",
@@ -1101,8 +1112,9 @@
     "note_tw": "亞太經合組織領導人會議，中美高層互動的觀察視窗。日期為預計。",
     "title_es": "Semana de líderes de APEC",
     "note_es": "Reunión de líderes de APEC; ventana para observar la interacción de alto nivel entre China y EE. UU. Fecha estimada.",
-    "rev": 1,
-    "review_by": "2027-10-06"
+    "rev": 2,
+    "review_by": "2027-10-06",
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "fed-2027-11-17",
@@ -1135,9 +1147,9 @@
     "end": "2027-11-28",
     "cat": "china",
     "bank": null,
-    "status": "expected",
+    "status": "confirmed",
     "note": "二十国集团领导人峰会，看全球政策协调表态。日期为预计。",
-    "src": null,
+    "src": "https://www.gov.uk/government/news/manchester-to-host-world-leaders-at-the-2027-g20-summit",
     "major": false,
     "brief": null,
     "title_en": "G20 Leaders' Summit",
@@ -1148,8 +1160,8 @@
     "note_tw": "二十國集團領導人峰會，看全球政策協調錶態。日期為預計。",
     "title_es": "Cumbre de líderes del G20",
     "note_es": "Cumbre de líderes del G20; atención a las señales de coordinación de políticas globales. Fecha estimada.",
-    "rev": 1,
-    "review_by": "2027-10-28"
+    "rev": 2,
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "cn-558317c5",
@@ -1161,7 +1173,7 @@
     "bank": null,
     "status": "expected",
     "note": "中央经济工作会议前定调来年政策基调。窗口为预计。",
-    "src": null,
+    "src": "https://www.cac.gov.cn/2026-12/07/c_1798401729198362.htm",
     "major": true,
     "brief": null,
     "title_en": "December Politburo meeting (next year's economy)",
@@ -1172,8 +1184,9 @@
     "note_tw": "中央經濟工作會議前定調來年政策基調。視窗為預計。",
     "title_es": "Politburó de diciembre: economía del próximo año",
     "note_es": "Fija el tono de política del próximo año antes de la Conferencia Central de Trabajo Económico. Ventana estimada.",
-    "rev": 1,
-    "review_by": "2027-11-06"
+    "rev": 2,
+    "review_by": "2027-11-06",
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "cn-ad03ba8b",
@@ -1185,7 +1198,7 @@
     "bank": null,
     "status": "expected",
     "note": "定 2028 年经济工作总基调与重点任务。窗口为预计（2026 年为 12/9-10）。",
-    "src": null,
+    "src": "https://www.nopss.gov.cn/n1/2026/1211/c432288-40849401.html",
     "major": true,
     "brief": null,
     "title_en": "Central Economic Work Conference",
@@ -1196,8 +1209,9 @@
     "note_tw": "定 2028 年經濟工作總基調與重點任務。視窗為預計（2026 年為 12/9-10）。",
     "title_es": "Conferencia Central de Trabajo Económico",
     "note_es": "Fija el tono general y las tareas prioritarias de la economía para 2028. Ventana estimada (en 2026 fue el 9-10 dic.).",
-    "rev": 1,
-    "review_by": "2027-11-08"
+    "rev": 2,
+    "review_by": "2027-11-08",
+    "updated_at": "20261231T034500Z"
   },
   {
     "id": "boe-2027-12-16",
@@ -1278,7 +1292,7 @@
     "bank": null,
     "status": "expected",
     "note": "看跨年流动性与来年货币政策取向。窗口为预计。",
-    "src": null,
+    "src": "https://www.pbc.gov.cn/zhengcehuobisi/125207/3870933/3870936/index.html",
     "major": false,
     "brief": null,
     "title_en": "PBOC Monetary Policy Committee Q4 meeting",
@@ -1289,7 +1303,8 @@
     "note_tw": "看跨年流動性與來年貨幣政策取向。視窗為預計。",
     "title_es": "Comité de Política Monetaria del PBoC (4T)",
     "note_es": "Atención a la liquidez de fin de año y a la orientación monetaria del próximo año. Ventana estimada.",
-    "rev": 1,
-    "review_by": "2027-11-17"
+    "rev": 2,
+    "review_by": "2027-11-17",
+    "updated_at": "20261231T034500Z"
   }
 ]
