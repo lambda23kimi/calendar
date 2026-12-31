@@ -15,7 +15,8 @@
     "title_tw": "F1 巴林大獎賽",
     "note_tw": "巴林國際賽道（薩基爾），賽季揭幕戰，含衝刺賽",
     "title_es": "F1 Gran Premio de Baréin",
-    "note_es": "Circuito Internacional de Baréin (Sakhir), carrera inaugural de la temporada, con sprint"
+    "note_es": "Circuito Internacional de Baréin (Sakhir), carrera inaugural de la temporada, con sprint",
+    "rev": 1
   },
   {
     "id": "f1-2027-saudi-arabia",
@@ -33,7 +34,8 @@
     "title_tw": "F1 沙烏地阿拉伯大獎賽",
     "note_tw": "吉達濱海賽道，夜賽",
     "title_es": "F1 Gran Premio de Arabia Saudí",
-    "note_es": "Circuito Corniche de Yeda, carrera nocturna"
+    "note_es": "Circuito Corniche de Yeda, carrera nocturna",
+    "rev": 1
   },
   {
     "id": "f1-2027-australia",
@@ -51,7 +53,8 @@
     "title_tw": "F1 澳大利亞大獎賽",
     "note_tw": "阿爾伯特公園賽道（墨爾本），含衝刺賽",
     "title_es": "F1 Gran Premio de Australia",
-    "note_es": "Circuito de Albert Park (Melbourne), con sprint"
+    "note_es": "Circuito de Albert Park (Melbourne), con sprint",
+    "rev": 1
   },
   {
     "id": "f1-2027-japan",
@@ -69,7 +72,8 @@
     "title_tw": "F1 日本大獎賽",
     "note_tw": "鈴鹿賽道，含衝刺賽",
     "title_es": "F1 Gran Premio de Japón",
-    "note_es": "Circuito de Suzuka, con sprint"
+    "note_es": "Circuito de Suzuka, con sprint",
+    "rev": 1
   },
   {
     "id": "f1-2027-china",
@@ -87,7 +91,8 @@
     "title_tw": "F1 中國大獎賽",
     "note_tw": "上海國際賽車場",
     "title_es": "F1 Gran Premio de China",
-    "note_es": "Circuito Internacional de Shanghái"
+    "note_es": "Circuito Internacional de Shanghái",
+    "rev": 1
   },
   {
     "id": "f1-2027-miami",
@@ -105,7 +110,8 @@
     "title_tw": "F1 邁阿密大獎賽",
     "note_tw": "邁阿密國際賽道（邁阿密花園）",
     "title_es": "F1 Gran Premio de Miami",
-    "note_es": "Autódromo Internacional de Miami (Miami Gardens)"
+    "note_es": "Autódromo Internacional de Miami (Miami Gardens)",
+    "rev": 1
   },
   {
     "id": "f1-2027-canada",
@@ -123,7 +129,8 @@
     "title_tw": "F1 加拿大大獎賽",
     "note_tw": "吉爾·維倫紐夫賽道（蒙特利爾），含衝刺賽",
     "title_es": "F1 Gran Premio de Canadá",
-    "note_es": "Circuito Gilles Villeneuve (Montreal), con sprint"
+    "note_es": "Circuito Gilles Villeneuve (Montreal), con sprint",
+    "rev": 1
   },
   {
     "id": "f1-2027-monaco",
@@ -141,7 +148,8 @@
     "title_tw": "F1 摩納哥大獎賽",
     "note_tw": "蒙特卡洛街道賽道，含衝刺賽",
     "title_es": "F1 Gran Premio de Mónaco",
-    "note_es": "Circuito urbano de Montecarlo, con sprint"
+    "note_es": "Circuito urbano de Montecarlo, con sprint",
+    "rev": 1
   },
   {
     "id": "f1-2027-portugal",
@@ -159,7 +167,8 @@
     "title_tw": "F1 葡萄牙大獎賽",
     "note_tw": "阿爾加維國際賽道（波爾蒂芒），迴歸賽歷",
     "title_es": "F1 Gran Premio de Portugal",
-    "note_es": "Autódromo Internacional del Algarve (Portimão), regresa al calendario"
+    "note_es": "Autódromo Internacional del Algarve (Portimão), regresa al calendario",
+    "rev": 1
   },
   {
     "id": "f1-2027-great-britain",
@@ -177,7 +186,8 @@
     "title_tw": "F1 英國大獎賽",
     "note_tw": "銀石賽道，含衝刺賽",
     "title_es": "F1 Gran Premio de Gran Bretaña",
-    "note_es": "Circuito de Silverstone, con sprint"
+    "note_es": "Circuito de Silverstone, con sprint",
+    "rev": 1
   },
   {
     "id": "f1-2027-austria",
@@ -195,7 +205,8 @@
     "title_tw": "F1 奧地利大獎賽",
     "note_tw": "紅牛環賽道（施皮爾貝格）",
     "title_es": "F1 Gran Premio de Austria",
-    "note_es": "Red Bull Ring (Spielberg)"
+    "note_es": "Red Bull Ring (Spielberg)",
+    "rev": 1
   },
   {
     "id": "f1-2027-belgium",
@@ -213,7 +224,8 @@
     "title_tw": "F1 比利時大獎賽",
     "note_tw": "斯帕-弗朗科爾尚賽道",
     "title_es": "F1 Gran Premio de Bélgica",
-    "note_es": "Circuito de Spa-Francorchamps"
+    "note_es": "Circuito de Spa-Francorchamps",
+    "rev": 1
   },
   {
     "id": "f1-2027-hungary",
@@ -231,7 +243,8 @@
     "title_tw": "F1 匈牙利大獎賽",
     "note_tw": "亨格羅林賽道（布達佩斯）",
     "title_es": "F1 Gran Premio de Hungría",
-    "note_es": "Hungaroring (Budapest)"
+    "note_es": "Hungaroring (Budapest)",
+    "rev": 1
   },
   {
     "id": "f1-2027-italy",
@@ -249,7 +262,8 @@
     "title_tw": "F1 義大利大獎賽",
     "note_tw": "蒙扎賽道，含衝刺賽",
     "title_es": "F1 Gran Premio de Italia",
-    "note_es": "Circuito de Monza, con sprint"
+    "note_es": "Circuito de Monza, con sprint",
+    "rev": 1
   },
   {
     "id": "f1-2027-spain",
@@ -267,7 +281,8 @@
     "title_tw": "F1 西班牙大獎賽",
     "note_tw": "馬德里新賽道（Madring）",
     "title_es": "F1 Gran Premio de España",
-    "note_es": "Nuevo circuito de Madrid (Madring)"
+    "note_es": "Nuevo circuito de Madrid (Madring)",
+    "rev": 1
   },
   {
     "id": "f1-2027-azerbaijan",
@@ -285,7 +300,8 @@
     "title_tw": "F1 亞塞拜然大獎賽",
     "note_tw": "巴庫街道賽道",
     "title_es": "F1 Gran Premio de Azerbaiyán",
-    "note_es": "Circuito urbano de Bakú"
+    "note_es": "Circuito urbano de Bakú",
+    "rev": 1
   },
   {
     "id": "f1-2027-turkiye",
@@ -303,7 +319,9 @@
     "title_tw": "F1 土耳其大獎賽",
     "note_tw": "伊斯坦布林公園賽道，迴歸賽歷，賽道認證待 FIA 完成",
     "title_es": "F1 Gran Premio de Turquía",
-    "note_es": "Istanbul Park, regresa al calendario; certificación del circuito pendiente de la FIA"
+    "note_es": "Istanbul Park, regresa al calendario; certificación del circuito pendiente de la FIA",
+    "rev": 1,
+    "review_by": "2027-02-01"
   },
   {
     "id": "f1-2027-singapore",
@@ -321,7 +339,8 @@
     "title_tw": "F1 新加坡大獎賽",
     "note_tw": "濱海灣街道賽道，夜賽",
     "title_es": "F1 Gran Premio de Singapur",
-    "note_es": "Circuito urbano de Marina Bay, carrera nocturna"
+    "note_es": "Circuito urbano de Marina Bay, carrera nocturna",
+    "rev": 1
   },
   {
     "id": "f1-2027-united-states",
@@ -339,7 +358,8 @@
     "title_tw": "F1 美國大獎賽",
     "note_tw": "美洲賽道（奧斯汀）",
     "title_es": "F1 Gran Premio de Estados Unidos",
-    "note_es": "Circuito de las Américas (Austin)"
+    "note_es": "Circuito de las Américas (Austin)",
+    "rev": 1
   },
   {
     "id": "f1-2027-mexico",
@@ -357,7 +377,8 @@
     "title_tw": "F1 墨西哥城大獎賽",
     "note_tw": "羅德里格斯兄弟賽道（墨西哥城）",
     "title_es": "F1 Gran Premio de la Ciudad de México",
-    "note_es": "Autódromo Hermanos Rodríguez (Ciudad de México)"
+    "note_es": "Autódromo Hermanos Rodríguez (Ciudad de México)",
+    "rev": 1
   },
   {
     "id": "f1-2027-sao-paulo",
@@ -375,7 +396,8 @@
     "title_tw": "F1 聖保羅大獎賽",
     "note_tw": "英特拉格斯賽道（聖保羅），含衝刺賽",
     "title_es": "F1 Gran Premio de São Paulo",
-    "note_es": "Circuito de Interlagos (São Paulo), con sprint"
+    "note_es": "Circuito de Interlagos (São Paulo), con sprint",
+    "rev": 1
   },
   {
     "id": "f1-2027-las-vegas",
@@ -393,7 +415,8 @@
     "title_tw": "F1 拉斯維加斯大獎賽",
     "note_tw": "拉斯維加斯街道賽道，週六夜賽",
     "title_es": "F1 Gran Premio de Las Vegas",
-    "note_es": "Circuito urbano de Las Vegas, carrera nocturna del sábado"
+    "note_es": "Circuito urbano de Las Vegas, carrera nocturna del sábado",
+    "rev": 1
   },
   {
     "id": "f1-2027-qatar",
@@ -411,7 +434,8 @@
     "title_tw": "F1 卡達大獎賽",
     "note_tw": "盧賽爾國際賽道，含衝刺賽",
     "title_es": "F1 Gran Premio de Catar",
-    "note_es": "Circuito Internacional de Lusail, con sprint"
+    "note_es": "Circuito Internacional de Lusail, con sprint",
+    "rev": 1
   },
   {
     "id": "f1-2027-abu-dhabi",
@@ -429,6 +453,7 @@
     "title_tw": "F1 阿布扎比大獎賽",
     "note_tw": "亞斯碼頭賽道，賽季收官戰，含衝刺賽",
     "title_es": "F1 Gran Premio de Abu Dabi",
-    "note_es": "Circuito Yas Marina, cierre de la temporada, con sprint"
+    "note_es": "Circuito Yas Marina, cierre de la temporada, con sprint",
+    "rev": 1
   }
 ]
