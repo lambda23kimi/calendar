@@ -2,6 +2,11 @@
 
 **English** | [简体中文](README.zh.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [Español](README.es.md)
 
+**[Open the web version →](https://lambda23kimi.github.io/calendar/)**
+
+![Lambda23 Calendar](assets/preview.png)
+
+
 
 Put the things you care about on your calendar, ahead of time.
 
