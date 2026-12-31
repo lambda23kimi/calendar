@@ -2,6 +2,11 @@
 
 [English](README.md) | **简体中文** | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [Español](README.es.md)
 
+**[打开网页版 →](https://lambda23kimi.github.io/calendar/)**
+
+![Lambda23 Calendar](assets/preview.png)
+
+
 
 把你关心的事，提前约进日历。
 
