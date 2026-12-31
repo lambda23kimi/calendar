@@ -55,18 +55,13 @@ def make_ics(events, cal_name, slug="", color="#1d4ed8", lang="zh"):
         else:
             d = date.fromisoformat(e["date"])
             end = date.fromisoformat(e["end"]) if e.get("end") else d
-            if (end - d).days > 14:
-                end = d  # 长跨度事件只占起始日，避免订阅端整段刷屏；完整窗口写进描述
+            if (end - d).days > 31:
+                end = d  # 长窗口预计事件只占起始日，避免订阅端整段刷屏
             lines.append(f"DTSTART;VALUE=DATE:{d:%Y%m%d}")
             lines.append(f"DTEND;VALUE=DATE:{end + timedelta(days=1):%Y%m%d}")
         tag = S["tag"] if e["status"] == "expected" else ""
         lines.append("SUMMARY:" + esc(tag + _f(e, "title", lang)))
-        _win = ""
-        if e.get("end") and not e.get("dt"):
-            from datetime import date as _date
-            if (_date.fromisoformat(e["end"]) - _date.fromisoformat(e["date"])).days > 14:
-                _win = f"{e['date']} – {e['end']}\n"
-        desc = _win + _f(e, "note", lang) + (("\n\n" + S["brief"] + "\n" + _f(e, "brief", lang)) if e.get("brief") else "") \
+        desc = _f(e, "note", lang) + (("\n\n" + S["brief"] + "\n" + _f(e, "brief", lang)) if e.get("brief") else "") \
                + ("\n" + S["src"] + e["src"] if e.get("src") else "")
         lines.append("DESCRIPTION:" + esc(desc))
         if e.get("src"):
