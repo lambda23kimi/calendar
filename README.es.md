@@ -11,6 +11,8 @@ Pon en tu calendario, con antelación, las cosas que te importan.
 
 Un enlace de suscripción por tema. Añádelo a tu aplicación de calendario (Apple Calendar / Google Calendar / Outlook y más) y los eventos importantes estarán siempre a la vista; los cambios de fecha se sincronizan automáticamente. Cada fecha se contrasta con los calendarios oficiales, y las fechas previstas se marcan claramente y se actualizan cuando se anuncian oficialmente.
 
+**15 temas · 662 eventos · 5 idiomas · contrastado con calendarios oficiales**
+
 Versión web: https://lambda23kimi.github.io/calendar/ (chino simplificado / tradicional, inglés, japonés y español; sigue el idioma de tu navegador)
 
 ## Enlaces de suscripción (2027)
@@ -20,9 +22,10 @@ Versión web: https://lambda23kimi.github.io/calendar/ (chino simplificado / tra
 | Tema | Contenido | Enlace |
 |---|---|---|
 | Macro destacado | Decisiones de la Fed, ventanas de política de China, Davos, FMI: solo lo importante. | [Suscribirse](webcal://lambda23kimi.github.io/calendar/major.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/major.es.ics) · `https://lambda23kimi.github.io/calendar/major.es.ics` |
-| Bancos centrales | Decisiones de tipos de la Fed, el BCE, el Banco de Inglaterra y el Banco de Japón, incl. diagrama de puntos e informes. | [Suscribirse](webcal://lambda23kimi.github.io/calendar/central-banks.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/central-banks.es.ics) · `https://lambda23kimi.github.io/calendar/central-banks.es.ics` |
+| Bancos centrales | Decisiones de tipos de la Fed, el BCE, el Banco de Inglaterra, el Banco de Japón, el Banco de Canadá, el RBA y el RBNZ, incl. diagrama de puntos e informes. | [Suscribirse](webcal://lambda23kimi.github.io/calendar/central-banks.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/central-banks.es.ics) · `https://lambda23kimi.github.io/calendar/central-banks.es.ics` |
 | Datos de China | IPC, PMI, PIB, LPR, comercio exterior, M2/TSF según calendarios oficiales. | [Suscribirse](webcal://lambda23kimi.github.io/calendar/china-data.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/china-data.es.ics) · `https://lambda23kimi.github.io/calendar/china-data.es.ics` |
 | Datos de EE. UU. | Nóminas no agrícolas, IPC, PCE, PIB, ventas minoristas, ISM PMI (BLS y BEA). | [Suscribirse](webcal://lambda23kimi.github.io/calendar/us-data.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/us-data.es.ics) · `https://lambda23kimi.github.io/calendar/us-data.es.ics` |
+| Resultados tech | Fechas de resultados de TSMC, NVIDIA, Apple, Microsoft y otros gigantes tech, confirmado vs previsto. | [Suscribirse](webcal://lambda23kimi.github.io/calendar/tech-earnings.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/tech-earnings.es.ics) · `https://lambda23kimi.github.io/calendar/tech-earnings.es.ics` |
 
 ### Deportes
 
@@ -49,7 +52,7 @@ Versión web: https://lambda23kimi.github.io/calendar/ (chino simplificado / tra
 | Tema | Contenido | Enlace |
 |---|---|---|
 | NBA Todo | Cinco equipos + eventos de la liga, sin duplicados | [Suscribirse](webcal://lambda23kimi.github.io/calendar/nba-all.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/nba-all.es.ics) · `https://lambda23kimi.github.io/calendar/nba-all.es.ics` |
-| Todos los temas | Los 14 temas combinados | [Suscribirse](webcal://lambda23kimi.github.io/calendar/all.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/all.es.ics) · `https://lambda23kimi.github.io/calendar/all.es.ics` |
+| Todos los temas | Los 15 temas combinados | [Suscribirse](webcal://lambda23kimi.github.io/calendar/all.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/all.es.ics) · `https://lambda23kimi.github.io/calendar/all.es.ics` |
 
 Habrá más temas. ¿Quieres alguno? Abre un Issue o inicia una Discussion.
 

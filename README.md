@@ -12,7 +12,7 @@ Put the things you care about on your calendar, ahead of time.
 
 One subscription link per topic. Add it to your own calendar app (Apple Calendar / Google Calendar / Outlook and more) and upcoming events are always in view; date changes sync automatically. Every date is checked against official schedules, and expected windows are clearly marked and updated once officially announced.
 
-**14 topics · 583 events · 5 languages · checked against official schedules**
+**15 topics · 662 events · 5 languages · checked against official schedules**
 
 Web version: https://lambda23kimi.github.io/calendar/ (Simplified & Traditional Chinese, English, Japanese, Spanish — follows your browser language)
 
@@ -23,9 +23,10 @@ Web version: https://lambda23kimi.github.io/calendar/ (Simplified & Traditional 
 | Topic | What's inside | Link |
 |---|---|---|
 | Macro Highlights | Fed decisions, China policy windows, Davos, IMF — only the big ones. | [Subscribe](webcal://lambda23kimi.github.io/calendar/major.en.ics) · `https://lambda23kimi.github.io/calendar/major.en.ics` |
-| Central Banks | Fed, ECB, BoE and BoJ rate decisions for the year, incl. dot plot and report sessions. | [Subscribe](webcal://lambda23kimi.github.io/calendar/central-banks.en.ics) · `https://lambda23kimi.github.io/calendar/central-banks.en.ics` |
+| Central Banks | Fed, ECB, BoE, BoJ, Bank of Canada, RBA and RBNZ rate decisions for the year, incl. dot plot and report sessions. | [Subscribe](webcal://lambda23kimi.github.io/calendar/central-banks.en.ics) · `https://lambda23kimi.github.io/calendar/central-banks.en.ics` |
 | China Data | CPI, PMI, GDP, LPR, trade, M2/TSF on official NBS & PBoC schedules. | [Subscribe](webcal://lambda23kimi.github.io/calendar/china-data.en.ics) · `https://lambda23kimi.github.io/calendar/china-data.en.ics` |
 | US Data | Nonfarm payrolls, CPI, PCE, GDP, retail sales, ISM PMI (BLS & BEA). | [Subscribe](webcal://lambda23kimi.github.io/calendar/us-data.en.ics) · `https://lambda23kimi.github.io/calendar/us-data.en.ics` |
+| Tech Earnings | Earnings dates for TSMC, NVIDIA, Apple, Microsoft and other tech giants, confirmed vs expected. | [Subscribe](webcal://lambda23kimi.github.io/calendar/tech-earnings.en.ics) · `https://lambda23kimi.github.io/calendar/tech-earnings.en.ics` |
 
 ### Sports
 
@@ -52,7 +53,7 @@ Web version: https://lambda23kimi.github.io/calendar/ (Simplified & Traditional 
 | Topic | What's inside | Link |
 |---|---|---|
 | NBA All | Five teams + league events, deduplicated | [Subscribe](webcal://lambda23kimi.github.io/calendar/nba-all.en.ics) · `https://lambda23kimi.github.io/calendar/nba-all.en.ics` |
-| All Topics | All 14 topics merged | [Subscribe](webcal://lambda23kimi.github.io/calendar/all.en.ics) · `https://lambda23kimi.github.io/calendar/all.en.ics` |
+| All Topics | All 15 topics merged | [Subscribe](webcal://lambda23kimi.github.io/calendar/all.en.ics) · `https://lambda23kimi.github.io/calendar/all.en.ics` |
 
 More topics are on the way. Want a topic? Open an Issue or start a Discussion.
 

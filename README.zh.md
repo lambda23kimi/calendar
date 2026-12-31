@@ -12,6 +12,8 @@
 
 每个主题一条订阅链接，订进你自己的日历 App（Apple 日历 / Google 日历 / Outlook / 小米日历等），大事提前有数，日期变更自动同步。数据按官方日程逐条核对，预计窗口明确标注【预计】，官宣后更新。
 
+**15 个主题 · 662 条事件 · 5 种语言 · 按官方日程核对**
+
 网页版订阅页：https://lambda23kimi.github.io/calendar/ （简体/繁體中文、English、日本語、Español，按浏览器语言自动切换）
 
 ## 订阅链接（2027）
@@ -21,9 +23,10 @@
 | 主题 | 内容 | 订阅链接 |
 |---|---|---|
 | 宏观重磅 | 美联储议息、中国政策窗口、达沃斯与 IMF 等全年重磅，只挑大事。 | [订阅](webcal://lambda23kimi.github.io/calendar/major.ics) · [订阅](webcal://lambda23kimi.github.io/calendar/major.ics) · `https://lambda23kimi.github.io/calendar/major.ics` |
-| 全球央行 | 美联储、欧央行、英国央行、日本央行全年议息决议，含点阵图与报告场次。 | [订阅](webcal://lambda23kimi.github.io/calendar/central-banks.ics) · [订阅](webcal://lambda23kimi.github.io/calendar/central-banks.ics) · `https://lambda23kimi.github.io/calendar/central-banks.ics` |
+| 全球央行 | 美联储、欧央行、英国、日本、加拿大、澳洲、新西兰央行全年议息决议，含点阵图与报告场次。 | [订阅](webcal://lambda23kimi.github.io/calendar/central-banks.ics) · [订阅](webcal://lambda23kimi.github.io/calendar/central-banks.ics) · `https://lambda23kimi.github.io/calendar/central-banks.ics` |
 | 中国数据 | CPI、PMI、GDP、LPR、进出口、M2/社融，按统计局与央行官方日程。 | [订阅](webcal://lambda23kimi.github.io/calendar/china-data.ics) · [订阅](webcal://lambda23kimi.github.io/calendar/china-data.ics) · `https://lambda23kimi.github.io/calendar/china-data.ics` |
 | 美国数据 | 非农、CPI、PCE、GDP、零售、ISM PMI，按 BLS 与 BEA 官方日程。 | [订阅](webcal://lambda23kimi.github.io/calendar/us-data.ics) · [订阅](webcal://lambda23kimi.github.io/calendar/us-data.ics) · `https://lambda23kimi.github.io/calendar/us-data.ics` |
+| 科技财报 | 台积电、英伟达、苹果、微软等全球科技巨头财报日，已官宣与预计窗口分开标注。 | [订阅](webcal://lambda23kimi.github.io/calendar/tech-earnings.ics) · [订阅](webcal://lambda23kimi.github.io/calendar/tech-earnings.ics) · `https://lambda23kimi.github.io/calendar/tech-earnings.ics` |
 
 ### 体育
 
@@ -50,7 +53,7 @@
 | 主题 | 内容 | 订阅链接 |
 |---|---|---|
 | NBA 全集 | 五支球队 + 联盟大事，去重合并 | [订阅](webcal://lambda23kimi.github.io/calendar/nba-all.ics) · [订阅](webcal://lambda23kimi.github.io/calendar/nba-all.ics) · `https://lambda23kimi.github.io/calendar/nba-all.ics` |
-| 全部主题 | 14 个主题全部合并 | [订阅](webcal://lambda23kimi.github.io/calendar/all.ics) · [订阅](webcal://lambda23kimi.github.io/calendar/all.ics) · `https://lambda23kimi.github.io/calendar/all.ics` |
+| 全部主题 | 15 个主题全部合并 | [订阅](webcal://lambda23kimi.github.io/calendar/all.ics) · [订阅](webcal://lambda23kimi.github.io/calendar/all.ics) · `https://lambda23kimi.github.io/calendar/all.ics` |
 
 更多主题陆续添加。想要什么主题，欢迎开 Issue 或在 Discussions 里提。
 

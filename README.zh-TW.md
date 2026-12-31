@@ -12,6 +12,8 @@
 
 每個主題一條訂閱連結，訂進你自己的日曆 App（Apple 日曆 / Google 日曆 / Outlook / 小米日曆等），大事提前有數，日期變更自動同步。資料按官方日程逐條核對，預計視窗明確標註【預計】，官宣後更新。
 
+**15 個主題 · 662 條事件 · 5 種語言 · 按官方日程核對**
+
 網頁版訂閱頁：https://lambda23kimi.github.io/calendar/ （簡體/繁體中文、English、日本語、Español，按瀏覽器語言自動切換）
 
 ## 訂閱連結（2027）
@@ -21,9 +23,10 @@
 | 主題 | 內容 | 訂閱連結 |
 |---|---|---|
 | 宏觀重磅 | 美聯儲議息、中國政策視窗、達沃斯與 IMF 等全年重磅，只挑大事。 | [訂閱](webcal://lambda23kimi.github.io/calendar/major.zh-TW.ics) · `https://lambda23kimi.github.io/calendar/major.zh-TW.ics` |
-| 全球央行 | 美聯儲、歐央行、英國央行、日本央行全年議息決議，含點陣圖與報告場次。 | [訂閱](webcal://lambda23kimi.github.io/calendar/central-banks.zh-TW.ics) · `https://lambda23kimi.github.io/calendar/central-banks.zh-TW.ics` |
+| 全球央行 | 美聯儲、歐央行、英國、日本、加拿大、澳洲、紐西蘭央行全年議息決議，含點陣圖與報告場次。 | [訂閱](webcal://lambda23kimi.github.io/calendar/central-banks.zh-TW.ics) · `https://lambda23kimi.github.io/calendar/central-banks.zh-TW.ics` |
 | 中國資料 | CPI、PMI、GDP、LPR、進出口、M2/社融，按統計局與央行官方日程。 | [訂閱](webcal://lambda23kimi.github.io/calendar/china-data.zh-TW.ics) · `https://lambda23kimi.github.io/calendar/china-data.zh-TW.ics` |
 | 美國資料 | 非農、CPI、PCE、GDP、零售、ISM PMI，按 BLS 與 BEA 官方日程。 | [訂閱](webcal://lambda23kimi.github.io/calendar/us-data.zh-TW.ics) · `https://lambda23kimi.github.io/calendar/us-data.zh-TW.ics` |
+| 科技財報 | 台積電、輝達、蘋果、微軟等全球科技巨頭財報日，已官宣與預計視窗分開標註。 | [訂閱](webcal://lambda23kimi.github.io/calendar/tech-earnings.zh-TW.ics) · `https://lambda23kimi.github.io/calendar/tech-earnings.zh-TW.ics` |
 
 ### 體育
 
@@ -50,7 +53,7 @@
 | 主題 | 內容 | 訂閱連結 |
 |---|---|---|
 | NBA 全集 | 五支球隊 + 聯盟大事，去重合並 | [訂閱](webcal://lambda23kimi.github.io/calendar/nba-all.zh-TW.ics) · `https://lambda23kimi.github.io/calendar/nba-all.zh-TW.ics` |
-| 全部主題 | 14 個主題全部合併 | [訂閱](webcal://lambda23kimi.github.io/calendar/all.zh-TW.ics) · `https://lambda23kimi.github.io/calendar/all.zh-TW.ics` |
+| 全部主題 | 15 個主題全部合併 | [訂閱](webcal://lambda23kimi.github.io/calendar/all.zh-TW.ics) · `https://lambda23kimi.github.io/calendar/all.zh-TW.ics` |
 
 更多主題陸續新增。想要什麼主題，歡迎開 Issue 或在 Discussions 裡提。
 
