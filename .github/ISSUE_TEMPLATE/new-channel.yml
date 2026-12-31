@@ -1,21 +1,20 @@
-name: 想要新主题
-description: 提议一个新的订阅日历主题
+name: New topic request / 想要新主题
+description: Suggest a new subscription calendar topic / 提议一个新的订阅日历主题
 labels: ["new-channel"]
 body:
   - type: input
     id: topic
     attributes:
-      label: 主题名称
-      placeholder: 例如：游戏颁奖与大作发售
+      label: Topic name / 主题名称
+      placeholder: e.g. Game awards and major releases
     validations:
       required: true
   - type: textarea
     id: events
     attributes:
-      label: 希望包含哪些事件
-      placeholder: 列几个你最关心的事件类型
+      label: Events it should include / 希望包含哪些事件
+      placeholder: List a few event types you care about
   - type: textarea
     id: sources
     attributes:
-      label: 官方日程来源（如果知道）
-      placeholder: 链接或机构名称
+      label: Official schedule source (if known) / 官方日程来源（如果知道）

@@ -2,7 +2,12 @@ PAGE_TEMPLATE = r"""<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lambda23 Calendar · 主题订阅日历</title>
-<meta name="description" content="Lambda23 Calendar: free subscription calendars for finance, sports and entertainment — NBA, F1, Champions League, central bank decisions and economic data. English / 中文 / 日本語 / Español.">
+<meta name="description" content="Lambda23 Calendar: free subscription calendars for finance, sports and entertainment — NBA, F1, Champions League, central bank decisions and economic data. English / 繁體中文 / 简体中文 / 日本語 / Español.">
+<link rel="icon" href="avatar.png"><link rel="canonical" href="https://lambda23kimi.github.io/calendar/">
+<meta property="og:type" content="website"><meta property="og:title" content="Lambda23 Calendar · Topic Calendars">
+<meta property="og:description" content="Free subscription calendars: central banks, macro data, NBA, F1, Champions League, game releases. Subscribe once, dates update automatically. 5 languages.">
+<meta property="og:image" content="https://lambda23kimi.github.io/calendar/avatar.png"><meta property="og:url" content="https://lambda23kimi.github.io/calendar/">
+<meta name="twitter:card" content="summary">
 <style>
 :root{--bg:#f8fafc;--panel:#fff;--ink:#0f172a;--mut:#475569;--mut2:#64748b;--faint:#94a3b8;--line:#e2e8f0;--acc:#2563eb;--accsoft:#eff6ff;--hover:#eef2f7}
 @media(prefers-color-scheme:dark){:root{--bg:#0f172a;--panel:#1e293b;--ink:#f8fafc;--mut:#cbd5e1;--mut2:#94a3b8;--faint:#64748b;--line:#334155;--acc:#60a5fa;--accsoft:#1e3a5f;--hover:#273549}}
@@ -47,7 +52,7 @@ aside{transition:margin-left .25s ease,opacity .2s ease}
 .nav button:hover{background:var(--hover)}.nav #todayBtn{width:auto;padding:0 14px;border-radius:999px;font-size:13.5px;border:1px solid var(--line);background:var(--panel)}
 .views{margin-left:auto;display:flex;gap:2px;border:1px solid var(--line);border-radius:9px;padding:3px;background:var(--panel)}
 .views button{padding:8px 18px;border-radius:6px;color:var(--mut);font-weight:600;font-size:14px;transition:background-color .15s,color .15s}
-.views button.on{background:var(--ink);color:#fff}
+.views button.on{background:var(--ink);color:var(--bg)}
 .grid{display:grid;grid-template-columns:repeat(7,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--panel)}
 .dow{color:var(--mut);font-size:12px;font-weight:600;text-align:left;padding:10px 12px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
 .cell{min-height:92px;padding:6px 7px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
@@ -57,11 +62,11 @@ aside{transition:margin-left .25s ease,opacity .2s ease}
 .ev{display:block;width:100%;text-align:left;background:transparent;color:var(--ink);border-left:3px solid var(--fg);border-radius:0 5px 5px 0;padding:4px 8px;margin:2px 0;font-size:12px;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background .12s}
 .ev:hover{background:var(--bg2)}
 .ev.exp{border-left-style:dashed;color:var(--mut2)}
-.more{color:var(--mut2);font-size:11px;padding:2px 8px}
+.more{color:var(--acc);font-size:11px;padding:2px 8px;display:block;text-align:left}.tagline{color:var(--mut);font-size:12px;line-height:1.6;margin:12px 2px 0}.legend{color:var(--mut2);font-size:11.5px;margin:6px 2px 0}.cathead{display:flex;align-items:center}.cathead button{margin-left:auto;font-size:12px;color:var(--mut);padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--panel);letter-spacing:0}.empty{padding:60px 20px;text-align:center;color:var(--mut)}
 .week .cell{min-height:260px}.week .ev{white-space:normal}
 .year{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:22px}
 .ym{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;cursor:pointer;transition:border-color .15s,background-color .15s}
-.ym:hover{border-color:#b9c8e4;background:#fbfcfe}
+.ym:hover{border-color:var(--acc);background:var(--hover)}
 .ym h3{margin:0 0 13px;font-size:16px;font-weight:700}
 .ym .mg{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}
 .ym .md{font-size:11.5px;color:#aeb7c4;padding:3px 0 2px;border-radius:6px;font-variant-numeric:tabular-nums}
@@ -73,7 +78,7 @@ aside{transition:margin-left .25s ease,opacity .2s ease}
 #toast.show{opacity:1;transform:translate(-50%,0)}
 .langrow{display:flex;gap:2px;border:1px solid var(--line);border-radius:9px;padding:3px;background:var(--panel);margin-top:16px;width:100%}
 .langrow button{flex:1;padding:6px 2px;border-radius:6px;color:var(--mut);font-weight:600;font-size:12.5px;white-space:nowrap;text-align:center}
-.langrow button.on{background:var(--ink);color:#fff}
+.langrow button.on{background:var(--ink);color:var(--bg)}
 .grp{display:flex;align-items:center;gap:8px;padding:7px 8px;margin:1px -8px;border-radius:10px}
 .grp:hover{background:var(--hover)}
 .grp .tog{display:flex;align-items:center;gap:6px;flex:1;text-align:left;padding:2px 0}
@@ -87,20 +92,19 @@ aside{transition:margin-left .25s ease,opacity .2s ease}
 .cathead{font-size:12px;font-weight:700;color:var(--mut2);letter-spacing:.12em;margin:20px 6px 6px}
 .submenu{position:fixed;z-index:100;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 40px rgba(20,24,31,.16);padding:6px;min-width:210px}
 .submenu a,.submenu button{display:block;width:100%;text-align:left;padding:10px 14px;border:0;background:none;font-size:14px;color:var(--ink);border-radius:9px;cursor:pointer;text-decoration:none;box-sizing:border-box}
-.submenu a:hover,.submenu button:hover{background:#f1f4f9}
+.submenu a:hover,.submenu button:hover{background:var(--hover)}
 @keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
 .detail h3{margin:0 0 8px;font-size:20px;font-weight:700}
 .detail .meta{color:var(--mut);font-size:13px;margin-bottom:12px}
-.detail p{line-height:1.85;color:#333c48;white-space:pre-wrap;margin:8px 0;font-size:14.5px}
-.tag{display:inline-block;background:var(--accsoft);color:#1d4fd1;border-radius:999px;padding:2px 11px;font-size:12px;font-weight:600;margin-left:8px}
+.detail p{line-height:1.85;color:var(--mut);white-space:pre-wrap;margin:8px 0;font-size:14.5px}
+.tag{display:inline-block;background:var(--accsoft);color:var(--acc);border-radius:999px;padding:2px 11px;font-size:12px;font-weight:600;margin-left:8px}
 .tag.exp{background:transparent;border:1px dashed #b9cdf5;color:#4a74c9}
 @media(max-width:860px){
 .layout{flex-direction:column}
 aside{width:auto;height:auto;position:static;border-right:0;border-bottom:1px solid var(--line);padding:18px 16px 12px}
 .brandrow img{width:32px;height:32px}
-#channels{display:grid;grid-template-columns:1fr;gap:0;margin-top:10px}
-.ch{margin:0;padding:8px 6px;flex-wrap:wrap}
-.ch .acts{margin-left:31px;width:100%}
+#channels{display:none;grid-template-columns:1fr;gap:0;margin-top:10px}.layout.chan-open #channels{display:grid}.layout.side-off aside{margin-left:0;opacity:1;pointer-events:auto}
+.ch{margin:0;padding:8px 6px}.ch .acts{margin-left:auto}
 .ch .acts a,.ch .acts button{padding:5px 10px;border:1px solid var(--line)}
 .note{margin-top:10px}
 main{padding:18px 12px 44px}
@@ -120,7 +124,7 @@ main{padding:18px 12px 44px}
 <aside>
 <a class="brandrow" href="https://github.com/lambda23kimi/calendar" title="GitHub 仓库"><img src="__AVATAR__" alt="Lambda23"><span>Lambda23 Calendar</span></a>
 <div class="langrow" role="group" aria-label="Language"><button data-lang="zh">简体</button><button data-lang="tw">繁體</button><button data-lang="en">EN</button><button data-lang="ja">日本語</button><button data-lang="es">ES</button></div>
-<div id="channels" style="margin-top:14px"></div>
+<p class="tagline" id="tagline"></p><p class="legend" id="legend"></p><div id="channels" style="margin-top:14px"></div>
 
 </aside>
 <main>
@@ -136,11 +140,13 @@ main{padding:18px 12px 44px}
 const DATA=__DATA__, BASE="__BASE__";
 const COLORS=[["#1d4ed8","#e3ecfd"],["#9333ea","#f3e8fd"],["#dc2626","#fde8e8"],["#059669","#e0f5ec"],["#ea580c","#fdeee3"],["#0891b2","#e0f4f9"],["#db2777","#fce7f3"],["#65a30d","#ecfccb"],["#7c3aed","#ede9fe"],["#b45309","#fef3c7"],["#0f766e","#ccfbf1"],["#be123c","#ffe4e6"],["#4d7c0f","#f7fee7"],["#1e40af","#dbeafe"]];
 let sel=new Set([0]), view="month", cur=new Date(2027,0,1), nbaOpen=false;
+try{const sv=JSON.parse(localStorage.getItem("l23-sel"));if(Array.isArray(sv))sel=new Set(sv.filter(i=>i>=0&&i<DATA.length));
+const vv=localStorage.getItem("l23-view");if(["week","month","year"].includes(vv)){view=vv;document.querySelectorAll(".views button").forEach(x=>x.classList.toggle("on",x.dataset.v===view))}}catch(e){}
 const STR={
-zh:{today:"今天",week:"周",month:"月",year:"年",sub:"订阅",apple:"Apple 日历订阅",google:"Google 日历订阅",outlook:"Outlook 订阅",copy:"复制订阅链接",copied:"订阅链接已复制，去粘贴到你的日历里面去",prompt:"复制这个订阅链接，粘贴到你的日历里：",allday:"全天",local:"（你的本地时间）",expected:"预计 · ",more:n=>"还有 "+n+" 条",events:n=>n+" 条事件",expTag:"预计窗口",confTag:"日期已定",source:"官方来源",cats:{"财经":"财经","体育":"体育","娱乐":"娱乐"},nbaAll:"NBA 全集",title:"Lambda23 Calendar · 主题订阅日历",locale:"zh-CN"},
-en:{today:"Today",week:"Week",month:"Month",year:"Year",sub:"Subscribe",apple:"Subscribe in Apple Calendar",google:"Subscribe in Google Calendar",outlook:"Subscribe in Outlook",copy:"Copy subscription link",copied:"Link copied — paste it into your calendar app",prompt:"Copy this subscription link into your calendar:",allday:"All day",local:" (your local time)",expected:"Expected · ",more:n=>"+"+n+" more",events:n=>n+" events",expTag:"Expected window",confTag:"Confirmed",source:"Official source",cats:{"财经":"Finance","体育":"Sports","娱乐":"Entertainment"},nbaAll:"NBA All",title:"Lambda23 Calendar · Topic Calendars",locale:"en-US"},
-ja:{today:"今日",week:"週",month:"月",year:"年",sub:"購読",apple:"Appleカレンダーで購読",google:"Googleカレンダーで購読",outlook:"Outlookで購読",copy:"購読リンクをコピー",copied:"リンクをコピーしました。カレンダーに貼り付けてください",prompt:"この購読リンクをカレンダーに貼り付けてください：",allday:"終日",local:"（あなたの現地時間）",expected:"予定 · ",more:n=>"他 "+n+" 件",events:n=>n+" 件",expTag:"予定",confTag:"確定",source:"公式ソース",cats:{"财经":"金融","体育":"スポーツ","娱乐":"エンタメ"},nbaAll:"NBA 全試合",title:"Lambda23 Calendar · テーマ別カレンダー",locale:"ja-JP"},
-tw:{today:"今天",week:"週",month:"月",year:"年",sub:"訂閱",apple:"Apple 行事曆訂閱",google:"Google 日曆訂閱",outlook:"Outlook 訂閱",copy:"複製訂閱連結",copied:"訂閱連結已複製，去貼到你的行事曆裡面去",prompt:"複製這個訂閱連結，貼到你的行事曆裡：",allday:"全天",local:"（你的本地時間）",expected:"預計 · ",more:n=>"還有 "+n+" 條",events:n=>n+" 條事件",expTag:"預計窗口",confTag:"日期已定",source:"官方來源",cats:{"财经":"財經","体育":"體育","娱乐":"娛樂"},nbaAll:"NBA 全集",title:"Lambda23 Calendar · 主題訂閱日曆",locale:"zh-TW"},es:{today:"Hoy",week:"Semana",month:"Mes",year:"Año",sub:"Suscribirse",apple:"Suscribirse en Apple Calendar",google:"Suscribirse en Google Calendar",outlook:"Suscribirse en Outlook",copy:"Copiar enlace de suscripción",copied:"Enlace copiado: pégalo en tu calendario",prompt:"Copia este enlace de suscripción en tu calendario:",allday:"Todo el día",local:" (tu hora local)",expected:"Previsto · ",more:n=>"+"+n+" más",events:n=>n+" eventos",expTag:"Fecha prevista",confTag:"Confirmado",source:"Fuente oficial",cats:{"财经":"Finanzas","体育":"Deportes","娱乐":"Entretenimiento"},nbaAll:"NBA Todo",title:"Lambda23 Calendar · Calendarios por tema",locale:"es-ES"}};
+zh:{tagline:"免费主题日历 · 订阅一次，日期变动自动更新",legend:"虚线 = 预计日期，官宣后自动修正",allSub:"全部主题",empty:"没有选中任何主题，勾选左侧主题即可预览",today:"今天",week:"周",month:"月",year:"年",sub:"订阅",apple:"Apple 日历订阅",google:"Google 日历订阅",outlook:"Outlook 订阅",copy:"复制订阅链接",copied:"订阅链接已复制，去粘贴到你的日历里面去",prompt:"复制这个订阅链接，粘贴到你的日历里：",allday:"全天",local:"（你的本地时间）",expected:"预计 · ",more:n=>"还有 "+n+" 条",events:n=>n+" 条事件",expTag:"预计窗口",confTag:"日期已定",source:"官方来源",cats:{"财经":"财经","体育":"体育","娱乐":"娱乐"},nbaAll:"NBA 全集",title:"Lambda23 Calendar · 主题订阅日历",locale:"zh-CN"},
+en:{tagline:"Free topic calendars · Subscribe once, dates update automatically",legend:"Dashed = expected date, corrected when announced",allSub:"All Topics",empty:"No topics selected — tick topics on the left to preview",today:"Today",week:"Week",month:"Month",year:"Year",sub:"Subscribe",apple:"Subscribe in Apple Calendar",google:"Subscribe in Google Calendar",outlook:"Subscribe in Outlook",copy:"Copy subscription link",copied:"Link copied — paste it into your calendar app",prompt:"Copy this subscription link into your calendar:",allday:"All day",local:" (your local time)",expected:"Expected · ",more:n=>"+"+n+" more",events:n=>n+" events",expTag:"Expected window",confTag:"Confirmed",source:"Official source",cats:{"财经":"Finance","体育":"Sports","娱乐":"Entertainment"},nbaAll:"NBA All",title:"Lambda23 Calendar · Topic Calendars",locale:"en-US"},
+ja:{tagline:"無料テーマカレンダー · 一度購読すれば日程変更も自動更新",legend:"破線 = 予定日、正式発表後に自動修正",allSub:"全テーマ",empty:"テーマが選択されていません。左で選んでください",today:"今日",week:"週",month:"月",year:"年",sub:"購読",apple:"Appleカレンダーで購読",google:"Googleカレンダーで購読",outlook:"Outlookで購読",copy:"購読リンクをコピー",copied:"リンクをコピーしました。カレンダーに貼り付けてください",prompt:"この購読リンクをカレンダーに貼り付けてください：",allday:"終日",local:"（あなたの現地時間）",expected:"予定 · ",more:n=>"他 "+n+" 件",events:n=>n+" 件",expTag:"予定",confTag:"確定",source:"公式ソース",cats:{"财经":"金融","体育":"スポーツ","娱乐":"エンタメ"},nbaAll:"NBA 全試合",title:"Lambda23 Calendar · テーマ別カレンダー",locale:"ja-JP"},
+tw:{tagline:"免費主題日曆 · 訂閱一次，日期變動自動更新",legend:"虛線 = 預計日期，官宣後自動修正",allSub:"全部主題",empty:"沒有選中任何主題，勾選左側主題即可預覽",today:"今天",week:"週",month:"月",year:"年",sub:"訂閱",apple:"Apple 行事曆訂閱",google:"Google 日曆訂閱",outlook:"Outlook 訂閱",copy:"複製訂閱連結",copied:"訂閱連結已複製，去貼到你的行事曆裡面去",prompt:"複製這個訂閱連結，貼到你的行事曆裡：",allday:"全天",local:"（你的本地時間）",expected:"預計 · ",more:n=>"還有 "+n+" 條",events:n=>n+" 條事件",expTag:"預計窗口",confTag:"日期已定",source:"官方來源",cats:{"财经":"財經","体育":"體育","娱乐":"娛樂"},nbaAll:"NBA 全集",title:"Lambda23 Calendar · 主題訂閱日曆",locale:"zh-TW"},es:{tagline:"Calendarios temáticos gratuitos · Suscríbete una vez y las fechas se actualizan solas",legend:"Discontinua = fecha prevista, se corrige al anunciarse",allSub:"Todos los temas",empty:"Sin temas seleccionados: marca temas a la izquierda",today:"Hoy",week:"Semana",month:"Mes",year:"Año",sub:"Suscribirse",apple:"Suscribirse en Apple Calendar",google:"Suscribirse en Google Calendar",outlook:"Suscribirse en Outlook",copy:"Copiar enlace de suscripción",copied:"Enlace copiado: pégalo en tu calendario",prompt:"Copia este enlace de suscripción en tu calendario:",allday:"Todo el día",local:" (tu hora local)",expected:"Previsto · ",more:n=>"+"+n+" más",events:n=>n+" eventos",expTag:"Fecha prevista",confTag:"Confirmado",source:"Fuente oficial",cats:{"财经":"Finanzas","体育":"Deportes","娱乐":"Entretenimiento"},nbaAll:"NBA Todo",title:"Lambda23 Calendar · Calendarios por tema",locale:"es-ES"}};
 let LANG=(()=>{try{const v=localStorage.getItem("l23-lang");return["zh","tw","en","ja","es"].includes(v)?v:null}catch(e){return null}})()||(()=>{const l=(navigator.language||"en").toLowerCase();if(l.startsWith("zh-tw")||l.startsWith("zh-hk")||l.startsWith("zh-mo")||l.includes("hant"))return"tw";if(l.startsWith("zh"))return"zh";if(l.startsWith("ja"))return"ja";if(l.startsWith("es"))return"es";return"en"})();
 const T=()=>STR[LANG];
 const cName=c=>LANG==="zh"?c.name:(c["name_"+LANG]||c.name);
@@ -152,12 +158,12 @@ function applyLang(){
  $("#todayBtn").textContent=T().today;
  document.querySelectorAll(".views button").forEach(b=>b.textContent=T()[b.dataset.v]);
  document.querySelectorAll(".langrow button").forEach(b=>b.classList.toggle("on",b.dataset.lang===LANG));
- renderChannels();render();if(lastDetail)showDetail(lastDetail);
+ $("#tagline").textContent=T().tagline;$("#legend").textContent=T().legend;renderChannels();render();if(lastDetail)showDetail(lastDetail);
 }
 document.querySelectorAll(".langrow button").forEach(b=>b.onclick=()=>{LANG=b.dataset.lang;try{localStorage.setItem("l23-lang",LANG)}catch(e){}applyLang()});
 const $=s=>document.querySelector(s), pad=n=>String(n).padStart(2,"0");
 const fmt=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
-function evOn(day){const s=fmt(day);let out=[];DATA.forEach((c,i)=>{if(sel.has(i))c.events.forEach(e=>{const span=e.end?(new Date(e.end)-new Date(e.date))/864e5:0;const hit=span>7?s===e.date:(e.date<=s&&s<=(e.end||e.date));if(hit)out.push({...e,ci:i})})});const seen=new Set();return out.filter(e=>{const k=e.title+"|"+e.date;if(seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>a.date<b.date?-1:1)}
+function evOn(day){const s=fmt(day);let out=[];DATA.forEach((c,i)=>{if(sel.has(i))c.events.forEach(e=>{const span=e.end?(new Date(e.end)-new Date(e.date))/864e5:0;const hit=span>7?s===e.date:(e.date<=s&&s<=(e.end||e.date));if(hit)out.push({...e,ci:i})})});const seen=new Set();return out.filter(e=>{const p=e.title.replace(" vs ","|").replace(" @ ","|").split("|");const k=(p.length===2&&e.dt)?e.dt+"|"+p.slice().sort().join("|"):e.title+"|"+e.date;if(seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>a.date<b.date?-1:1)}
 function timeStr(e){if(!e.dt)return T().allday;return new Date(e.dt).toLocaleString(T().locale,{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false})+T().local}
 let toastTimer;function toast(msg){const t=$("#toast");t.textContent=msg;t.className="show";clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.className="",2600)}
 function subMenu(b,slug,name){
@@ -170,7 +176,7 @@ function subMenu(b,slug,name){
    <button type="button">${T().copy}</button>`;
   document.body.appendChild(m);
   const r=b.getBoundingClientRect();
-  m.style.left=Math.min(r.left,innerWidth-230)+"px";m.style.top=(r.bottom+6)+"px";
+  m.style.left=Math.max(8,Math.min(r.left,innerWidth-230))+"px";const mh=m.offsetHeight;m.style.top=(r.bottom+6+mh>innerHeight?Math.max(8,r.top-mh-6):r.bottom+6)+"px";
   m.querySelector("button").onclick=async()=>{m.remove();
    try{await navigator.clipboard.writeText(url);toast(T().copied)}
    catch(e){prompt(T().prompt,url)}};
@@ -185,7 +191,7 @@ function renderChannels(){
  let lastCat="",html="",i=0;
  while(i<DATA.length){
   const c=DATA[i];
-  if(c.cat&&c.cat!==lastCat){lastCat=c.cat;html+=`<div class="cathead">${T().cats[c.cat]||c.cat}</div>`}
+  if(c.cat&&c.cat!==lastCat){lastCat=c.cat;const cs={"财经":"finance-all","体育":"sports-all","娱乐":"entertainment-all"}[c.cat];html+=`<div class="cathead">${T().cats[c.cat]||c.cat}<button data-sub="${cs}" data-name="${T().cats[c.cat]}">${T().sub}</button></div>`}
   if(c.group){
    const kids=[];let j=i;
    while(j<DATA.length&&DATA[j].group===c.group){kids.push(j);j++}
@@ -196,12 +202,13 @@ function renderChannels(){
   }
   html+=chRow(c,i);i++;
  }
+ html+=`<div class="cathead">${T().allSub}<button data-sub="all" data-name="${T().allSub}">${T().sub}</button></div>`;
  $("#channels").innerHTML=html;
  const tog=$("#grpTog");if(tog)tog.onclick=()=>{nbaOpen=!nbaOpen;renderChannels()};
- document.querySelectorAll(".ch input").forEach(b=>b.onchange=()=>{b.checked?sel.add(+b.dataset.i):sel.delete(+b.dataset.i);renderChannels();render()});
+ document.querySelectorAll(".ch input").forEach(b=>b.onchange=()=>{b.checked?sel.add(+b.dataset.i):sel.delete(+b.dataset.i);try{localStorage.setItem("l23-sel",JSON.stringify([...sel]))}catch(e){}renderChannels();render()});
  document.querySelectorAll("[data-sub]").forEach(b=>b.onclick=ev=>{ev.stopPropagation();subMenu(b,b.dataset.sub,b.dataset.name)});
 }
-document.querySelectorAll(".views button").forEach(b=>b.onclick=()=>{view=b.dataset.v;document.querySelectorAll(".views button").forEach(x=>x.classList.toggle("on",x===b));render()});
+document.querySelectorAll(".views button").forEach(b=>b.onclick=()=>{view=b.dataset.v;try{localStorage.setItem("l23-view",view)}catch(e){}document.querySelectorAll(".views button").forEach(x=>x.classList.toggle("on",x===b));render()});
 $("#prev").onclick=()=>move(-1);$("#next").onclick=()=>move(1);
 $("#todayBtn").onclick=()=>{cur=new Date();if(cur.getFullYear()<2027)cur=new Date(2027,0,1);render()};
 function move(n){if(view==="month")cur=new Date(cur.getFullYear(),cur.getMonth()+n,1);
@@ -211,16 +218,21 @@ function cellHTML(day,dim,limit){
  const evs=evOn(day),today=fmt(day)===fmt(new Date());
  let h=`<div class="cell ${dim?'dim':''} ${today?'today':''}"><div class="d">${day.getDate()}</div>`;
  evs.slice(0,limit).forEach(e=>{const c=COLORS[e.ci%COLORS.length];h+=`<button class="ev ${e.status==='expected'?'exp':''}" style="--fg:${c[0]};--bg2:${c[1]}" data-t="${encodeURIComponent(e.title)}" data-d="${e.date}" data-ci="${e.ci}">${e.status==='expected'?T().expected:''}${eTitle(e)}</button>`});
- if(evs.length>limit)h+=`<div class="more">${T().more(evs.length-limit)}</div>`;
+ if(evs.length>limit)h+=`<button class="more" data-day="${fmt(day)}">${T().more(evs.length-limit)}</button>`;
  return h+"</div>"}
 let lastDetail=null;
 function showDetail(e){lastDetail=e;const d=$("#detail");d.className="detail show";
  d.innerHTML=`<h3>${eTitle(e)}</h3><div class="meta">${e.date}${e.end&&e.end!==e.date?" – "+e.end:""} · ${timeStr(e)} <span class="tag ${e.status==='expected'?'exp':''}">${e.status==='expected'?T().expTag:T().confTag}</span></div><p>${eNote(e)}</p>${eBrief(e)?`<p>${eBrief(e)}</p>`:""}${e.src?`<p><a href="${e.src}" target="_blank" rel="noopener">${T().source}</a></p>`:""}`}
-function bindEv(){document.querySelectorAll(".ev").forEach(b=>b.onclick=()=>{
+function showDay(ds){const day=new Date(ds+"T12:00:00"),evs=evOn(day),d=$("#detail");lastDetail=null;d.className="detail show";
+ d.innerHTML=`<h3>${day.toLocaleDateString(T().locale,{month:"long",day:"numeric",weekday:"short"})}</h3>`+evs.map(e=>{const c=COLORS[e.ci%COLORS.length];return `<button class="ev ${e.status==='expected'?'exp':''}" style="--fg:${c[0]};--bg2:${c[1]};white-space:normal;font-size:13.5px" data-t="${encodeURIComponent(e.title)}" data-d="${e.date}" data-ci="${e.ci}">${e.status==='expected'?T().expected:''}${eTitle(e)}</button>`}).join("");
+ bindEv();d.scrollIntoView({behavior:"smooth",block:"nearest"})}
+function bindEv(){document.querySelectorAll(".more").forEach(b=>b.onclick=()=>showDay(b.dataset.day));
+ document.querySelectorAll(".ev").forEach(b=>b.onclick=()=>{
  const e=DATA[+b.dataset.ci].events.find(x=>x.title===decodeURIComponent(b.dataset.t)&&x.date===b.dataset.d);if(!e)return;showDetail(e);
  $("#detail").scrollIntoView({behavior:"smooth",block:"nearest"})})}
 function render(){
  const y=cur.getFullYear(),m=cur.getMonth(),cal=$("#cal");
+ if(!sel.size){cal.innerHTML=`<div class="empty">${T().empty}</div>`;return}
  if(view==="month"){
   $("#title").textContent=new Date(y,m,1).toLocaleDateString(T().locale,{year:"numeric",month:"long"});
   const first=new Date(y,m,1),start=new Date(y,m,1-((first.getDay()+6)%7));
@@ -252,7 +264,7 @@ function render(){
  }
  bindEv();
 }
-$("#sideBtn").onclick=()=>document.querySelector(".layout").classList.toggle("side-off");
+$("#sideBtn").onclick=()=>{const L=document.querySelector(".layout");if(innerWidth<=860)L.classList.toggle("chan-open");else L.classList.toggle("side-off")};
 applyLang();
 </script></body></html>
 """

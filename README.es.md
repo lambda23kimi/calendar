@@ -14,37 +14,37 @@ Versión web: https://lambda23kimi.github.io/calendar/ (chino simplificado / tra
 
 | Tema | Contenido | Enlace |
 |---|---|---|
-| Macro destacado | Decisiones de la Fed, ventanas de política de China, Davos, FMI: solo lo importante. | `https://lambda23kimi.github.io/calendar/major.es.ics` |
-| Bancos centrales | Decisiones de tipos de la Fed, el BCE, el Banco de Inglaterra y el Banco de Japón, incl. diagrama de puntos e informes. | `https://lambda23kimi.github.io/calendar/central-banks.es.ics` |
-| Datos de China | IPC, PMI, PIB, LPR, comercio exterior, M2/TSF según calendarios oficiales. | `https://lambda23kimi.github.io/calendar/china-data.es.ics` |
-| Datos de EE. UU. | Nóminas no agrícolas, IPC, PCE, PIB, ventas minoristas, ISM PMI (BLS y BEA). | `https://lambda23kimi.github.io/calendar/us-data.es.ics` |
+| Macro destacado | Decisiones de la Fed, ventanas de política de China, Davos, FMI: solo lo importante. | [Suscribirse](webcal://lambda23kimi.github.io/calendar/major.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/major.es.ics) · `https://lambda23kimi.github.io/calendar/major.es.ics` |
+| Bancos centrales | Decisiones de tipos de la Fed, el BCE, el Banco de Inglaterra y el Banco de Japón, incl. diagrama de puntos e informes. | [Suscribirse](webcal://lambda23kimi.github.io/calendar/central-banks.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/central-banks.es.ics) · `https://lambda23kimi.github.io/calendar/central-banks.es.ics` |
+| Datos de China | IPC, PMI, PIB, LPR, comercio exterior, M2/TSF según calendarios oficiales. | [Suscribirse](webcal://lambda23kimi.github.io/calendar/china-data.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/china-data.es.ics) · `https://lambda23kimi.github.io/calendar/china-data.es.ics` |
+| Datos de EE. UU. | Nóminas no agrícolas, IPC, PCE, PIB, ventas minoristas, ISM PMI (BLS y BEA). | [Suscribirse](webcal://lambda23kimi.github.io/calendar/us-data.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/us-data.es.ics) · `https://lambda23kimi.github.io/calendar/us-data.es.ics` |
 
 ### Deportes
 
 | Tema | Contenido | Enlace |
 |---|---|---|
-| NBA Lakers | Calendario restante de Los Angeles Lakers 2026-27, local/visitante y horas. | `https://lambda23kimi.github.io/calendar/nba-lakers.es.ics` |
-| NBA Warriors | Calendario restante de Golden State Warriors 2026-27. | `https://lambda23kimi.github.io/calendar/nba-warriors.es.ics` |
-| NBA Bulls | Calendario restante de Chicago Bulls 2026-27. | `https://lambda23kimi.github.io/calendar/nba-bulls.es.ics` |
-| NBA Celtics | Calendario restante de Boston Celtics 2026-27. | `https://lambda23kimi.github.io/calendar/nba-celtics.es.ics` |
-| NBA Knicks | Calendario restante de New York Knicks 2026-27. | `https://lambda23kimi.github.io/calendar/nba-knicks.es.ics` |
-| Eventos NBA | All-Star, cierre de traspasos, play-in, playoffs, Finales y draft. | `https://lambda23kimi.github.io/calendar/nba-league.es.ics` |
-| Calendario F1 | Los 24 Grandes Premios de 2027, fechas y horas de salida (FIA). | `https://lambda23kimi.github.io/calendar/f1.es.ics` |
-| Champions League | Eliminatorias y final de la UEFA Champions League 2026/27. | `https://lambda23kimi.github.io/calendar/ucl.es.ics` |
+| NBA Lakers | Calendario restante de Los Angeles Lakers 2026-27, local/visitante y horas. | [Suscribirse](webcal://lambda23kimi.github.io/calendar/nba-lakers.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/nba-lakers.es.ics) · `https://lambda23kimi.github.io/calendar/nba-lakers.es.ics` |
+| NBA Warriors | Calendario restante de Golden State Warriors 2026-27. | [Suscribirse](webcal://lambda23kimi.github.io/calendar/nba-warriors.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/nba-warriors.es.ics) · `https://lambda23kimi.github.io/calendar/nba-warriors.es.ics` |
+| NBA Bulls | Calendario restante de Chicago Bulls 2026-27. | [Suscribirse](webcal://lambda23kimi.github.io/calendar/nba-bulls.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/nba-bulls.es.ics) · `https://lambda23kimi.github.io/calendar/nba-bulls.es.ics` |
+| NBA Celtics | Calendario restante de Boston Celtics 2026-27. | [Suscribirse](webcal://lambda23kimi.github.io/calendar/nba-celtics.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/nba-celtics.es.ics) · `https://lambda23kimi.github.io/calendar/nba-celtics.es.ics` |
+| NBA Knicks | Calendario restante de New York Knicks 2026-27. | [Suscribirse](webcal://lambda23kimi.github.io/calendar/nba-knicks.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/nba-knicks.es.ics) · `https://lambda23kimi.github.io/calendar/nba-knicks.es.ics` |
+| Eventos NBA | All-Star, cierre de traspasos, play-in, playoffs, Finales y draft. | [Suscribirse](webcal://lambda23kimi.github.io/calendar/nba-league.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/nba-league.es.ics) · `https://lambda23kimi.github.io/calendar/nba-league.es.ics` |
+| Calendario F1 | Los 24 Grandes Premios de 2027, fechas y horas de salida (FIA). | [Suscribirse](webcal://lambda23kimi.github.io/calendar/f1.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/f1.es.ics) · `https://lambda23kimi.github.io/calendar/f1.es.ics` |
+| Champions League | Eliminatorias y final de la UEFA Champions League 2026/27. | [Suscribirse](webcal://lambda23kimi.github.io/calendar/ucl.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/ucl.es.ics) · `https://lambda23kimi.github.io/calendar/ucl.es.ics` |
 
 ### Entretenimiento
 
 | Tema | Contenido | Enlace |
 |---|---|---|
-| Lanzamientos de juegos | Fechas de lanzamiento de grandes juegos de 2027, confirmado vs previsto. | `https://lambda23kimi.github.io/calendar/games.es.ics` |
-| Esports | Eventos principales de LoL, CS2, Valorant y Dota. | `https://lambda23kimi.github.io/calendar/esports.es.ics` |
+| Lanzamientos de juegos | Fechas de lanzamiento de grandes juegos de 2027, confirmado vs previsto. | [Suscribirse](webcal://lambda23kimi.github.io/calendar/games.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/games.es.ics) · `https://lambda23kimi.github.io/calendar/games.es.ics` |
+| Esports | Eventos principales de LoL, CS2, Valorant y Dota. | [Suscribirse](webcal://lambda23kimi.github.io/calendar/esports.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/esports.es.ics) · `https://lambda23kimi.github.io/calendar/esports.es.ics` |
 
 ### Colecciones
 
 | Tema | Contenido | Enlace |
 |---|---|---|
-| NBA Todo | Cinco equipos + eventos de la liga, sin duplicados | `https://lambda23kimi.github.io/calendar/nba-all.es.ics` |
-| Todos los temas | Los 14 temas combinados | `https://lambda23kimi.github.io/calendar/all.es.ics` |
+| NBA Todo | Cinco equipos + eventos de la liga, sin duplicados | [Suscribirse](webcal://lambda23kimi.github.io/calendar/nba-all.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/nba-all.es.ics) · `https://lambda23kimi.github.io/calendar/nba-all.es.ics` |
+| Todos los temas | Los 14 temas combinados | [Suscribirse](webcal://lambda23kimi.github.io/calendar/all.es.ics) · [Suscribirse](webcal://lambda23kimi.github.io/calendar/all.es.ics) · `https://lambda23kimi.github.io/calendar/all.es.ics` |
 
 Habrá más temas. ¿Quieres alguno? Abre un Issue o inicia una Discussion.
 

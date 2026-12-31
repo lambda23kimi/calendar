@@ -1,8 +1,5 @@
 #!/usr/bin/env python3
-"""Lambda23 Calendar：四主题事件数据 -> dist/ 下 4 条 .ics + 落地页。
-数据来源：data/events.json（宏观重磅/全球央行）、data/china-data-events.json、data/us-data-events.json。
-发布时把 dist/ 推到 GitHub Pages，订阅链接形如 https://<user>.github.io/calendar/<channel>.ics
-"""
+"""Lambda23 Calendar：channels.json 注册表 + data/ 事件数据 -> dist/ 五语 .ics + 落地页。"""
 import json, base64, shutil
 from datetime import datetime, date, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -127,16 +124,44 @@ for idx, (slug, name, desc, evs, cat, _c) in enumerate(channels):
          "brief_en": e.get("brief_en"), "brief_ja": e.get("brief_ja"),
          "brief_tw": e.get("brief_tw"), "brief_es": e.get("brief_es")} for e in evs]})
 _by_slug = {c[0]: c for c in channels}
+def _game_key(e):
+    t = e["title"].replace(" vs ", "|").replace(" @ ", "|")
+    parts = t.split("|")
+    return (e.get("dt"), tuple(sorted(parts))) if len(parts) == 2 and e.get("dt") else None
 def _merge(slugs):
-    seen, out = set(), []
+    seen, games, out = set(), set(), []
     for sl in slugs:
         for e in _by_slug[sl][3]:
             if e["id"] in seen: continue
-            seen.add(e["id"]); out.append(e)
+            gk = _game_key(e)
+            if gk and gk in games: continue
+            seen.add(e["id"])
+            if gk: games.add(gk)
+            out.append(e)
     return sorted(out, key=lambda x: (x["date"], x.get("dt") or ""))
+# 构建门禁：数据问题直接失败，不静默产出错误 feed
+_all = [e for c in channels for e in _by_slug[c[0]][3]]
+for c in channels:
+    _ids = [e["id"] for e in _by_slug[c[0]][3]]
+    assert len(_ids) == len(set(_ids)), f"频道内事件 ID 重复: {c[0]}"
+for e in _all:
+    assert e["status"] in ("confirmed", "expected"), f"status 非法: {e['id']}"
+    assert not e.get("end") or e["end"] >= e["date"], f"end<date: {e['id']}"
+    if e.get("dt"):
+        assert datetime.fromisoformat(e["dt"]).tzinfo, f"dt 缺时区偏移: {e['id']}"
+    for lang in ("en", "ja", "tw", "es"):
+        assert e.get(f"title_{lang}") and e.get(f"note_{lang}"), f"漏译 {lang}: {e['id']}"
 COLL_NAMES = {"nba-all": {"zh": "NBA 全集", "tw": "NBA 全集", "en": "NBA All", "ja": "NBA 全試合", "es": "NBA Todo"},
+              "finance-all": {"zh": "财经全集", "tw": "財經全集", "en": "Finance All", "ja": "金融すべて", "es": "Finanzas Todo"},
+              "sports-all": {"zh": "体育全集", "tw": "體育全集", "en": "Sports All", "ja": "スポーツすべて", "es": "Deportes Todo"},
+              "entertainment-all": {"zh": "娱乐全集", "tw": "娛樂全集", "en": "Entertainment All", "ja": "エンタメすべて", "es": "Entretenimiento Todo"},
               "all": {"zh": "全部主题", "tw": "全部主題", "en": "All Topics", "ja": "全テーマ", "es": "Todos los temas"}}
+_cat = {}
+for _c in _registry: _cat.setdefault(_c["cat"], []).append(_c["slug"])
 for _slug, _evs, _color in [("nba-all", _merge(["nba-lakers","nba-warriors","nba-bulls","nba-celtics","nba-knicks","nba-league"]), "#ea580c"),
+                            ("finance-all", _merge(_cat["财经"]), "#1d4ed8"),
+                            ("sports-all", _merge(_cat["体育"]), "#ea580c"),
+                            ("entertainment-all", _merge(_cat["娱乐"]), "#4d7c0f"),
                             ("all", _merge([c[0] for c in channels]), "#14181f")]:
     for lang in LANG_SUFFIX:
         (DIST / f"{_slug}{LANG_SUFFIX[lang]}.ics").write_text(

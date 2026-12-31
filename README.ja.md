@@ -15,37 +15,37 @@
 
 | テーマ | 内容 | リンク |
 |---|---|---|
-| マクロ・ハイライト | FOMC、中国の政策ウィンドウ、ダボス、IMFなど重要イベントのみ。 | `https://lambda23kimi.github.io/calendar/major.ja.ics` |
-| 中央銀行 | FRB・ECB・英中銀・日銀の年間政策決定会合（ドット・プロット、報告書回含む）。 | `https://lambda23kimi.github.io/calendar/central-banks.ja.ics` |
-| 中国経済指標 | CPI・PMI・GDP・LPR・貿易・M2/社会融資総量（統計局・人民銀行の公式日程）。 | `https://lambda23kimi.github.io/calendar/china-data.ja.ics` |
-| 米国経済指標 | 雇用統計・CPI・PCE・GDP・小売売上高・ISM PMI（BLS・BEA公式）。 | `https://lambda23kimi.github.io/calendar/us-data.ja.ics` |
+| マクロ・ハイライト | FOMC、中国の政策ウィンドウ、ダボス、IMFなど重要イベントのみ。 | [購読](webcal://lambda23kimi.github.io/calendar/major.ja.ics) · [購読](webcal://lambda23kimi.github.io/calendar/major.ja.ics) · `https://lambda23kimi.github.io/calendar/major.ja.ics` |
+| 中央銀行 | FRB・ECB・英中銀・日銀の年間政策決定会合（ドット・プロット、報告書回含む）。 | [購読](webcal://lambda23kimi.github.io/calendar/central-banks.ja.ics) · [購読](webcal://lambda23kimi.github.io/calendar/central-banks.ja.ics) · `https://lambda23kimi.github.io/calendar/central-banks.ja.ics` |
+| 中国経済指標 | CPI・PMI・GDP・LPR・貿易・M2/社会融資総量（統計局・人民銀行の公式日程）。 | [購読](webcal://lambda23kimi.github.io/calendar/china-data.ja.ics) · [購読](webcal://lambda23kimi.github.io/calendar/china-data.ja.ics) · `https://lambda23kimi.github.io/calendar/china-data.ja.ics` |
+| 米国経済指標 | 雇用統計・CPI・PCE・GDP・小売売上高・ISM PMI（BLS・BEA公式）。 | [購読](webcal://lambda23kimi.github.io/calendar/us-data.ja.ics) · [購読](webcal://lambda23kimi.github.io/calendar/us-data.ja.ics) · `https://lambda23kimi.github.io/calendar/us-data.ja.ics` |
 
 ### スポーツ
 
 | テーマ | 内容 | リンク |
 |---|---|---|
-| NBA レイカーズ | ロサンゼルス・レイカーズ 2026-27残り日程（ホーム/アウェイ、開始時刻）。 | `https://lambda23kimi.github.io/calendar/nba-lakers.ja.ics` |
-| NBA ウォリアーズ | ゴールデンステート・ウォリアーズ 2026-27残り日程。 | `https://lambda23kimi.github.io/calendar/nba-warriors.ja.ics` |
-| NBA ブルズ | シカゴ・ブルズ 2026-27残り日程。 | `https://lambda23kimi.github.io/calendar/nba-bulls.ja.ics` |
-| NBA セルティックス | ボストン・セルティックス 2026-27残り日程。 | `https://lambda23kimi.github.io/calendar/nba-celtics.ja.ics` |
-| NBA ニックス | ニューヨーク・ニックス 2026-27残り日程。 | `https://lambda23kimi.github.io/calendar/nba-knicks.ja.ics` |
-| NBA イベント | オールスター、トレード期限、プレーイン、プレーオフ、ファイナル、ドラフト。 | `https://lambda23kimi.github.io/calendar/nba-league.ja.ics` |
-| F1 カレンダー | 2027年全24戦の開催日とスタート時刻（FIA公式）。 | `https://lambda23kimi.github.io/calendar/f1.ja.ics` |
-| チャンピオンズリーグ | 2026/27 UEFAチャンピオンズリーグ決勝トーナメントと決勝。 | `https://lambda23kimi.github.io/calendar/ucl.ja.ics` |
+| NBA レイカーズ | ロサンゼルス・レイカーズ 2026-27残り日程（ホーム/アウェイ、開始時刻）。 | [購読](webcal://lambda23kimi.github.io/calendar/nba-lakers.ja.ics) · [購読](webcal://lambda23kimi.github.io/calendar/nba-lakers.ja.ics) · `https://lambda23kimi.github.io/calendar/nba-lakers.ja.ics` |
+| NBA ウォリアーズ | ゴールデンステート・ウォリアーズ 2026-27残り日程。 | [購読](webcal://lambda23kimi.github.io/calendar/nba-warriors.ja.ics) · [購読](webcal://lambda23kimi.github.io/calendar/nba-warriors.ja.ics) · `https://lambda23kimi.github.io/calendar/nba-warriors.ja.ics` |
+| NBA ブルズ | シカゴ・ブルズ 2026-27残り日程。 | [購読](webcal://lambda23kimi.github.io/calendar/nba-bulls.ja.ics) · [購読](webcal://lambda23kimi.github.io/calendar/nba-bulls.ja.ics) · `https://lambda23kimi.github.io/calendar/nba-bulls.ja.ics` |
+| NBA セルティックス | ボストン・セルティックス 2026-27残り日程。 | [購読](webcal://lambda23kimi.github.io/calendar/nba-celtics.ja.ics) · [購読](webcal://lambda23kimi.github.io/calendar/nba-celtics.ja.ics) · `https://lambda23kimi.github.io/calendar/nba-celtics.ja.ics` |
+| NBA ニックス | ニューヨーク・ニックス 2026-27残り日程。 | [購読](webcal://lambda23kimi.github.io/calendar/nba-knicks.ja.ics) · [購読](webcal://lambda23kimi.github.io/calendar/nba-knicks.ja.ics) · `https://lambda23kimi.github.io/calendar/nba-knicks.ja.ics` |
+| NBA イベント | オールスター、トレード期限、プレーイン、プレーオフ、ファイナル、ドラフト。 | [購読](webcal://lambda23kimi.github.io/calendar/nba-league.ja.ics) · [購読](webcal://lambda23kimi.github.io/calendar/nba-league.ja.ics) · `https://lambda23kimi.github.io/calendar/nba-league.ja.ics` |
+| F1 カレンダー | 2027年全24戦の開催日とスタート時刻（FIA公式）。 | [購読](webcal://lambda23kimi.github.io/calendar/f1.ja.ics) · [購読](webcal://lambda23kimi.github.io/calendar/f1.ja.ics) · `https://lambda23kimi.github.io/calendar/f1.ja.ics` |
+| チャンピオンズリーグ | 2026/27 UEFAチャンピオンズリーグ決勝トーナメントと決勝。 | [購読](webcal://lambda23kimi.github.io/calendar/ucl.ja.ics) · [購読](webcal://lambda23kimi.github.io/calendar/ucl.ja.ics) · `https://lambda23kimi.github.io/calendar/ucl.ja.ics` |
 
 ### エンタメ
 
 | テーマ | 内容 | リンク |
 |---|---|---|
-| ゲーム発売日 | 2027年大型タイトルの発売日（確定／予定を区別）。 | `https://lambda23kimi.github.io/calendar/games.ja.ics` |
-| eスポーツ | LoL・CS2・Valorant・Dotaの主要大会。 | `https://lambda23kimi.github.io/calendar/esports.ja.ics` |
+| ゲーム発売日 | 2027年大型タイトルの発売日（確定／予定を区別）。 | [購読](webcal://lambda23kimi.github.io/calendar/games.ja.ics) · [購読](webcal://lambda23kimi.github.io/calendar/games.ja.ics) · `https://lambda23kimi.github.io/calendar/games.ja.ics` |
+| eスポーツ | LoL・CS2・Valorant・Dotaの主要大会。 | [購読](webcal://lambda23kimi.github.io/calendar/esports.ja.ics) · [購読](webcal://lambda23kimi.github.io/calendar/esports.ja.ics) · `https://lambda23kimi.github.io/calendar/esports.ja.ics` |
 
 ### コレクション
 
 | テーマ | 内容 | リンク |
 |---|---|---|
-| NBA 全試合 | 5チーム＋リーグイベント（重複除去） | `https://lambda23kimi.github.io/calendar/nba-all.ja.ics` |
-| 全テーマ | 全14テーマ統合 | `https://lambda23kimi.github.io/calendar/all.ja.ics` |
+| NBA 全試合 | 5チーム＋リーグイベント（重複除去） | [購読](webcal://lambda23kimi.github.io/calendar/nba-all.ja.ics) · [購読](webcal://lambda23kimi.github.io/calendar/nba-all.ja.ics) · `https://lambda23kimi.github.io/calendar/nba-all.ja.ics` |
+| 全テーマ | 全14テーマ統合 | [購読](webcal://lambda23kimi.github.io/calendar/all.ja.ics) · [購読](webcal://lambda23kimi.github.io/calendar/all.ja.ics) · `https://lambda23kimi.github.io/calendar/all.ja.ics` |
 
 テーマは順次追加予定。欲しいテーマがあれば Issue か Discussions でどうぞ。
 
