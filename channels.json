@@ -8,7 +8,15 @@
       "filter": {
         "major": true
       },
-      "cat": "财经"
+      "cat": "财经",
+      "name_en": "Macro Highlights",
+      "name_ja": "マクロ・ハイライト",
+      "desc_en": "Fed decisions, China policy windows, Davos, IMF — only the big ones.",
+      "desc_ja": "FOMC、中国の政策ウィンドウ、ダボス、IMFなど重要イベントのみ。",
+      "name_es": "Macro destacado",
+      "desc_es": "Decisiones de la Fed, ventanas de política de China, Davos, FMI: solo lo importante.",
+      "name_tw": "宏觀重磅",
+      "desc_tw": "美聯儲議息、中國政策視窗、達沃斯與 IMF 等全年重磅，只挑大事。"
     },
     {
       "slug": "central-banks",
@@ -18,7 +26,15 @@
       "filter": {
         "cat": "central-bank"
       },
-      "cat": "财经"
+      "cat": "财经",
+      "name_en": "Central Banks",
+      "name_ja": "中央銀行",
+      "desc_en": "Fed, ECB, BoE and BoJ rate decisions for the year.",
+      "desc_ja": "FRB・ECB・英中銀・日銀の年間政策決定会合。",
+      "name_es": "Bancos centrales",
+      "desc_es": "Decisiones de tipos de la Fed, el BCE, el Banco de Inglaterra y el Banco de Japón.",
+      "name_tw": "全球央行",
+      "desc_tw": "美聯儲、歐央行、英國央行、日本央行全年議息決議，含點陣圖與報告場次。"
     },
     {
       "slug": "china-data",
@@ -27,7 +43,15 @@
       "file": "data/china-data-events.json",
       "tz": "Asia/Shanghai",
       "time_key": "time_cst",
-      "cat": "财经"
+      "cat": "财经",
+      "name_en": "China Data",
+      "name_ja": "中国経済指標",
+      "desc_en": "CPI, PMI, GDP, LPR, trade, M2/TSF on official schedules.",
+      "desc_ja": "CPI・PMI・GDP・LPR・貿易・M2/社会融資総量（公式日程）。",
+      "name_es": "Datos de China",
+      "desc_es": "IPC, PMI, PIB, LPR, comercio exterior, M2/TSF según calendarios oficiales.",
+      "name_tw": "中國資料",
+      "desc_tw": "CPI、PMI、GDP、LPR、進出口、M2/社融，按統計局與央行官方日程。"
     },
     {
       "slug": "us-data",
@@ -36,77 +60,171 @@
       "file": "data/us-data-events.json",
       "tz": "America/New_York",
       "time_key": "time_et",
-      "cat": "财经"
+      "cat": "财经",
+      "name_en": "US Data",
+      "name_ja": "米国経済指標",
+      "desc_en": "Nonfarm payrolls, CPI, PCE, GDP, retail sales, ISM PMI (BLS & BEA).",
+      "desc_ja": "雇用統計・CPI・PCE・GDP・小売売上高・ISM PMI（BLS・BEA公式）。",
+      "name_es": "Datos de EE. UU.",
+      "desc_es": "Nóminas no agrícolas, IPC, PCE, PIB, ventas minoristas, ISM PMI (BLS y BEA).",
+      "name_tw": "美國資料",
+      "desc_tw": "非農、CPI、PCE、GDP、零售、ISM PMI，按 BLS 與 BEA 官方日程。"
     },
     {
       "slug": "nba-lakers",
       "name": "NBA 湖人",
       "desc": "洛杉矶湖人队 2026-27 赛季剩余赛程，主客场与开球时间。",
       "file": "data/nba-lakers.json",
-      "cat": "体育"
+      "cat": "体育",
+      "name_en": "NBA Lakers",
+      "name_ja": "NBA レイカーズ",
+      "desc_en": "Los Angeles Lakers remaining 2026-27 schedule.",
+      "desc_ja": "ロサンゼルス・レイカーズ 2026-27残り日程。",
+      "group": "NBA",
+      "name_es": "NBA Lakers",
+      "desc_es": "Calendario restante de Los Angeles Lakers 2026-27.",
+      "name_tw": "NBA 湖人",
+      "desc_tw": "洛杉磯湖人隊 2026-27 賽季剩餘賽程，主客場與開球時間。"
     },
     {
       "slug": "nba-warriors",
       "name": "NBA 勇士",
       "desc": "金州勇士队 2026-27 赛季剩余赛程，主客场与开球时间。",
       "file": "data/nba-warriors.json",
-      "cat": "体育"
+      "cat": "体育",
+      "name_en": "NBA Warriors",
+      "name_ja": "NBA ウォリアーズ",
+      "desc_en": "Golden State Warriors remaining 2026-27 schedule.",
+      "desc_ja": "ゴールデンステート・ウォリアーズ 2026-27残り日程。",
+      "group": "NBA",
+      "name_es": "NBA Warriors",
+      "desc_es": "Calendario restante de Golden State Warriors 2026-27.",
+      "name_tw": "NBA 勇士",
+      "desc_tw": "金州勇士隊 2026-27 賽季剩餘賽程，主客場與開球時間。"
     },
     {
       "slug": "nba-bulls",
       "name": "NBA 公牛",
       "desc": "芝加哥公牛队 2026-27 赛季剩余赛程，主客场与开球时间。",
       "file": "data/nba-bulls.json",
-      "cat": "体育"
+      "cat": "体育",
+      "name_en": "NBA Bulls",
+      "name_ja": "NBA ブルズ",
+      "desc_en": "Chicago Bulls remaining 2026-27 schedule.",
+      "desc_ja": "シカゴ・ブルズ 2026-27残り日程。",
+      "group": "NBA",
+      "name_es": "NBA Bulls",
+      "desc_es": "Calendario restante de Chicago Bulls 2026-27.",
+      "name_tw": "NBA 公牛",
+      "desc_tw": "芝加哥公牛隊 2026-27 賽季剩餘賽程，主客場與開球時間。"
     },
     {
       "slug": "nba-celtics",
       "name": "NBA 凯尔特人",
       "desc": "波士顿凯尔特人队 2026-27 赛季剩余赛程，主客场与开球时间。",
       "file": "data/nba-celtics.json",
-      "cat": "体育"
+      "cat": "体育",
+      "name_en": "NBA Celtics",
+      "name_ja": "NBA セルティックス",
+      "desc_en": "Boston Celtics remaining 2026-27 schedule.",
+      "desc_ja": "ボストン・セルティックス 2026-27残り日程。",
+      "group": "NBA",
+      "name_es": "NBA Celtics",
+      "desc_es": "Calendario restante de Boston Celtics 2026-27.",
+      "name_tw": "NBA 凱爾特人",
+      "desc_tw": "波士頓凱爾特人隊 2026-27 賽季剩餘賽程，主客場與開球時間。"
     },
     {
       "slug": "nba-knicks",
       "name": "NBA 尼克斯",
       "desc": "纽约尼克斯队 2026-27 赛季剩余赛程，主客场与开球时间。",
       "file": "data/nba-knicks.json",
-      "cat": "体育"
+      "cat": "体育",
+      "name_en": "NBA Knicks",
+      "name_ja": "NBA ニックス",
+      "desc_en": "New York Knicks remaining 2026-27 schedule.",
+      "desc_ja": "ニューヨーク・ニックス 2026-27残り日程。",
+      "group": "NBA",
+      "name_es": "NBA Knicks",
+      "desc_es": "Calendario restante de New York Knicks 2026-27.",
+      "name_tw": "NBA 尼克斯",
+      "desc_tw": "紐約尼克斯隊 2026-27 賽季剩餘賽程，主客場與開球時間。"
     },
     {
       "slug": "nba-league",
       "name": "NBA 大事",
       "desc": "全明星、交易截止日、附加赛、季后赛、总决赛与选秀等联盟大事件。",
       "file": "data/nba-league.json",
-      "cat": "体育"
+      "cat": "体育",
+      "name_en": "NBA Events",
+      "name_ja": "NBA イベント",
+      "desc_en": "All-Star, trade deadline, play-in, playoffs, Finals, draft.",
+      "desc_ja": "オールスター、トレード期限、プレーイン、プレーオフ、ファイナル、ドラフト。",
+      "group": "NBA",
+      "name_es": "Eventos NBA",
+      "desc_es": "All-Star, cierre de traspasos, play-in, playoffs, Finales y draft.",
+      "name_tw": "NBA 大事",
+      "desc_tw": "全明星、交易截止日、附加賽、季後賽、總決賽與選秀等聯盟大事件。"
     },
     {
       "slug": "f1",
       "name": "F1 赛程",
       "desc": "2027 赛季 24 站大奖赛正赛日期与发车时间，按 FIA 官方赛历。",
       "file": "data/f1.json",
-      "cat": "体育"
+      "cat": "体育",
+      "name_en": "F1 Schedule",
+      "name_ja": "F1 カレンダー",
+      "desc_en": "All 24 Grands Prix of 2027, dates and start times (FIA).",
+      "desc_ja": "2027年全24戦の開催日とスタート時刻（FIA公式）。",
+      "name_es": "Calendario F1",
+      "desc_es": "Los 24 Grandes Premios de 2027, fechas y horas de salida (FIA).",
+      "name_tw": "F1 賽程",
+      "desc_tw": "2027 賽季 24 站大獎賽正賽日期與發車時間，按 FIA 官方賽歷。"
     },
     {
       "slug": "ucl",
       "name": "欧冠焦点",
       "desc": "2026/27 欧冠淘汰赛各轮与决赛日期，按 UEFA 官方日程。",
       "file": "data/ucl.json",
-      "cat": "体育"
+      "cat": "体育",
+      "name_en": "Champions League",
+      "name_ja": "チャンピオンズリーグ",
+      "desc_en": "2026/27 UEFA Champions League knockout rounds and final.",
+      "desc_ja": "2026/27 UEFAチャンピオンズリーグ決勝トーナメントと決勝。",
+      "name_es": "Champions League",
+      "desc_es": "Eliminatorias y final de la UEFA Champions League 2026/27.",
+      "name_tw": "歐冠焦點",
+      "desc_tw": "2026/27 歐冠淘汰賽各輪與決賽日期，按 UEFA 官方日程。"
     },
     {
       "slug": "games",
       "name": "游戏发售",
       "desc": "2027 全球头部大作发售日，已定档与预计窗口分开标注。",
       "file": "data/games.json",
-      "cat": "娱乐"
+      "cat": "娱乐",
+      "name_en": "Game Releases",
+      "name_ja": "ゲーム発売日",
+      "desc_en": "2027 major game release dates, confirmed vs expected.",
+      "desc_ja": "2027年大型タイトルの発売日（確定／予定を区別）。",
+      "name_es": "Lanzamientos de juegos",
+      "desc_es": "Fechas de lanzamiento de grandes juegos de 2027, confirmado vs previsto.",
+      "name_tw": "遊戲發售",
+      "desc_tw": "2027 全球頭部大作發售日，已定檔與預計視窗分開標註。"
     },
     {
       "slug": "esports",
       "name": "电竞大赛",
       "desc": "LoL、CS2、Valorant、Dota 全球头部赛事日期。",
       "file": "data/esports.json",
-      "cat": "娱乐"
+      "cat": "娱乐",
+      "name_en": "Esports",
+      "name_ja": "eスポーツ",
+      "desc_en": "LoL, CS2, Valorant and Dota headline events.",
+      "desc_ja": "LoL・CS2・Valorant・Dotaの主要大会。",
+      "name_es": "Esports",
+      "desc_es": "Eventos principales de LoL, CS2, Valorant y Dota.",
+      "name_tw": "電競大賽",
+      "desc_tw": "LoL、CS2、Valorant、Dota 全球頭部賽事日期。"
     }
   ]
 }
