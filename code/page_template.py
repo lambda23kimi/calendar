@@ -162,7 +162,7 @@ function timeStr(e){if(!e.dt)return T().allday;return new Date(e.dt).toLocaleStr
 let toastTimer;function toast(msg){const t=$("#toast");t.textContent=msg;t.className="show";clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.className="",2600)}
 function subMenu(b,slug,name){
   document.querySelectorAll(".submenu").forEach(m=>m.remove());
-  const url=BASE+"/"+slug+".ics",webcal=url.replace("https://","webcal://");
+  const suf={zh:"",tw:".zh-TW",en:".en",ja:".ja",es:".es"}[LANG];const url=BASE+"/"+slug+suf+".ics",webcal=url.replace("https://","webcal://");
   const m=document.createElement("div");m.className="submenu";
   m.innerHTML=`<a href="${webcal}">${T().apple}</a>
    <a target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcal)}">${T().google}</a>

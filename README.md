@@ -15,37 +15,37 @@ Web version: https://lambda23kimi.github.io/calendar/ (Simplified & Traditional 
 
 | Topic | What's inside | Link |
 |---|---|---|
-| Macro Highlights | Fed decisions, China policy windows, Davos, IMF — only the big ones. | `https://lambda23kimi.github.io/calendar/major.ics` |
-| Central Banks | Fed, ECB, BoE and BoJ rate decisions for the year, incl. dot plot and report sessions. | `https://lambda23kimi.github.io/calendar/central-banks.ics` |
-| China Data | CPI, PMI, GDP, LPR, trade, M2/TSF on official NBS & PBoC schedules. | `https://lambda23kimi.github.io/calendar/china-data.ics` |
-| US Data | Nonfarm payrolls, CPI, PCE, GDP, retail sales, ISM PMI (BLS & BEA). | `https://lambda23kimi.github.io/calendar/us-data.ics` |
+| Macro Highlights | Fed decisions, China policy windows, Davos, IMF — only the big ones. | `https://lambda23kimi.github.io/calendar/major.en.ics` |
+| Central Banks | Fed, ECB, BoE and BoJ rate decisions for the year, incl. dot plot and report sessions. | `https://lambda23kimi.github.io/calendar/central-banks.en.ics` |
+| China Data | CPI, PMI, GDP, LPR, trade, M2/TSF on official NBS & PBoC schedules. | `https://lambda23kimi.github.io/calendar/china-data.en.ics` |
+| US Data | Nonfarm payrolls, CPI, PCE, GDP, retail sales, ISM PMI (BLS & BEA). | `https://lambda23kimi.github.io/calendar/us-data.en.ics` |
 
 ### Sports
 
 | Topic | What's inside | Link |
 |---|---|---|
-| NBA Lakers | Los Angeles Lakers remaining 2026-27 schedule, home/away and tip-off times. | `https://lambda23kimi.github.io/calendar/nba-lakers.ics` |
-| NBA Warriors | Golden State Warriors remaining 2026-27 schedule. | `https://lambda23kimi.github.io/calendar/nba-warriors.ics` |
-| NBA Bulls | Chicago Bulls remaining 2026-27 schedule. | `https://lambda23kimi.github.io/calendar/nba-bulls.ics` |
-| NBA Celtics | Boston Celtics remaining 2026-27 schedule. | `https://lambda23kimi.github.io/calendar/nba-celtics.ics` |
-| NBA Knicks | New York Knicks remaining 2026-27 schedule. | `https://lambda23kimi.github.io/calendar/nba-knicks.ics` |
-| NBA Events | All-Star, trade deadline, play-in, playoffs, Finals and the draft. | `https://lambda23kimi.github.io/calendar/nba-league.ics` |
-| F1 Schedule | All 24 Grands Prix of 2027, dates and start times (FIA). | `https://lambda23kimi.github.io/calendar/f1.ics` |
-| Champions League | 2026/27 UEFA Champions League knockout rounds and final. | `https://lambda23kimi.github.io/calendar/ucl.ics` |
+| NBA Lakers | Los Angeles Lakers remaining 2026-27 schedule, home/away and tip-off times. | `https://lambda23kimi.github.io/calendar/nba-lakers.en.ics` |
+| NBA Warriors | Golden State Warriors remaining 2026-27 schedule. | `https://lambda23kimi.github.io/calendar/nba-warriors.en.ics` |
+| NBA Bulls | Chicago Bulls remaining 2026-27 schedule. | `https://lambda23kimi.github.io/calendar/nba-bulls.en.ics` |
+| NBA Celtics | Boston Celtics remaining 2026-27 schedule. | `https://lambda23kimi.github.io/calendar/nba-celtics.en.ics` |
+| NBA Knicks | New York Knicks remaining 2026-27 schedule. | `https://lambda23kimi.github.io/calendar/nba-knicks.en.ics` |
+| NBA Events | All-Star, trade deadline, play-in, playoffs, Finals and the draft. | `https://lambda23kimi.github.io/calendar/nba-league.en.ics` |
+| F1 Schedule | All 24 Grands Prix of 2027, dates and start times (FIA). | `https://lambda23kimi.github.io/calendar/f1.en.ics` |
+| Champions League | 2026/27 UEFA Champions League knockout rounds and final. | `https://lambda23kimi.github.io/calendar/ucl.en.ics` |
 
 ### Entertainment
 
 | Topic | What's inside | Link |
 |---|---|---|
-| Game Releases | 2027 major game release dates, confirmed vs expected clearly separated. | `https://lambda23kimi.github.io/calendar/games.ics` |
-| Esports | LoL, CS2, Valorant and Dota headline events. | `https://lambda23kimi.github.io/calendar/esports.ics` |
+| Game Releases | 2027 major game release dates, confirmed vs expected clearly separated. | `https://lambda23kimi.github.io/calendar/games.en.ics` |
+| Esports | LoL, CS2, Valorant and Dota headline events. | `https://lambda23kimi.github.io/calendar/esports.en.ics` |
 
 ### Collections
 
 | Topic | What's inside | Link |
 |---|---|---|
-| NBA All | Five teams + league events, deduplicated | `https://lambda23kimi.github.io/calendar/nba-all.ics` |
-| All Topics | All 14 topics merged | `https://lambda23kimi.github.io/calendar/all.ics` |
+| NBA All | Five teams + league events, deduplicated | `https://lambda23kimi.github.io/calendar/nba-all.en.ics` |
+| All Topics | All 14 topics merged | `https://lambda23kimi.github.io/calendar/all.en.ics` |
 
 More topics are on the way. Want a topic? Open an Issue or start a Discussion.
 

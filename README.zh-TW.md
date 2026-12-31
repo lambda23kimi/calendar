@@ -15,37 +15,37 @@
 
 | 主題 | 內容 | 訂閱連結 |
 |---|---|---|
-| 宏觀重磅 | 美聯儲議息、中國政策視窗、達沃斯與 IMF 等全年重磅，只挑大事。 | `https://lambda23kimi.github.io/calendar/major.ics` |
-| 全球央行 | 美聯儲、歐央行、英國央行、日本央行全年議息決議，含點陣圖與報告場次。 | `https://lambda23kimi.github.io/calendar/central-banks.ics` |
-| 中國資料 | CPI、PMI、GDP、LPR、進出口、M2/社融，按統計局與央行官方日程。 | `https://lambda23kimi.github.io/calendar/china-data.ics` |
-| 美國資料 | 非農、CPI、PCE、GDP、零售、ISM PMI，按 BLS 與 BEA 官方日程。 | `https://lambda23kimi.github.io/calendar/us-data.ics` |
+| 宏觀重磅 | 美聯儲議息、中國政策視窗、達沃斯與 IMF 等全年重磅，只挑大事。 | `https://lambda23kimi.github.io/calendar/major.zh-TW.ics` |
+| 全球央行 | 美聯儲、歐央行、英國央行、日本央行全年議息決議，含點陣圖與報告場次。 | `https://lambda23kimi.github.io/calendar/central-banks.zh-TW.ics` |
+| 中國資料 | CPI、PMI、GDP、LPR、進出口、M2/社融，按統計局與央行官方日程。 | `https://lambda23kimi.github.io/calendar/china-data.zh-TW.ics` |
+| 美國資料 | 非農、CPI、PCE、GDP、零售、ISM PMI，按 BLS 與 BEA 官方日程。 | `https://lambda23kimi.github.io/calendar/us-data.zh-TW.ics` |
 
 ### 體育
 
 | 主題 | 內容 | 訂閱連結 |
 |---|---|---|
-| NBA 湖人 | 洛杉磯湖人隊 2026-27 賽季剩餘賽程，主客場與開球時間。 | `https://lambda23kimi.github.io/calendar/nba-lakers.ics` |
-| NBA 勇士 | 金州勇士隊 2026-27 賽季剩餘賽程，主客場與開球時間。 | `https://lambda23kimi.github.io/calendar/nba-warriors.ics` |
-| NBA 公牛 | 芝加哥公牛隊 2026-27 賽季剩餘賽程，主客場與開球時間。 | `https://lambda23kimi.github.io/calendar/nba-bulls.ics` |
-| NBA 凱爾特人 | 波士頓凱爾特人隊 2026-27 賽季剩餘賽程，主客場與開球時間。 | `https://lambda23kimi.github.io/calendar/nba-celtics.ics` |
-| NBA 尼克斯 | 紐約尼克斯隊 2026-27 賽季剩餘賽程，主客場與開球時間。 | `https://lambda23kimi.github.io/calendar/nba-knicks.ics` |
-| NBA 大事 | 全明星、交易截止日、附加賽、季後賽、總決賽與選秀等聯盟大事件。 | `https://lambda23kimi.github.io/calendar/nba-league.ics` |
-| F1 賽程 | 2027 賽季 24 站大獎賽正賽日期與發車時間，按 FIA 官方賽歷。 | `https://lambda23kimi.github.io/calendar/f1.ics` |
-| 歐冠焦點 | 2026/27 歐冠淘汰賽各輪與決賽日期，按 UEFA 官方日程。 | `https://lambda23kimi.github.io/calendar/ucl.ics` |
+| NBA 湖人 | 洛杉磯湖人隊 2026-27 賽季剩餘賽程，主客場與開球時間。 | `https://lambda23kimi.github.io/calendar/nba-lakers.zh-TW.ics` |
+| NBA 勇士 | 金州勇士隊 2026-27 賽季剩餘賽程，主客場與開球時間。 | `https://lambda23kimi.github.io/calendar/nba-warriors.zh-TW.ics` |
+| NBA 公牛 | 芝加哥公牛隊 2026-27 賽季剩餘賽程，主客場與開球時間。 | `https://lambda23kimi.github.io/calendar/nba-bulls.zh-TW.ics` |
+| NBA 凱爾特人 | 波士頓凱爾特人隊 2026-27 賽季剩餘賽程，主客場與開球時間。 | `https://lambda23kimi.github.io/calendar/nba-celtics.zh-TW.ics` |
+| NBA 尼克斯 | 紐約尼克斯隊 2026-27 賽季剩餘賽程，主客場與開球時間。 | `https://lambda23kimi.github.io/calendar/nba-knicks.zh-TW.ics` |
+| NBA 大事 | 全明星、交易截止日、附加賽、季後賽、總決賽與選秀等聯盟大事件。 | `https://lambda23kimi.github.io/calendar/nba-league.zh-TW.ics` |
+| F1 賽程 | 2027 賽季 24 站大獎賽正賽日期與發車時間，按 FIA 官方賽歷。 | `https://lambda23kimi.github.io/calendar/f1.zh-TW.ics` |
+| 歐冠焦點 | 2026/27 歐冠淘汰賽各輪與決賽日期，按 UEFA 官方日程。 | `https://lambda23kimi.github.io/calendar/ucl.zh-TW.ics` |
 
 ### 娛樂
 
 | 主題 | 內容 | 訂閱連結 |
 |---|---|---|
-| 遊戲發售 | 2027 全球頭部大作發售日，已定檔與預計視窗分開標註。 | `https://lambda23kimi.github.io/calendar/games.ics` |
-| 電競大賽 | LoL、CS2、Valorant、Dota 全球頭部賽事日期。 | `https://lambda23kimi.github.io/calendar/esports.ics` |
+| 遊戲發售 | 2027 全球頭部大作發售日，已定檔與預計視窗分開標註。 | `https://lambda23kimi.github.io/calendar/games.zh-TW.ics` |
+| 電競大賽 | LoL、CS2、Valorant、Dota 全球頭部賽事日期。 | `https://lambda23kimi.github.io/calendar/esports.zh-TW.ics` |
 
 ### 合集
 
 | 主題 | 內容 | 訂閱連結 |
 |---|---|---|
-| NBA 全集 | 五支球隊 + 聯盟大事，去重合並 | `https://lambda23kimi.github.io/calendar/nba-all.ics` |
-| 全部主題 | 14 個主題全部合併 | `https://lambda23kimi.github.io/calendar/all.ics` |
+| NBA 全集 | 五支球隊 + 聯盟大事，去重合並 | `https://lambda23kimi.github.io/calendar/nba-all.zh-TW.ics` |
+| 全部主題 | 14 個主題全部合併 | `https://lambda23kimi.github.io/calendar/all.zh-TW.ics` |
 
 更多主題陸續新增。想要什麼主題，歡迎開 Issue 或在 Discussions 裡提。
 

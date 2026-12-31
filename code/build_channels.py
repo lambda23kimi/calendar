@@ -28,13 +28,24 @@ def fold(line):
     return "\r\n".join(out)
 
 COLORS = ["#1d4ed8","#9333ea","#dc2626","#059669","#ea580c","#0891b2","#db2777","#65a30d","#7c3aed","#b45309","#0f766e","#be123c","#4d7c0f","#1e40af"]
-def make_ics(events, cal_name, slug="", color="#1d4ed8"):
+LANG_SUFFIX = {"zh": "", "tw": ".zh-TW", "en": ".en", "ja": ".ja", "es": ".es"}
+ICS_STR = {
+ "zh": {"tag": "【预计】", "free": "免费订阅日历", "brief": "【事前框架 · 事后解读】", "src": "来源："},
+ "tw": {"tag": "【預計】", "free": "免費訂閱日曆", "brief": "【事前框架 · 事後解讀】", "src": "來源："},
+ "en": {"tag": "[Expected] ", "free": "Free subscription calendar", "brief": "[Before: framework · After: interpretation]", "src": "Source: "},
+ "ja": {"tag": "【予定】", "free": "無料購読カレンダー", "brief": "【事前フレームワーク · 事後解説】", "src": "出典："},
+ "es": {"tag": "[Previsto] ", "free": "Calendario de suscripción gratuito", "brief": "[Antes: marco · Después: interpretación]", "src": "Fuente: "},
+}
+def _f(e, key, lang):
+    return e["title"] if lang == "zh" and key == "title" else e.get(f"{key}_{lang}") or e.get(key)
+def make_ics(events, cal_name, slug="", color="#1d4ed8", lang="zh"):
+    S = ICS_STR[lang]
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//lambda23//calendar//CN",
              "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
              f"NAME:{esc(cal_name)}", f"X-WR-CALNAME:{esc(cal_name)}",
-             f"DESCRIPTION:{esc(cal_name)} 免费订阅日历",
-             f"X-WR-CALDESC:{esc(cal_name)} 免费订阅日历 · lambda23kimi.github.io/calendar",
-             f"COLOR:{color}", f"SOURCE:{BASE}/{slug}.ics",
+             f"DESCRIPTION:{esc(cal_name)} {S['free']}",
+             f"X-WR-CALDESC:{esc(cal_name)} {S['free']} · lambda23kimi.github.io/calendar",
+             f"COLOR:{color}", f"SOURCE:{BASE}/{slug}{LANG_SUFFIX[lang]}.ics",
              "REFRESH-INTERVAL;VALUE=DURATION:P1D", "X-PUBLISHED-TTL:P1D"]
     for e in events:
         stamp = "20261231T030000Z"  # 每次数据变更递增 SEQUENCE 并更新 DTSTAMP，订阅端才会刷新
@@ -51,17 +62,17 @@ def make_ics(events, cal_name, slug="", color="#1d4ed8"):
                 end = d  # 长窗口预计事件只占起始日，避免订阅端整段刷屏
             lines.append(f"DTSTART;VALUE=DATE:{d:%Y%m%d}")
             lines.append(f"DTEND;VALUE=DATE:{end + timedelta(days=1):%Y%m%d}")
-        tag = "【预计】" if e["status"] == "expected" else ""
-        lines.append("SUMMARY:" + esc(tag + e["title"]))
-        desc = e["note"] + (("\n\n【事前框架 · 事后解读】\n" + e["brief"]) if e.get("brief") else "") \
-               + ("\n来源：" + e["src"] if e.get("src") else "")
+        tag = S["tag"] if e["status"] == "expected" else ""
+        lines.append("SUMMARY:" + esc(tag + _f(e, "title", lang)))
+        desc = _f(e, "note", lang) + (("\n\n" + S["brief"] + "\n" + _f(e, "brief", lang)) if e.get("brief") else "") \
+               + ("\n" + S["src"] + e["src"] if e.get("src") else "")
         lines.append("DESCRIPTION:" + esc(desc))
         if e.get("src"):
             lines.append("URL:" + e["src"])
         if e["status"] == "confirmed" and e.get("dt"):
             for trig in ("-P1D", "-PT1H"):
                 lines += ["BEGIN:VALARM", "ACTION:DISPLAY",
-                          "DESCRIPTION:" + esc(e["title"]), f"TRIGGER:{trig}", "END:VALARM"]
+                          "DESCRIPTION:" + esc(_f(e, "title", lang)), f"TRIGGER:{trig}", "END:VALARM"]
         lines.append("END:VEVENT")
     lines.append("END:VCALENDAR")
     return "\r\n".join(fold(l) for l in lines) + "\r\n"
@@ -93,8 +104,11 @@ channels = [(c["slug"], c["name"], c["desc"], load_channel(c), c.get("cat",""), 
 
 payload = []
 for idx, (slug, name, desc, evs, cat, _c) in enumerate(channels):
-    (DIST / f"{slug}.ics").write_text(make_ics(evs, f"Lambda23 Calendar · {name}", slug, COLORS[idx % len(COLORS)]),
-                                      encoding="utf-8", newline="")
+    for lang in LANG_SUFFIX:
+        lname = name if lang == "zh" else _c.get(f"name_{lang}", name)
+        (DIST / f"{slug}{LANG_SUFFIX[lang]}.ics").write_text(
+            make_ics(evs, f"Lambda23 Calendar · {lname}", slug, COLORS[idx % len(COLORS)], lang),
+            encoding="utf-8", newline="")
     conf = sum(1 for e in evs if e["status"] == "confirmed")
     print(slug, len(evs), "confirmed", conf)
     payload.append({"slug": slug, "name": name, "desc": desc, "cat": cat,
@@ -120,8 +134,14 @@ def _merge(slugs):
             if e["id"] in seen: continue
             seen.add(e["id"]); out.append(e)
     return sorted(out, key=lambda x: (x["date"], x.get("dt") or ""))
-(DIST / "nba-all.ics").write_text(make_ics(_merge(["nba-lakers","nba-warriors","nba-bulls","nba-celtics","nba-knicks","nba-league"]), "Lambda23 Calendar · NBA 全集", "nba-all", "#ea580c"), encoding="utf-8", newline="")
-(DIST / "all.ics").write_text(make_ics(_merge([c[0] for c in channels]), "Lambda23 Calendar · 全部主题", "all", "#14181f"), encoding="utf-8", newline="")
+COLL_NAMES = {"nba-all": {"zh": "NBA 全集", "tw": "NBA 全集", "en": "NBA All", "ja": "NBA 全試合", "es": "NBA Todo"},
+              "all": {"zh": "全部主题", "tw": "全部主題", "en": "All Topics", "ja": "全テーマ", "es": "Todos los temas"}}
+for _slug, _evs, _color in [("nba-all", _merge(["nba-lakers","nba-warriors","nba-bulls","nba-celtics","nba-knicks","nba-league"]), "#ea580c"),
+                            ("all", _merge([c[0] for c in channels]), "#14181f")]:
+    for lang in LANG_SUFFIX:
+        (DIST / f"{_slug}{LANG_SUFFIX[lang]}.ics").write_text(
+            make_ics(_evs, f"Lambda23 Calendar · {COLL_NAMES[_slug][lang]}", _slug, _color, lang),
+            encoding="utf-8", newline="")
 print("collections done")
 DATA_JSON = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
 _av = "data:image/png;base64," + base64.b64encode((ROOT/"assets"/"avatar.png").read_bytes()).decode()
