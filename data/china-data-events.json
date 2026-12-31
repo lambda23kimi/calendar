@@ -14,7 +14,9 @@
     "title_tw": "中國12月進出口",
     "note_tw": "海關總署已釋出2027年統計資料公佈時間表（2026年第176號公告）；進出口快訊按往年每月7-14日的節奏預計約7日公佈。",
     "title_es": "Comercio exterior de China (diciembre)",
-    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14."
+    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14.",
+    "rev": 1,
+    "review_by": "2027-01-03"
   },
   {
     "id": "cn-cpi-ppi-2027-01",
@@ -31,7 +33,8 @@
     "title_tw": "中國12月CPI/PPI",
     "note_tw": "國家統計局居民消費價格與工業生產者價格月度報告,釋出上月資料;2月16日為春節假期後首個工作日節奏。",
     "title_es": "IPC/IPP de China (diciembre)",
-    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino."
+    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino.",
+    "rev": 1
   },
   {
     "id": "cn-m2-2027-12",
@@ -48,7 +51,9 @@
     "title_tw": "中國12月M2/社融/信貸",
     "note_tw": "央行金融統計資料無固定釋出日,通常每月中旬(約9-15日)下午釋出;如2026年11月資料於12月14日釋出,故預計約14日。",
     "title_es": "M2/financiación social total (TSF)/crédito de China (diciembre)",
-    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14."
+    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14.",
+    "rev": 1,
+    "review_by": "2027-01-03"
   },
   {
     "id": "cn-activity-2027-01",
@@ -65,7 +70,8 @@
     "title_tw": "中國國民經濟執行情況(2026年全年GDP及12月工業/社零/固投)",
     "note_tw": "國家統計局國民經濟執行情況釋出,同步釋出工業生產/固定資產投資/社會消費品零售等資料;2月不釋出1月工業/投資/消費資料,1-2月合併於3月16日釋出。",
     "title_es": "Actividad económica de China (PIB 2026 + industria/ventas minoristas/inversión de diciembre)",
-    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo."
+    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo.",
+    "rev": 1
   },
   {
     "id": "cn-lpr-2027-01",
@@ -82,7 +88,8 @@
     "title_tw": "中國1月LPR報價",
     "note_tw": "貸款市場報價利率(LPR)每月20日9:30公佈,遇節假日順延(央行2019年第15號公告);節假日依據國務院辦公廳2027年放假安排。",
     "title_es": "LPR de China (enero)",
-    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027."
+    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027.",
+    "rev": 1
   },
   {
     "id": "cn-pmi-2027-01",
@@ -99,7 +106,8 @@
     "title_tw": "中國1月官方PMI(製造業+非製造業)",
     "note_tw": "國家統計局採購經理指數月度報告(製造業+非製造業),釋出當月資料。1月31日為春節調休上班日。",
     "title_es": "PMI oficial de China (enero)",
-    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso. El 31 de enero es día laborable por ajuste del Año Nuevo chino."
+    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso. El 31 de enero es día laborable por ajuste del Año Nuevo chino.",
+    "rev": 1
   },
   {
     "id": "cn-m2-2027-01",
@@ -116,7 +124,9 @@
     "title_tw": "中國1月M2/社融/信貸",
     "note_tw": "央行金融統計資料無固定釋出日,通常每月中旬(約9-15日)下午釋出;如2026年11月資料於12月14日釋出,故預計約14日。",
     "title_es": "M2/financiación social total (TSF)/crédito de China (enero)",
-    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14."
+    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14.",
+    "rev": 1,
+    "review_by": "2027-01-31"
   },
   {
     "id": "cn-cpi-ppi-2027-02",
@@ -133,7 +143,8 @@
     "title_tw": "中國1月CPI/PPI",
     "note_tw": "國家統計局居民消費價格與工業生產者價格月度報告,釋出上月資料;2月16日為春節假期後首個工作日節奏。",
     "title_es": "IPC/IPP de China (enero)",
-    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino."
+    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino.",
+    "rev": 1
   },
   {
     "id": "cn-lpr-2027-02",
@@ -150,7 +161,8 @@
     "title_tw": "中國2月LPR報價",
     "note_tw": "貸款市場報價利率(LPR)每月20日9:30公佈,遇節假日順延(央行2019年第15號公告);節假日依據國務院辦公廳2027年放假安排。2月20日為週六,順延至22日週一。",
     "title_es": "LPR de China (febrero)",
-    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027. El 20 de febrero es sábado, así que pasa al lunes 22."
+    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027. El 20 de febrero es sábado, así que pasa al lunes 22.",
+    "rev": 1
   },
   {
     "id": "cn-communique-2026",
@@ -167,7 +179,8 @@
     "title_tw": "2026年國民經濟和社會發展統計公報",
     "note_tw": "國家統計局釋出2026年全年統計公報。",
     "title_es": "Boletín estadístico 2026 de China",
-    "note_es": "La Oficina Nacional de Estadísticas publica el boletín estadístico anual de 2026."
+    "note_es": "La Oficina Nacional de Estadísticas publica el boletín estadístico anual de 2026.",
+    "rev": 1
   },
   {
     "id": "cn-pmi-2027-02",
@@ -184,7 +197,8 @@
     "title_tw": "中國2月官方PMI(製造業+非製造業)",
     "note_tw": "國家統計局採購經理指數月度報告(製造業+非製造業),釋出當月資料。2月PMI因春節延至3月1日釋出(日程表注5)。",
     "title_es": "PMI oficial de China (febrero)",
-    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso. El PMI de febrero se retrasa al 1 de marzo por el Año Nuevo chino (nota 5 del calendario)."
+    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso. El PMI de febrero se retrasa al 1 de marzo por el Año Nuevo chino (nota 5 del calendario).",
+    "rev": 1
   },
   {
     "id": "cn-cpi-ppi-2027-03",
@@ -201,7 +215,8 @@
     "title_tw": "中國2月CPI/PPI",
     "note_tw": "國家統計局居民消費價格與工業生產者價格月度報告,釋出上月資料;2月16日為春節假期後首個工作日節奏。",
     "title_es": "IPC/IPP de China (febrero)",
-    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino."
+    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino.",
+    "rev": 1
   },
   {
     "id": "cn-trade-2027-01-02",
@@ -218,7 +233,9 @@
     "title_tw": "中國1-2月進出口",
     "note_tw": "海關總署已釋出2027年統計資料公佈時間表（2026年第176號公告）；1-2月合併快訊按往年節奏預計約3月10日公佈，2月不單獨公佈。",
     "title_es": "Comercio exterior de China (enero-febrero)",
-    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos combinados de enero-febrero se esperan hacia el 10 de marzo según años anteriores, sin publicación separada en febrero."
+    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos combinados de enero-febrero se esperan hacia el 10 de marzo según años anteriores, sin publicación separada en febrero.",
+    "rev": 1,
+    "review_by": "2027-02-24"
   },
   {
     "id": "cn-m2-2027-02",
@@ -235,7 +252,9 @@
     "title_tw": "中國2月M2/社融/信貸",
     "note_tw": "央行金融統計資料無固定釋出日,通常每月中旬(約9-15日)下午釋出;如2026年11月資料於12月14日釋出,故預計約14日。",
     "title_es": "M2/financiación social total (TSF)/crédito de China (febrero)",
-    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14."
+    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14.",
+    "rev": 1,
+    "review_by": "2027-02-28"
   },
   {
     "id": "cn-activity-2027-03",
@@ -252,7 +271,8 @@
     "title_tw": "中國國民經濟執行情況(1-2月工業/社零/固投)",
     "note_tw": "國家統計局國民經濟執行情況釋出,同步釋出工業生產/固定資產投資/社會消費品零售等資料;2月不釋出1月工業/投資/消費資料,1-2月合併於3月16日釋出。",
     "title_es": "Actividad económica de China (industria/ventas minoristas/inversión enero-febrero)",
-    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo."
+    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo.",
+    "rev": 1
   },
   {
     "id": "cn-lpr-2027-03",
@@ -269,7 +289,8 @@
     "title_tw": "中國3月LPR報價",
     "note_tw": "貸款市場報價利率(LPR)每月20日9:30公佈,遇節假日順延(央行2019年第15號公告);節假日依據國務院辦公廳2027年放假安排。3月20日為週六,順延至22日週一。",
     "title_es": "LPR de China (marzo)",
-    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027. El 20 de marzo es sábado, así que pasa al lunes 22."
+    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027. El 20 de marzo es sábado, así que pasa al lunes 22.",
+    "rev": 1
   },
   {
     "id": "cn-pmi-2027-03",
@@ -286,7 +307,8 @@
     "title_tw": "中國3月官方PMI(製造業+非製造業)",
     "note_tw": "國家統計局採購經理指數月度報告(製造業+非製造業),釋出當月資料。",
     "title_es": "PMI oficial de China (marzo)",
-    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso."
+    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso.",
+    "rev": 1
   },
   {
     "id": "cn-trade-2027-03",
@@ -303,7 +325,9 @@
     "title_tw": "中國3月進出口",
     "note_tw": "海關總署已釋出2027年統計資料公佈時間表（2026年第176號公告）；進出口快訊按往年每月7-14日的節奏預計約7日公佈。",
     "title_es": "Comercio exterior de China (marzo)",
-    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14."
+    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14.",
+    "rev": 1,
+    "review_by": "2027-03-24"
   },
   {
     "id": "cn-cpi-ppi-2027-04",
@@ -320,7 +344,8 @@
     "title_tw": "中國3月CPI/PPI",
     "note_tw": "國家統計局居民消費價格與工業生產者價格月度報告,釋出上月資料;2月16日為春節假期後首個工作日節奏。",
     "title_es": "IPC/IPP de China (marzo)",
-    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino."
+    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino.",
+    "rev": 1
   },
   {
     "id": "cn-m2-2027-03",
@@ -337,7 +362,9 @@
     "title_tw": "中國3月M2/社融/信貸",
     "note_tw": "央行金融統計資料無固定釋出日,通常每月中旬(約9-15日)下午釋出;如2026年11月資料於12月14日釋出,故預計約14日。",
     "title_es": "M2/financiación social total (TSF)/crédito de China (marzo)",
-    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14."
+    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14.",
+    "rev": 1,
+    "review_by": "2027-03-31"
   },
   {
     "id": "cn-activity-2027-04",
@@ -354,7 +381,8 @@
     "title_tw": "中國國民經濟執行情況(一季度GDP及3月工業/社零/固投)",
     "note_tw": "國家統計局國民經濟執行情況釋出,同步釋出工業生產/固定資產投資/社會消費品零售等資料;2月不釋出1月工業/投資/消費資料,1-2月合併於3月16日釋出。",
     "title_es": "Actividad económica de China (PIB 1T + industria/ventas minoristas/inversión de marzo)",
-    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo."
+    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo.",
+    "rev": 1
   },
   {
     "id": "cn-lpr-2027-04",
@@ -371,7 +399,8 @@
     "title_tw": "中國4月LPR報價",
     "note_tw": "貸款市場報價利率(LPR)每月20日9:30公佈,遇節假日順延(央行2019年第15號公告);節假日依據國務院辦公廳2027年放假安排。",
     "title_es": "LPR de China (abril)",
-    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027."
+    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027.",
+    "rev": 1
   },
   {
     "id": "cn-pmi-2027-04",
@@ -388,7 +417,8 @@
     "title_tw": "中國4月官方PMI(製造業+非製造業)",
     "note_tw": "國家統計局採購經理指數月度報告(製造業+非製造業),釋出當月資料。",
     "title_es": "PMI oficial de China (abril)",
-    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso."
+    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso.",
+    "rev": 1
   },
   {
     "id": "cn-trade-2027-04",
@@ -405,7 +435,9 @@
     "title_tw": "中國4月進出口",
     "note_tw": "海關總署已釋出2027年統計資料公佈時間表（2026年第176號公告）；進出口快訊按往年每月7-14日的節奏預計約7日公佈。",
     "title_es": "Comercio exterior de China (abril)",
-    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14."
+    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14.",
+    "rev": 1,
+    "review_by": "2027-04-23"
   },
   {
     "id": "cn-cpi-ppi-2027-05",
@@ -422,7 +454,8 @@
     "title_tw": "中國4月CPI/PPI",
     "note_tw": "國家統計局居民消費價格與工業生產者價格月度報告,釋出上月資料;2月16日為春節假期後首個工作日節奏。",
     "title_es": "IPC/IPP de China (abril)",
-    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino."
+    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino.",
+    "rev": 1
   },
   {
     "id": "cn-m2-2027-04",
@@ -439,7 +472,9 @@
     "title_tw": "中國4月M2/社融/信貸",
     "note_tw": "央行金融統計資料無固定釋出日,通常每月中旬(約9-15日)下午釋出;如2026年11月資料於12月14日釋出,故預計約14日。",
     "title_es": "M2/financiación social total (TSF)/crédito de China (abril)",
-    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14."
+    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14.",
+    "rev": 1,
+    "review_by": "2027-04-30"
   },
   {
     "id": "cn-activity-2027-05",
@@ -456,7 +491,8 @@
     "title_tw": "中國國民經濟執行情況(4月工業/社零/固投)",
     "note_tw": "國家統計局國民經濟執行情況釋出,同步釋出工業生產/固定資產投資/社會消費品零售等資料;2月不釋出1月工業/投資/消費資料,1-2月合併於3月16日釋出。",
     "title_es": "Actividad económica de China (industria/ventas minoristas/inversión de abril)",
-    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo."
+    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo.",
+    "rev": 1
   },
   {
     "id": "cn-lpr-2027-05",
@@ -473,7 +509,8 @@
     "title_tw": "中國5月LPR報價",
     "note_tw": "貸款市場報價利率(LPR)每月20日9:30公佈,遇節假日順延(央行2019年第15號公告);節假日依據國務院辦公廳2027年放假安排。",
     "title_es": "LPR de China (mayo)",
-    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027."
+    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027.",
+    "rev": 1
   },
   {
     "id": "cn-pmi-2027-05",
@@ -490,7 +527,8 @@
     "title_tw": "中國5月官方PMI(製造業+非製造業)",
     "note_tw": "國家統計局採購經理指數月度報告(製造業+非製造業),釋出當月資料。",
     "title_es": "PMI oficial de China (mayo)",
-    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso."
+    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso.",
+    "rev": 1
   },
   {
     "id": "cn-trade-2027-05",
@@ -507,7 +545,9 @@
     "title_tw": "中國5月進出口",
     "note_tw": "海關總署已釋出2027年統計資料公佈時間表（2026年第176號公告）；進出口快訊按往年每月7-14日的節奏預計約7日公佈。",
     "title_es": "Comercio exterior de China (mayo)",
-    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14."
+    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14.",
+    "rev": 1,
+    "review_by": "2027-05-24"
   },
   {
     "id": "cn-cpi-ppi-2027-06",
@@ -524,7 +564,8 @@
     "title_tw": "中國5月CPI/PPI",
     "note_tw": "國家統計局居民消費價格與工業生產者價格月度報告,釋出上月資料;2月16日為春節假期後首個工作日節奏。",
     "title_es": "IPC/IPP de China (mayo)",
-    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino."
+    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino.",
+    "rev": 1
   },
   {
     "id": "cn-m2-2027-05",
@@ -541,7 +582,9 @@
     "title_tw": "中國5月M2/社融/信貸",
     "note_tw": "央行金融統計資料無固定釋出日,通常每月中旬(約9-15日)下午釋出;如2026年11月資料於12月14日釋出,故預計約14日。",
     "title_es": "M2/financiación social total (TSF)/crédito de China (mayo)",
-    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14."
+    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14.",
+    "rev": 1,
+    "review_by": "2027-05-31"
   },
   {
     "id": "cn-activity-2027-06",
@@ -558,7 +601,8 @@
     "title_tw": "中國國民經濟執行情況(5月工業/社零/固投)",
     "note_tw": "國家統計局國民經濟執行情況釋出,同步釋出工業生產/固定資產投資/社會消費品零售等資料;2月不釋出1月工業/投資/消費資料,1-2月合併於3月16日釋出。",
     "title_es": "Actividad económica de China (industria/ventas minoristas/inversión de mayo)",
-    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo."
+    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo.",
+    "rev": 1
   },
   {
     "id": "cn-lpr-2027-06",
@@ -575,7 +619,8 @@
     "title_tw": "中國6月LPR報價",
     "note_tw": "貸款市場報價利率(LPR)每月20日9:30公佈,遇節假日順延(央行2019年第15號公告);節假日依據國務院辦公廳2027年放假安排。6月20日為週日,順延至21日週一。",
     "title_es": "LPR de China (junio)",
-    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027. El 20 de junio es domingo, así que pasa al lunes 21."
+    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027. El 20 de junio es domingo, así que pasa al lunes 21.",
+    "rev": 1
   },
   {
     "id": "cn-pmi-2027-06",
@@ -592,7 +637,8 @@
     "title_tw": "中國6月官方PMI(製造業+非製造業)",
     "note_tw": "國家統計局採購經理指數月度報告(製造業+非製造業),釋出當月資料。",
     "title_es": "PMI oficial de China (junio)",
-    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso."
+    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso.",
+    "rev": 1
   },
   {
     "id": "cn-trade-2027-06",
@@ -609,7 +655,9 @@
     "title_tw": "中國6月進出口",
     "note_tw": "海關總署已釋出2027年統計資料公佈時間表（2026年第176號公告）；進出口快訊按往年每月7-14日的節奏預計約7日公佈。",
     "title_es": "Comercio exterior de China (junio)",
-    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14."
+    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14.",
+    "rev": 1,
+    "review_by": "2027-06-23"
   },
   {
     "id": "cn-cpi-ppi-2027-07",
@@ -626,7 +674,8 @@
     "title_tw": "中國6月CPI/PPI",
     "note_tw": "國家統計局居民消費價格與工業生產者價格月度報告,釋出上月資料;2月16日為春節假期後首個工作日節奏。",
     "title_es": "IPC/IPP de China (junio)",
-    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino."
+    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino.",
+    "rev": 1
   },
   {
     "id": "cn-m2-2027-06",
@@ -643,7 +692,9 @@
     "title_tw": "中國6月M2/社融/信貸",
     "note_tw": "央行金融統計資料無固定釋出日,通常每月中旬(約9-15日)下午釋出;如2026年11月資料於12月14日釋出,故預計約14日。",
     "title_es": "M2/financiación social total (TSF)/crédito de China (junio)",
-    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14."
+    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14.",
+    "rev": 1,
+    "review_by": "2027-06-30"
   },
   {
     "id": "cn-activity-2027-07",
@@ -660,7 +711,8 @@
     "title_tw": "中國國民經濟執行情況(二季度GDP及6月工業/社零/固投)",
     "note_tw": "國家統計局國民經濟執行情況釋出,同步釋出工業生產/固定資產投資/社會消費品零售等資料;2月不釋出1月工業/投資/消費資料,1-2月合併於3月16日釋出。",
     "title_es": "Actividad económica de China (PIB 2T + industria/ventas minoristas/inversión de junio)",
-    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo."
+    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo.",
+    "rev": 1
   },
   {
     "id": "cn-lpr-2027-07",
@@ -677,7 +729,8 @@
     "title_tw": "中國7月LPR報價",
     "note_tw": "貸款市場報價利率(LPR)每月20日9:30公佈,遇節假日順延(央行2019年第15號公告);節假日依據國務院辦公廳2027年放假安排。",
     "title_es": "LPR de China (julio)",
-    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027."
+    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027.",
+    "rev": 1
   },
   {
     "id": "cn-pmi-2027-07",
@@ -694,7 +747,8 @@
     "title_tw": "中國7月官方PMI(製造業+非製造業)",
     "note_tw": "國家統計局採購經理指數月度報告(製造業+非製造業),釋出當月資料。",
     "title_es": "PMI oficial de China (julio)",
-    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso."
+    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso.",
+    "rev": 1
   },
   {
     "id": "cn-trade-2027-07",
@@ -711,7 +765,9 @@
     "title_tw": "中國7月進出口",
     "note_tw": "海關總署已釋出2027年統計資料公佈時間表（2026年第176號公告）；進出口快訊按往年每月7-14日的節奏預計約7日公佈。",
     "title_es": "Comercio exterior de China (julio)",
-    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14."
+    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14.",
+    "rev": 1,
+    "review_by": "2027-07-24"
   },
   {
     "id": "cn-cpi-ppi-2027-08",
@@ -728,7 +784,8 @@
     "title_tw": "中國7月CPI/PPI",
     "note_tw": "國家統計局居民消費價格與工業生產者價格月度報告,釋出上月資料;2月16日為春節假期後首個工作日節奏。",
     "title_es": "IPC/IPP de China (julio)",
-    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino."
+    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino.",
+    "rev": 1
   },
   {
     "id": "cn-m2-2027-07",
@@ -745,7 +802,9 @@
     "title_tw": "中國7月M2/社融/信貸",
     "note_tw": "央行金融統計資料無固定釋出日,通常每月中旬(約9-15日)下午釋出;如2026年11月資料於12月14日釋出,故預計約14日。",
     "title_es": "M2/financiación social total (TSF)/crédito de China (julio)",
-    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14."
+    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14.",
+    "rev": 1,
+    "review_by": "2027-07-31"
   },
   {
     "id": "cn-activity-2027-08",
@@ -762,7 +821,8 @@
     "title_tw": "中國國民經濟執行情況(7月工業/社零/固投)",
     "note_tw": "國家統計局國民經濟執行情況釋出,同步釋出工業生產/固定資產投資/社會消費品零售等資料;2月不釋出1月工業/投資/消費資料,1-2月合併於3月16日釋出。",
     "title_es": "Actividad económica de China (industria/ventas minoristas/inversión de julio)",
-    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo."
+    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo.",
+    "rev": 1
   },
   {
     "id": "cn-lpr-2027-08",
@@ -779,7 +839,8 @@
     "title_tw": "中國8月LPR報價",
     "note_tw": "貸款市場報價利率(LPR)每月20日9:30公佈,遇節假日順延(央行2019年第15號公告);節假日依據國務院辦公廳2027年放假安排。",
     "title_es": "LPR de China (agosto)",
-    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027."
+    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027.",
+    "rev": 1
   },
   {
     "id": "cn-pmi-2027-08",
@@ -796,7 +857,8 @@
     "title_tw": "中國8月官方PMI(製造業+非製造業)",
     "note_tw": "國家統計局採購經理指數月度報告(製造業+非製造業),釋出當月資料。",
     "title_es": "PMI oficial de China (agosto)",
-    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso."
+    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso.",
+    "rev": 1
   },
   {
     "id": "cn-trade-2027-08",
@@ -813,7 +875,9 @@
     "title_tw": "中國8月進出口",
     "note_tw": "海關總署已釋出2027年統計資料公佈時間表（2026年第176號公告）；進出口快訊按往年每月7-14日的節奏預計約7日公佈。",
     "title_es": "Comercio exterior de China (agosto)",
-    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14."
+    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14.",
+    "rev": 1,
+    "review_by": "2027-08-24"
   },
   {
     "id": "cn-cpi-ppi-2027-09",
@@ -830,7 +894,8 @@
     "title_tw": "中國8月CPI/PPI",
     "note_tw": "國家統計局居民消費價格與工業生產者價格月度報告,釋出上月資料;2月16日為春節假期後首個工作日節奏。",
     "title_es": "IPC/IPP de China (agosto)",
-    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino."
+    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino.",
+    "rev": 1
   },
   {
     "id": "cn-m2-2027-08",
@@ -847,7 +912,9 @@
     "title_tw": "中國8月M2/社融/信貸",
     "note_tw": "央行金融統計資料無固定釋出日,通常每月中旬(約9-15日)下午釋出;如2026年11月資料於12月14日釋出,故預計約14日。",
     "title_es": "M2/financiación social total (TSF)/crédito de China (agosto)",
-    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14."
+    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14.",
+    "rev": 1,
+    "review_by": "2027-08-31"
   },
   {
     "id": "cn-activity-2027-09",
@@ -864,7 +931,8 @@
     "title_tw": "中國國民經濟執行情況(8月工業/社零/固投)",
     "note_tw": "國家統計局國民經濟執行情況釋出,同步釋出工業生產/固定資產投資/社會消費品零售等資料;2月不釋出1月工業/投資/消費資料,1-2月合併於3月16日釋出。",
     "title_es": "Actividad económica de China (industria/ventas minoristas/inversión de agosto)",
-    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo."
+    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo.",
+    "rev": 1
   },
   {
     "id": "cn-lpr-2027-09",
@@ -881,7 +949,8 @@
     "title_tw": "中國9月LPR報價",
     "note_tw": "貸款市場報價利率(LPR)每月20日9:30公佈,遇節假日順延(央行2019年第15號公告);節假日依據國務院辦公廳2027年放假安排。",
     "title_es": "LPR de China (septiembre)",
-    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027."
+    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027.",
+    "rev": 1
   },
   {
     "id": "cn-pmi-2027-09",
@@ -898,7 +967,8 @@
     "title_tw": "中國9月官方PMI(製造業+非製造業)",
     "note_tw": "國家統計局採購經理指數月度報告(製造業+非製造業),釋出當月資料。",
     "title_es": "PMI oficial de China (septiembre)",
-    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso."
+    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso.",
+    "rev": 1
   },
   {
     "id": "cn-trade-2027-09",
@@ -915,7 +985,9 @@
     "title_tw": "中國9月進出口",
     "note_tw": "海關總署已釋出2027年統計資料公佈時間表（2026年第176號公告）；進出口快訊按往年每月7-14日的節奏預計約7日公佈。",
     "title_es": "Comercio exterior de China (septiembre)",
-    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14."
+    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14.",
+    "rev": 1,
+    "review_by": "2027-09-23"
   },
   {
     "id": "cn-cpi-ppi-2027-10",
@@ -932,7 +1004,8 @@
     "title_tw": "中國9月CPI/PPI",
     "note_tw": "國家統計局居民消費價格與工業生產者價格月度報告,釋出上月資料;2月16日為春節假期後首個工作日節奏。",
     "title_es": "IPC/IPP de China (septiembre)",
-    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino."
+    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino.",
+    "rev": 1
   },
   {
     "id": "cn-m2-2027-09",
@@ -949,7 +1022,9 @@
     "title_tw": "中國9月M2/社融/信貸",
     "note_tw": "央行金融統計資料無固定釋出日,通常每月中旬(約9-15日)下午釋出;如2026年11月資料於12月14日釋出,故預計約14日。",
     "title_es": "M2/financiación social total (TSF)/crédito de China (septiembre)",
-    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14."
+    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14.",
+    "rev": 1,
+    "review_by": "2027-09-30"
   },
   {
     "id": "cn-lpr-2027-10",
@@ -966,7 +1041,8 @@
     "title_tw": "中國10月LPR報價",
     "note_tw": "貸款市場報價利率(LPR)每月20日9:30公佈,遇節假日順延(央行2019年第15號公告);節假日依據國務院辦公廳2027年放假安排。",
     "title_es": "LPR de China (octubre)",
-    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027."
+    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027.",
+    "rev": 1
   },
   {
     "id": "cn-activity-2027-10",
@@ -983,7 +1059,8 @@
     "title_tw": "中國國民經濟執行情況(三季度GDP及9月工業/社零/固投)",
     "note_tw": "國家統計局國民經濟執行情況釋出,同步釋出工業生產/固定資產投資/社會消費品零售等資料;2月不釋出1月工業/投資/消費資料,1-2月合併於3月16日釋出。",
     "title_es": "Actividad económica de China (PIB 3T + industria/ventas minoristas/inversión de septiembre)",
-    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo."
+    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo.",
+    "rev": 1
   },
   {
     "id": "cn-pmi-2027-10",
@@ -1000,7 +1077,8 @@
     "title_tw": "中國10月官方PMI(製造業+非製造業)",
     "note_tw": "國家統計局採購經理指數月度報告(製造業+非製造業),釋出當月資料。",
     "title_es": "PMI oficial de China (octubre)",
-    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso."
+    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso.",
+    "rev": 1
   },
   {
     "id": "cn-trade-2027-10",
@@ -1017,7 +1095,9 @@
     "title_tw": "中國10月進出口",
     "note_tw": "海關總署已釋出2027年統計資料公佈時間表（2026年第176號公告）；進出口快訊按往年每月7-14日的節奏預計約7日公佈。",
     "title_es": "Comercio exterior de China (octubre)",
-    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14."
+    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14.",
+    "rev": 1,
+    "review_by": "2027-10-24"
   },
   {
     "id": "cn-cpi-ppi-2027-11",
@@ -1034,7 +1114,8 @@
     "title_tw": "中國10月CPI/PPI",
     "note_tw": "國家統計局居民消費價格與工業生產者價格月度報告,釋出上月資料;2月16日為春節假期後首個工作日節奏。",
     "title_es": "IPC/IPP de China (octubre)",
-    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino."
+    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino.",
+    "rev": 1
   },
   {
     "id": "cn-m2-2027-10",
@@ -1051,7 +1132,9 @@
     "title_tw": "中國10月M2/社融/信貸",
     "note_tw": "央行金融統計資料無固定釋出日,通常每月中旬(約9-15日)下午釋出;如2026年11月資料於12月14日釋出,故預計約14日。",
     "title_es": "M2/financiación social total (TSF)/crédito de China (octubre)",
-    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14."
+    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14.",
+    "rev": 1,
+    "review_by": "2027-10-31"
   },
   {
     "id": "cn-activity-2027-11",
@@ -1068,7 +1151,8 @@
     "title_tw": "中國國民經濟執行情況(10月工業/社零/固投)",
     "note_tw": "國家統計局國民經濟執行情況釋出,同步釋出工業生產/固定資產投資/社會消費品零售等資料;2月不釋出1月工業/投資/消費資料,1-2月合併於3月16日釋出。",
     "title_es": "Actividad económica de China (industria/ventas minoristas/inversión de octubre)",
-    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo."
+    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo.",
+    "rev": 1
   },
   {
     "id": "cn-lpr-2027-11",
@@ -1085,7 +1169,8 @@
     "title_tw": "中國11月LPR報價",
     "note_tw": "貸款市場報價利率(LPR)每月20日9:30公佈,遇節假日順延(央行2019年第15號公告);節假日依據國務院辦公廳2027年放假安排。11月20日為週六,順延至22日週一。",
     "title_es": "LPR de China (noviembre)",
-    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027. El 20 de noviembre es sábado, así que pasa al lunes 22."
+    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027. El 20 de noviembre es sábado, así que pasa al lunes 22.",
+    "rev": 1
   },
   {
     "id": "cn-pmi-2027-11",
@@ -1102,7 +1187,8 @@
     "title_tw": "中國11月官方PMI(製造業+非製造業)",
     "note_tw": "國家統計局採購經理指數月度報告(製造業+非製造業),釋出當月資料。",
     "title_es": "PMI oficial de China (noviembre)",
-    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso."
+    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso.",
+    "rev": 1
   },
   {
     "id": "cn-trade-2027-11",
@@ -1119,7 +1205,9 @@
     "title_tw": "中國11月進出口",
     "note_tw": "海關總署已釋出2027年統計資料公佈時間表（2026年第176號公告）；進出口快訊按往年每月7-14日的節奏預計約7日公佈。",
     "title_es": "Comercio exterior de China (noviembre)",
-    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14."
+    "note_es": "La Aduana de China ha publicado su calendario de 2027 (Anuncio n.º 176 de 2026); los datos mensuales de comercio se esperan hacia el día 7, siguiendo el patrón habitual del 7 al 14.",
+    "rev": 1,
+    "review_by": "2027-11-23"
   },
   {
     "id": "cn-cpi-ppi-2027-12",
@@ -1136,7 +1224,8 @@
     "title_tw": "中國11月CPI/PPI",
     "note_tw": "國家統計局居民消費價格與工業生產者價格月度報告,釋出上月資料;2月16日為春節假期後首個工作日節奏。",
     "title_es": "IPC/IPP de China (noviembre)",
-    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino."
+    "note_es": "Informe mensual de precios al consumo y a la producción de la Oficina Nacional de Estadísticas, con datos del mes anterior; el 16 de febrero sigue el ritmo del primer día laborable tras el Año Nuevo chino.",
+    "rev": 1
   },
   {
     "id": "cn-m2-2027-11",
@@ -1153,7 +1242,9 @@
     "title_tw": "中國11月M2/社融/信貸",
     "note_tw": "央行金融統計資料無固定釋出日,通常每月中旬(約9-15日)下午釋出;如2026年11月資料於12月14日釋出,故預計約14日。",
     "title_es": "M2/financiación social total (TSF)/crédito de China (noviembre)",
-    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14."
+    "note_es": "Estadísticas financieras del banco central sin fecha fija: suelen publicarse a media tarde a mediados de mes (hacia el 9-15). Por ejemplo, los datos de noviembre de 2026 salieron el 14 de diciembre, así que se estima hacia el día 14.",
+    "rev": 1,
+    "review_by": "2027-11-30"
   },
   {
     "id": "cn-activity-2027-12",
@@ -1170,7 +1261,8 @@
     "title_tw": "中國國民經濟執行情況(11月工業/社零/固投)",
     "note_tw": "國家統計局國民經濟執行情況釋出,同步釋出工業生產/固定資產投資/社會消費品零售等資料;2月不釋出1月工業/投資/消費資料,1-2月合併於3月16日釋出。",
     "title_es": "Actividad económica de China (industria/ventas minoristas/inversión de noviembre)",
-    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo."
+    "note_es": "Publicación de la Oficina Nacional de Estadísticas sobre la actividad económica, con producción industrial, inversión en activos fijos y ventas minoristas. En febrero no hay datos de enero: enero-febrero se publica junto el 16 de marzo.",
+    "rev": 1
   },
   {
     "id": "cn-lpr-2027-12",
@@ -1187,7 +1279,8 @@
     "title_tw": "中國12月LPR報價",
     "note_tw": "貸款市場報價利率(LPR)每月20日9:30公佈,遇節假日順延(央行2019年第15號公告);節假日依據國務院辦公廳2027年放假安排。",
     "title_es": "LPR de China (diciembre)",
-    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027."
+    "note_es": "El LPR (tipo preferente de préstamos) se publica el día 20 de cada mes a las 9:30 y se pospone si es festivo (anuncio n.º 15 de 2019 del banco central); los festivos siguen el calendario oficial de 2027.",
+    "rev": 1
   },
   {
     "id": "cn-pmi-2027-12",
@@ -1204,6 +1297,7 @@
     "title_tw": "中國12月官方PMI(製造業+非製造業)",
     "note_tw": "國家統計局採購經理指數月度報告(製造業+非製造業),釋出當月資料。",
     "title_es": "PMI oficial de China (diciembre)",
-    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso."
+    "note_es": "Informe mensual del PMI (manufacturero y no manufacturero) de la Oficina Nacional de Estadísticas, con datos del mes en curso.",
+    "rev": 1
   }
 ]
